@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1795874867,
+    "date_found": 1795902130,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1795874867,
+    "date_found": 1795902130,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "ml_data",
     "sponsorship": "Other",
     "date_posted": 1791488345,
-    "date_found": 1795874867,
+    "date_found": 1795902130,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "http 404"
@@ -74,7 +74,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1791849600,
-    "date_found": 1795874867,
+    "date_found": 1795902130,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "http 404"
@@ -94,7 +94,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1791928801,
-    "date_found": 1795874867,
+    "date_found": 1795902130,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "http 404"
@@ -113,8 +113,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793801234,
-    "date_found": 1795874867,
+    "date_posted": 1793742098,
+    "date_found": 1795902130,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -133,8 +133,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793801234,
-    "date_found": 1795874867,
+    "date_posted": 1793742098,
+    "date_found": 1795902130,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -153,8 +153,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1792591634,
-    "date_found": 1795874867,
+    "date_posted": 1792532498,
+    "date_found": 1795902130,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -173,8 +173,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1791554834,
-    "date_found": 1795874867,
+    "date_posted": 1791495698,
+    "date_found": 1795902130,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -193,8 +193,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1790345234,
-    "date_found": 1795874867,
+    "date_posted": 1790286098,
+    "date_found": 1795902130,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -213,8 +213,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1789135634,
-    "date_found": 1795874867,
+    "date_posted": 1789076498,
+    "date_found": 1795902130,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -233,8 +233,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1785852434,
-    "date_found": 1795874867,
+    "date_posted": 1785793298,
+    "date_found": 1795902130,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -254,7 +254,7 @@
     "category": "ml_data",
     "sponsorship": "Does Not Offer Sponsorship",
     "date_posted": 1795119035,
-    "date_found": 1795874867,
+    "date_found": 1795902130,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -274,7 +274,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1795874867,
+    "date_found": 1795902130,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -293,11 +293,191 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1795702034,
-    "date_found": 1795874867,
+    "date_posted": 1795642898,
+    "date_found": 1795902130,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
+  },
+  {
+    "id": "cef62dbddc969eaf",
+    "dedup_key": "intern|pinterest|software engineer intern",
+    "company": "Pinterest",
+    "title": "Software Engineer Intern",
+    "locations": [
+      "United States"
+    ],
+    "url": "https://go.vansh.nyc/1M4",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1795890638,
+    "date_found": 1795902130,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "375a1e94996e5789",
+    "dedup_key": "new grad|hirehawk|associate software engineer remote united states",
+    "company": "HireHawk",
+    "title": "Associate Software Engineer - Remote - United States",
+    "locations": [
+      "Chicago, IL +1"
+    ],
+    "url": "https://apply.workable.com/hirehawk/j/E300AE4F78/",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1795815698,
+    "date_found": 1795902130,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "8ff38f6f974437e6",
+    "dedup_key": "new grad|marvell|software firmware engineer early career",
+    "company": "Marvell",
+    "title": "Software/Firmware Engineer - Early Career",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "url": "https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1795815698,
+    "date_found": 1795902130,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "e3d7f5513a356450",
+    "dedup_key": "new grad|riva solutions|devops security engineer",
+    "company": "RIVA Solutions",
+    "title": "DevOps Security Engineer",
+    "locations": [
+      "Boulder, CO"
+    ],
+    "url": "https://job-boards.greenhouse.io/rivasolutionsinc/jobs/4525170009",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1795815698,
+    "date_found": 1795902130,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "greenhouse api: undergrad markers"
+  },
+  {
+    "id": "05314c39ac948e79",
+    "dedup_key": "new grad|oracle|platform software engineer 2",
+    "company": "Oracle",
+    "title": "Platform Software Engineer 2",
+    "locations": [
+      "Kansas City, MO"
+    ],
+    "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/351580",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1795642898,
+    "date_found": 1795902130,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "e3616335734d6d7b",
+    "dedup_key": "new grad|oracle|od software sales representative federal civilian",
+    "company": "Oracle",
+    "title": "OD Software Sales Representative- Federal Civilian",
+    "locations": [
+      "USA"
+    ],
+    "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/347942",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1794260498,
+    "date_found": 1795902130,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "d949a65e14f7680b",
+    "dedup_key": "new grad|ford motor company|thermal firmware integration engineer early career program advanced ev",
+    "company": "Ford Motor Company",
+    "title": "Thermal Firmware Integration Engineer - Early Career Program - Advanced EV",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73527",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1793828498,
+    "date_found": 1795902130,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "d3decbdd2f40be08",
+    "dedup_key": "new grad|texas instruments|software applications engineer",
+    "company": "Texas Instruments",
+    "title": "Software Applications Engineer",
+    "locations": [
+      "Dallas, TX"
+    ],
+    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016807",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1788558098,
+    "date_found": 1795902130,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "d15647b60ec5d0b7",
+    "dedup_key": "new grad|goldman sachs|the core engineering corporate treasury new york associate software engineering",
+    "company": "Goldman Sachs",
+    "title": "The Core Engineering-Corporate Treasury - New York - Associate - Software Engineering",
+    "locations": [
+      "New York City, NY"
+    ],
+    "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/178036",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1788385298,
+    "date_found": 1795902130,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
   },
   {
     "id": "d90badf2ad96ea85",

@@ -1,9 +1,18 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-11-28 14:08 UTC · 5903 live & eligible postings (showing 400); 162 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-11-28 21:42 UTC · 5912 live & eligible postings (showing 400); 162 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-28 | 2026-11-28 | Pinterest | Software Engineer Intern | United States | Summer | swe | ok | [apply](https://go.vansh.nyc/1M4) |
+| 2026-11-28 | 2026-11-27 | HireHawk | Associate Software Engineer - Remote - United States | Chicago, IL +1 | — | swe | unknown | [apply](https://apply.workable.com/hirehawk/j/E300AE4F78/) |
+| 2026-11-28 | 2026-11-27 | Marvell | Software/Firmware Engineer - Early Career | Santa Clara, CA | — | swe | unknown | [apply](https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933) |
+| 2026-11-28 | 2026-11-27 | RIVA Solutions | DevOps Security Engineer | Boulder, CO | — | swe | ok | [apply](https://job-boards.greenhouse.io/rivasolutionsinc/jobs/4525170009) |
+| 2026-11-28 | 2026-11-25 | Oracle | Platform Software Engineer 2 | Kansas City, MO | — | swe | unknown | [apply](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/351580) |
+| 2026-11-28 | 2026-11-09 | Oracle | OD Software Sales Representative- Federal Civilian | USA | — | swe | unknown | [apply](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/347942) |
+| 2026-11-28 | 2026-11-04 | Ford Motor Company | Thermal Firmware Integration Engineer - Early Career Program - Advanced EV | Palo Alto, CA | — | swe | unknown | [apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73527) |
+| 2026-11-28 | 2026-09-04 | Texas Instruments | Software Applications Engineer | Dallas, TX | — | swe | unknown | [apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016807) |
+| 2026-11-28 | 2026-09-02 | Goldman Sachs | The Core Engineering-Corporate Treasury - New York - Associate - Software Engineering | New York City, NY | — | swe | unknown | [apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/178036) |
 | 2026-11-28 | 2026-11-24 | Intel | Design Verification Engineer Intern | Austin, TX, Santa Clara, CA, Hillsboro, OR, Fort Collins, CO | Summer | swe | unknown | [apply](https://go.vansh.nyc/1M3) |
 | 2026-11-28 | 2026-11-24 | General Dynamics Information Technology | Artificial Intelligence/Machine Learning Software Development and Engineer Intern | Bossier City, LA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1LA) |
 | 2026-11-28 | 2026-11-20 | State Street | Quantitative Analyst Intern | Boston, MA | Summer | quant | unknown | [apply](https://go.vansh.nyc/1LF) |
@@ -395,12 +404,3 @@ _Last updated: 2026-11-28 14:08 UTC · 5903 live & eligible postings (showing 40
 | 2026-11-20 | 2026-11-20 | Symbotic | Software Engineer Intern, Front-End | Austin, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Ez) |
 | 2026-11-20 | 2026-11-18 | KLA | Software Applications Engineering Intern | Milpitas, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1EB) |
 | 2026-11-20 | 2026-11-20 | The SilverLogic | AI Engineer/Consultant Intern | Boca Raton, FL | Summer | swe | unknown | [apply](https://go.vansh.nyc/1EE) |
-| 2026-11-20 | 2026-11-20 | Illinois Tool Works | Software Engineering Intern | Appleton, WI | Summer | swe | unknown | [apply](https://go.vansh.nyc/1EF) |
-| 2026-11-20 | 2026-11-20 | Illinois Tool Works | Software Engineering Intern | Rogers, MN | Summer | swe | unknown | [apply](https://go.vansh.nyc/1EG) |
-| 2026-11-20 | 2026-11-20 | Qualcomm | DSP Applications Software Engineer - ASICS Engineering | Austin, TX | — | swe | unknown | [apply](https://go.vansh.nyc/1Ec) |
-| 2026-11-20 | 2026-11-20 | Honeywell Aerospace | New Grad 2027: Information Systems & Data Science | Remote | — | ml_data | unknown | [apply](https://go.vansh.nyc/1Ed) |
-| 2026-11-20 | 2026-11-20 | Honeywell Aerospace | New Grad 2027: Software Engineering | Remote | — | swe | unknown | [apply](https://go.vansh.nyc/1Ee) |
-| 2026-11-20 | 2026-11-20 | Honeywell Aerospace | New Grad 2027: Software Engineer | Remote | — | swe | unknown | [apply](https://go.vansh.nyc/1Ef) |
-| 2026-11-20 | 2026-11-20 | Cadence Design Systems | Software Engineering, Verification IP Team | San Jose, CA | — | swe | unknown | [apply](https://go.vansh.nyc/1Eq) |
-| 2026-11-20 | 2026-11-20 | L3Harris Technologies | Associate, FPGA Firmware Electrical Engineering | Fort Wayne, IN | — | swe | ok | [apply](https://go.vansh.nyc/1EI) |
-| 2026-11-20 | 2026-11-20 | L3Harris Technologies | Associate, FPGA Firmware Electrical Engineering | Fort Wayne, IN | — | swe | ok | [apply](https://go.vansh.nyc/1EJ) |

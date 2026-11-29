@@ -1,9 +1,12 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-11-29 02:38 UTC · 5912 live & eligible postings (showing 400); 162 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-11-29 10:58 UTC · 5915 live & eligible postings (showing 400); 162 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-29 | 2026-11-06 | TTM Technologies | Software Engineer Intern | Syracuse, NY | Summer | swe | unknown | [apply](https://go.vansh.nyc/1M5) |
+| 2026-11-29 | 2026-11-17 | Booz Allen Hamilton | New Grad 2027: ML Engineer | Washington, DC | — | swe | unknown | [apply](https://go.vansh.nyc/1M6) |
+| 2026-11-29 | 2026-11-17 | Booz Allen Hamilton | New Grad 2027: Data Scientist | Washington, DC | — | ml_data | unknown | [apply](https://go.vansh.nyc/1M7) |
 | 2026-11-28 | 2026-11-28 | Pinterest | Software Engineer Intern | United States | Summer | swe | ok | [apply](https://go.vansh.nyc/1M4) |
 | 2026-11-28 | 2026-11-27 | HireHawk | Associate Software Engineer - Remote - United States | Chicago, IL +1 | — | swe | unknown | [apply](https://apply.workable.com/hirehawk/j/E300AE4F78/) |
 | 2026-11-28 | 2026-11-27 | Marvell | Software/Firmware Engineer - Early Career | Santa Clara, CA | — | swe | unknown | [apply](https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933) |
@@ -401,6 +404,3 @@ _Last updated: 2026-11-29 02:38 UTC · 5912 live & eligible postings (showing 40
 | 2026-11-20 | 2026-11-20 | Kudu Dynamics | Software Developer Intern | Fort Belvoir, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Eu) |
 | 2026-11-20 | 2026-11-20 | DraftKings | Data Engineer Intern | Boston, MA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Ex) |
 | 2026-11-20 | 2026-11-20 | Rockwell Automation | Firmware Engineering Intern | Milwaukee, WI | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Ey) |
-| 2026-11-20 | 2026-11-20 | Symbotic | Software Engineer Intern, Front-End | Austin, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Ez) |
-| 2026-11-20 | 2026-11-18 | KLA | Software Applications Engineering Intern | Milpitas, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1EB) |
-| 2026-11-20 | 2026-11-20 | The SilverLogic | AI Engineer/Consultant Intern | Boca Raton, FL | Summer | swe | unknown | [apply](https://go.vansh.nyc/1EE) |

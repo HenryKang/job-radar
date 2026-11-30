@@ -1,9 +1,11 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-11-30 01:20 UTC · 5915 live & eligible postings (showing 400); 162 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-11-30 10:34 UTC · 5917 live & eligible postings (showing 400); 162 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-30 | 2026-11-30 | Nucor | Software Engineer Intern | Rock Hill, SC | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Mc) |
+| 2026-11-30 | 2026-11-30 | Shield | New Grad 2027: Engineer I, Software Test and Automation | San Diego, CA | — | swe | unknown | [apply](https://go.vansh.nyc/1Me) |
 | 2026-11-29 | 2026-11-06 | TTM Technologies | Software Engineer Intern | Syracuse, NY | Summer | swe | unknown | [apply](https://go.vansh.nyc/1M5) |
 | 2026-11-29 | 2026-11-17 | Booz Allen Hamilton | New Grad 2027: ML Engineer | Washington, DC | — | swe | unknown | [apply](https://go.vansh.nyc/1M6) |
 | 2026-11-29 | 2026-11-17 | Booz Allen Hamilton | New Grad 2027: Data Scientist | Washington, DC | — | ml_data | unknown | [apply](https://go.vansh.nyc/1M7) |
@@ -402,5 +404,3 @@ _Last updated: 2026-11-30 01:20 UTC · 5915 live & eligible postings (showing 40
 | 2026-11-20 | 2026-11-20 | Wurl | Data Engineering Intern | Remote, United States | Summer | swe | ok | [apply](https://go.vansh.nyc/1Ep) |
 | 2026-11-20 | 2026-11-19 | Sezzle | A.I. Engineering Intern | Remote, United States | Summer | swe | ok | [apply](https://go.vansh.nyc/1Es) |
 | 2026-11-20 | 2026-11-20 | Kudu Dynamics | Software Developer Intern | Fort Belvoir, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Eu) |
-| 2026-11-20 | 2026-11-20 | DraftKings | Data Engineer Intern | Boston, MA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Ex) |
-| 2026-11-20 | 2026-11-20 | Rockwell Automation | Firmware Engineering Intern | Milwaukee, WI | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Ey) |

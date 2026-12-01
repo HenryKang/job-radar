@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1796082058,
+    "date_found": 1796127095,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1796082058,
+    "date_found": 1796127095,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "ml_data",
     "sponsorship": "Other",
     "date_posted": 1791488345,
-    "date_found": 1796082058,
+    "date_found": 1796127095,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "http 404"
@@ -74,7 +74,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1791928801,
-    "date_found": 1796082058,
+    "date_found": 1796127095,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "http 404"
@@ -93,8 +93,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793835608,
-    "date_found": 1796082058,
+    "date_posted": 1793794263,
+    "date_found": 1796127095,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -113,8 +113,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793835608,
-    "date_found": 1796082058,
+    "date_posted": 1793794263,
+    "date_found": 1796127095,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -133,8 +133,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1792626008,
-    "date_found": 1796082058,
+    "date_posted": 1792584663,
+    "date_found": 1796127095,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -153,8 +153,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1791589208,
-    "date_found": 1796082058,
+    "date_posted": 1791461463,
+    "date_found": 1796127095,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -173,8 +173,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1790379608,
-    "date_found": 1796082058,
+    "date_posted": 1790338263,
+    "date_found": 1796127095,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -193,8 +193,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1789170008,
-    "date_found": 1796082058,
+    "date_posted": 1789128663,
+    "date_found": 1796127095,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -213,8 +213,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1785886808,
-    "date_found": 1796082058,
+    "date_posted": 1785845463,
+    "date_found": 1796127095,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -234,7 +234,7 @@
     "category": "ml_data",
     "sponsorship": "Does Not Offer Sponsorship",
     "date_posted": 1795119035,
-    "date_found": 1796082058,
+    "date_found": 1796127095,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -254,7 +254,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1796082058,
+    "date_found": 1796127095,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -273,11 +273,412 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1795736408,
-    "date_found": 1796082058,
+    "date_posted": 1795695063,
+    "date_found": 1796127095,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
+  },
+  {
+    "id": "9955d0205d9d5873",
+    "dedup_key": "intern|ralliant|software platform engineer intern",
+    "company": "Ralliant",
+    "title": "Software Platform Engineer Intern",
+    "locations": [
+      "Beaverton, OR"
+    ],
+    "url": "https://go.vansh.nyc/1MS",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796080036,
+    "date_found": 1796127095,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "dbc0b554fbc24a5b",
+    "dedup_key": "intern|member solutions|software engineer intern",
+    "company": "Member Solutions",
+    "title": "Software Engineer Intern",
+    "locations": [
+      "Remote",
+      "United States"
+    ],
+    "url": "https://go.vansh.nyc/1MV",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1795996800,
+    "date_found": 1796127095,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "693d05a56f6ab0f9",
+    "dedup_key": "intern|netic|software engineer intern",
+    "company": "Netic",
+    "title": "Software Engineer Intern",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://go.vansh.nyc/1N2",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1795996800,
+    "date_found": 1796127095,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "3b4c2b3db24193c7",
+    "dedup_key": "intern|kla|engineering ai analytics for robotics intern",
+    "company": "KLA",
+    "title": "Engineering AI Analytics for Robotics Intern",
+    "locations": [
+      "Milpitas, CA"
+    ],
+    "url": "https://go.vansh.nyc/1N3",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1795996800,
+    "date_found": 1796127095,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "2a08a563db2d06bc",
+    "dedup_key": "intern|patientpoint|data governance engineer intern",
+    "company": "PatientPoint",
+    "title": "Data Governance Engineer Intern",
+    "locations": [
+      "Cincinnati, OH"
+    ],
+    "url": "https://go.vansh.nyc/1N5",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796073128,
+    "date_found": 1796127095,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "2051045688130675",
+    "dedup_key": "intern|solidigm|ai software engineer intern",
+    "company": "Solidigm",
+    "title": "AI Software Engineer Intern",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "url": "https://go.vansh.nyc/1Na",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796083051,
+    "date_found": 1796127095,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "a32fe59b49f33d23",
+    "dedup_key": "intern|uber freight|software engineer intern",
+    "company": "Uber Freight",
+    "title": "Software Engineer Intern",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "url": "https://go.vansh.nyc/1Nb",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796083200,
+    "date_found": 1796127095,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "d8aff834b609dbc2",
+    "dedup_key": "intern|bytedance|software engineer intern cis",
+    "company": "ByteDance",
+    "title": "Software Engineer Intern, CIS",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "url": "https://go.vansh.nyc/1Nj",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796094498,
+    "date_found": 1796127095,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "ef4e26e904cbe9de",
+    "dedup_key": "intern|racetrac|software development intern",
+    "company": "RaceTrac",
+    "title": "Software Development Intern",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "url": "https://go.vansh.nyc/1Nl",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796098516,
+    "date_found": 1796127095,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "55d88a56594ac1aa",
+    "dedup_key": "intern|autonation|security architecture engineering and operations intern",
+    "company": "AutoNation",
+    "title": "Security Architecture, Engineering and Operations Intern",
+    "locations": [
+      "United States"
+    ],
+    "url": "https://go.vansh.nyc/1Nm",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Does Not Offer Sponsorship",
+    "date_posted": 1796105252,
+    "date_found": 1796127095,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "8397fdf865bf526a",
+    "dedup_key": "intern|caterpillar|information technology intern",
+    "company": "Caterpillar",
+    "title": "Information Technology Intern",
+    "locations": [
+      "Nashville, TN"
+    ],
+    "url": "https://go.vansh.nyc/1Nn",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796110429,
+    "date_found": 1796127095,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "f0aefad525a2157d",
+    "dedup_key": "intern|robinhood|software engineering intern ios",
+    "company": "Robinhood",
+    "title": "Software Engineering Intern, iOS",
+    "locations": [
+      "Menlo Park, CA"
+    ],
+    "url": "https://go.vansh.nyc/1Np",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796112488,
+    "date_found": 1796127095,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "8467a8bc23064597",
+    "dedup_key": "new grad|northrop grumman|associate embedded software engineer",
+    "company": "Northrop Grumman",
+    "title": "Associate Embedded Software Engineer",
+    "locations": [
+      "Roy, UT"
+    ],
+    "url": "https://go.vansh.nyc/1MN",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "U.S. Citizenship is Required",
+    "date_posted": 1795996800,
+    "date_found": 1796127095,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "f110764e7bc241e1",
+    "dedup_key": "new grad|booz allen|new grad 2027 software engineer",
+    "company": "Booz Allen",
+    "title": "New Grad 2027: Software Engineer",
+    "locations": [
+      "Rome, NY"
+    ],
+    "url": "https://go.vansh.nyc/1MP",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "U.S. Citizenship is Required",
+    "date_posted": 1795996800,
+    "date_found": 1796127095,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "b318be4a8f650066",
+    "dedup_key": "new grad|drivetime|data scientist",
+    "company": "DriveTime",
+    "title": "Data Scientist",
+    "locations": [
+      "Tempe, AZ"
+    ],
+    "url": "https://go.vansh.nyc/1MZ",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "ml_data",
+    "sponsorship": "Other",
+    "date_posted": 1795996800,
+    "date_found": 1796127095,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "67c09865569e909f",
+    "dedup_key": "new grad|northrop grumman|new grad 2027 software engineer",
+    "company": "Northrop Grumman",
+    "title": "New Grad 2027: Software Engineer",
+    "locations": [
+      "Dulles, VA"
+    ],
+    "url": "https://go.vansh.nyc/1Ng",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "U.S. Citizenship is Required",
+    "date_posted": 1796005036,
+    "date_found": 1796127095,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "acdffe4b5f628050",
+    "dedup_key": "new grad|bytedance|new grad 2027 software engineer cis",
+    "company": "ByteDance",
+    "title": "New Grad 2027: Software Engineer, CIS",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "url": "https://go.vansh.nyc/1Nq",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796116571,
+    "date_found": 1796127095,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "72b00a91a73e3629",
+    "dedup_key": "new grad|soundexchange|software engineer new business new tech",
+    "company": "SoundExchange",
+    "title": "Software Engineer - New Business/New Tech",
+    "locations": [
+      "USA"
+    ],
+    "url": "https://job-boards.greenhouse.io/soundexchangeinc/jobs/5289191007",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796127063,
+    "date_found": 1796127095,
+    "alive": false,
+    "eligibility": "na",
+    "elig_reason": "greenhouse api: job not found"
+  },
+  {
+    "id": "0cc445b2d700e9ec",
+    "dedup_key": "new grad|ge aerospace|ge aviation associate embedded systems engineer bohemia ny",
+    "company": "GE Aerospace",
+    "title": "GE Aviation Associate Embedded Systems Engineer - Bohemia - NY",
+    "locations": [
+      "Bohemia, NY"
+    ],
+    "url": "https://geaerospace.wd5.myworkdayjobs.com/en-US/ge_externalsite/job/Bohemia/GE-Aviation-Associate-Embedded-Systems-Engineer--Bohemia--NY-_R5043781-1",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796040663,
+    "date_found": 1796127095,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "839257ce4014d746",
+    "dedup_key": "new grad|home depot|software engineer ii ml ai",
+    "company": "Home Depot",
+    "title": "Software Engineer II - ML & AI",
+    "locations": [
+      "Remote - Georgia, USA"
+    ],
+    "url": "https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer-II---ML---AI_Req199971",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796040663,
+    "date_found": 1796127095,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
   },
   {
     "id": "d10f1be97a437b8e",

@@ -1,9 +1,28 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-11-30 23:41 UTC · 5937 live & eligible postings (showing 400); 162 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-01 12:11 UTC · 5956 live & eligible postings (showing 400); 163 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-01 | 2026-11-30 | Ralliant | Software Platform Engineer Intern | Beaverton, OR | Summer | swe | unknown | [apply](https://go.vansh.nyc/1MS) |
+| 2026-12-01 | 2026-11-30 | Member Solutions | Software Engineer Intern | Remote, United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/1MV) |
+| 2026-12-01 | 2026-11-30 | Netic | Software Engineer Intern | San Francisco, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1N2) |
+| 2026-12-01 | 2026-11-30 | KLA | Engineering AI Analytics for Robotics Intern | Milpitas, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1N3) |
+| 2026-12-01 | 2026-11-30 | PatientPoint | Data Governance Engineer Intern | Cincinnati, OH | Summer | swe | ok | [apply](https://go.vansh.nyc/1N5) |
+| 2026-12-01 | 2026-11-30 | Solidigm | AI Software Engineer Intern | San Jose, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Na) |
+| 2026-12-01 | 2026-12-01 | Uber Freight | Software Engineer Intern | Chicago, IL | Summer | swe | ok | [apply](https://go.vansh.nyc/1Nb) |
+| 2026-12-01 | 2026-12-01 | ByteDance | Software Engineer Intern, CIS | San Jose, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Nj) |
+| 2026-12-01 | 2026-12-01 | RaceTrac | Software Development Intern | Atlanta, GA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Nl) |
+| 2026-12-01 | 2026-12-01 | AutoNation | Security Architecture, Engineering and Operations Intern | United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Nm) |
+| 2026-12-01 | 2026-12-01 | Caterpillar | Information Technology Intern | Nashville, TN | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Nn) |
+| 2026-12-01 | 2026-12-01 | Robinhood | Software Engineering Intern, iOS | Menlo Park, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Np) |
+| 2026-12-01 | 2026-11-30 | Northrop Grumman | Associate Embedded Software Engineer | Roy, UT | — | swe | unknown | [apply](https://go.vansh.nyc/1MN) |
+| 2026-12-01 | 2026-11-30 | Booz Allen | New Grad 2027: Software Engineer | Rome, NY | — | swe | unknown | [apply](https://go.vansh.nyc/1MP) |
+| 2026-12-01 | 2026-11-30 | DriveTime | Data Scientist | Tempe, AZ | — | ml_data | unknown | [apply](https://go.vansh.nyc/1MZ) |
+| 2026-12-01 | 2026-11-30 | Northrop Grumman | New Grad 2027: Software Engineer | Dulles, VA | — | swe | unknown | [apply](https://go.vansh.nyc/1Ng) |
+| 2026-12-01 | 2026-12-01 | ByteDance | New Grad 2027: Software Engineer, CIS | San Jose, CA | — | swe | ok | [apply](https://go.vansh.nyc/1Nq) |
+| 2026-12-01 | 2026-11-30 | GE Aerospace | GE Aviation Associate Embedded Systems Engineer - Bohemia - NY | Bohemia, NY | — | swe | unknown | [apply](https://geaerospace.wd5.myworkdayjobs.com/en-US/ge_externalsite/job/Bohemia/GE-Aviation-Associate-Embedded-Systems-Engineer--Bohemia--NY-_R5043781-1) |
+| 2026-12-01 | 2026-11-30 | Home Depot | Software Engineer II - ML & AI | Remote - Georgia, USA | — | swe | unknown | [apply](https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer-II---ML---AI_Req199971) |
 | 2026-11-30 | 2026-11-30 | RTX | Software Development Intern | Tewksbury, MA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Mf) |
 | 2026-11-30 | 2026-11-30 | Johns Hopkins Applied Physics Laboratory | Engineer/Analyst Intern, ISRT and BMC2 Applications | Laurel, MD | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Mg) |
 | 2026-11-30 | 2026-11-30 | Nightwing | Cyber Engineering Intern | Greenville, SC | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Mj) |
@@ -385,22 +404,3 @@ _Last updated: 2026-11-30 23:41 UTC · 5937 live & eligible postings (showing 40
 | 2026-11-20 | 2026-11-20 | Logan A/C & Heat Services | Junior Business Systems & Automation Developer | Vandalia, OH | — | swe | ok | [apply](https://go.vansh.nyc/1EW) |
 | 2026-11-20 | 2026-11-20 | Boeing | Software Engineer – Test & Verification | Tinker AFB, OK | — | swe | unknown | [apply](https://go.vansh.nyc/1EZ) |
 | 2026-11-20 | 2026-11-20 | NVIDIA | New Grad 2027: Software Engineer, DL Kernel Libraries | Santa Clara, CA | — | swe | unknown | [apply](https://go.vansh.nyc/1F0) |
-| 2026-11-20 | 2026-11-20 | Amazon | New Grad 2027: Security Engineer | Seattle, WA | — | swe | ok | [apply](https://go.vansh.nyc/1F6) |
-| 2026-11-20 | 2026-11-19 | Amazon | Software Dev Engineer III - AMZ10564025 | New York City, NY | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10608789/apply) |
-| 2026-11-20 | 2026-11-17 | Amazon | Software Dev Engineer III - AMZ10593751 | Herndon, VA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10607992/apply) |
-| 2026-11-20 | 2026-11-16 | Amazon | Software Development Engineer - Test - Amazon Fuse and MBD | Seattle, WA | — | swe | unknown | [apply](https://www.amazon.jobs/jobs/10608536/apply) |
-| 2026-11-20 | 2026-11-16 | Amazon | Software Dev Engineer II - AMZ10587268 | Austin, TX | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10608038/apply) |
-| 2026-11-20 | 2026-11-16 | Amazon | Software Dev Engineer II - AMZ10563956 - AWS Field Experience | Dallas, TX | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10608035/apply) |
-| 2026-11-20 | 2026-11-20 | Arva Intelligence | Junior DevOps Engineer | Houston, TX +1 | — | swe | unknown | [apply](https://job-boards.greenhouse.io/arvaintelligence/jobs/5484006008) |
-| 2026-11-20 | 2026-11-20 | Confluence Technologies | Software Engineer - Data Team | Pittsburgh, PA | — | swe | unknown | [apply](https://confluence.pinpointhq.com/en/postings/c7fe935e-f408-4892-a204-dfd7fd2f70d8) |
-| 2026-11-20 | 2026-11-20 | CPI Card Group | DevOps Engineer I | Nashville, TN | — | swe | unknown | [apply](https://careers-cpicardgroup.icims.com/jobs/11619/devops-engineer-i/job) |
-| 2026-11-20 | 2026-11-20 | Logan A/C & Heat Services | Junior Business Systems & Automation Developer | Vandalia, OH | — | swe | ok | [apply](https://logan-a-c-heat-services-b29ac6f9712d.breezy.hr/p/dcaae58041cb-junior-business-systems-automation-developer) |
-| 2026-11-20 | 2026-11-20 | OKX | Software Engineer - Card | San Jose, CA | — | swe | unknown | [apply](https://job-boards.greenhouse.io/okx/jobs/8209722003) |
-| 2026-11-20 | 2026-11-19 | Abbott | Software Development Quality Engineer I | Sylmar, CA | — | swe | unknown | [apply](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers2/job/United-States---California---Sylmar/Software-Development-Quality-Engineer-I_31168052) |
-| 2026-11-20 | 2026-11-19 | Abbott | Software Development Quality Engineer I | Sylmar, CA | — | swe | unknown | [apply](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---California---Sylmar/Software-Development-Quality-Engineer-I_31168052-1) |
-| 2026-11-20 | 2026-11-19 | Applied Materials | Software Engineer II | Santa Clara, CA | — | swe | unknown | [apply](https://amat.wd1.myworkdayjobs.com/en-US/external/job/Santa-ClaraCA/Software-Engineer-II_R2634157) |
-| 2026-11-20 | 2026-11-19 | Booz Allen | Software Developer | Arlington, VA | — | swe | unknown | [apply](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Arlington-VA/Software-Developer_R0253855) |
-| 2026-11-20 | 2026-11-19 | Bracco | Software Engineer I - Bracco Medical Technologies | Eden Prairie, MN | — | swe | unknown | [apply](https://bracco.wd103.myworkdayjobs.com/en-US/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Software-Engineer-I---Bracco-Medical-Technologies_JR100481) |
-| 2026-11-20 | 2026-11-19 | Chamberlain Group | Software Engineer 2 - Front End | Oak Brook, IL | — | swe | unknown | [apply](https://chamberlain.wd1.myworkdayjobs.com/en-US/chamberlain_group/job/Oak-Brook-IL/Software-Engineer-2--Front-End_JR32037) |
-| 2026-11-20 | 2026-11-19 | Formlabs | Embedded Software Engineer - Entry Level | Somerville, MA +1 | — | swe | unknown | [apply](https://careers.formlabs.com/job/8402093/apply/?gh_jid=8402093) |
-| 2026-11-20 | 2026-11-19 | Frost Bank | Engineer I - DevOps | San Antonio, TX +1 | — | swe | unknown | [apply](https://frostbank.wd5.myworkdayjobs.com/en-US/external/job/San-Antonio-TX---One-Frost/Engineer-I---DevOps_R262343) |

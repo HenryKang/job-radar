@@ -1,275 +1,5 @@
 [
   {
-    "dedup_key": "intern|wing|data scientist intern",
-    "id": "dd8dc0e851265b11",
-    "company": "Wing",
-    "title": "Data Scientist Intern",
-    "url": "https://go.vansh.nyc/1tB",
-    "role_type": "intern",
-    "source": "agg:vanshb03-summer2027",
-    "season": "Summer",
-    "category": "ml_data",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "date_posted": 1791488345,
-    "date_discovered": 1794394125,
-    "last_checked": 1796208483,
-    "fail_reason": "http 404"
-  },
-  {
-    "dedup_key": "intern|wing|data infrastructure software engineering intern",
-    "id": "3438e276a464bba2",
-    "company": "Wing",
-    "title": "Data Infrastructure Software Engineering Intern",
-    "url": "https://go.vansh.nyc/1tD",
-    "role_type": "intern",
-    "source": "agg:vanshb03-summer2027",
-    "season": "Summer",
-    "category": "swe",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "date_posted": 1791849600,
-    "date_discovered": 1794394125,
-    "last_checked": 1796208483,
-    "fail_reason": "http 404"
-  },
-  {
-    "dedup_key": "intern|wing|route planning software engineering intern",
-    "id": "080ac34edf487f56",
-    "company": "Wing",
-    "title": "Route Planning Software Engineering Intern",
-    "url": "https://go.vansh.nyc/1tE",
-    "role_type": "intern",
-    "source": "agg:vanshb03-summer2027",
-    "season": "Summer",
-    "category": "swe",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "date_posted": 1791849600,
-    "date_discovered": 1794394125,
-    "last_checked": 1796208483,
-    "fail_reason": "http 404"
-  },
-  {
-    "dedup_key": "intern|wing|execution topology software engineering intern",
-    "id": "b47c382ff9f5002c",
-    "company": "Wing",
-    "title": "Execution & Topology Software Engineering Intern",
-    "url": "https://go.vansh.nyc/1tF",
-    "role_type": "intern",
-    "source": "agg:vanshb03-summer2027",
-    "season": "Summer",
-    "category": "swe",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "date_posted": 1791849600,
-    "date_discovered": 1794394125,
-    "last_checked": 1796208483,
-    "fail_reason": "http 404"
-  },
-  {
-    "dedup_key": "intern|wing|manufacturing software test intern",
-    "id": "82abe47ff783e61c",
-    "company": "Wing",
-    "title": "Manufacturing Software Test Intern",
-    "url": "https://go.vansh.nyc/1tG",
-    "role_type": "intern",
-    "source": "agg:vanshb03-summer2027",
-    "season": "Summer",
-    "category": "swe",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "date_posted": 1791849600,
-    "date_discovered": 1794394125,
-    "last_checked": 1796208483,
-    "fail_reason": "http 404"
-  },
-  {
-    "dedup_key": "intern|wing|machine learning engineering intern",
-    "id": "9de36fa298f468a8",
-    "company": "Wing",
-    "title": "Machine Learning Engineering Intern",
-    "url": "https://go.vansh.nyc/1tH",
-    "role_type": "intern",
-    "source": "agg:vanshb03-summer2027",
-    "season": "Summer",
-    "category": "swe",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "date_posted": 1791928801,
-    "date_discovered": 1794394125,
-    "last_checked": 1796208483,
-    "fail_reason": "http 404"
-  },
-  {
-    "dedup_key": "new grad|amazon|software dev engineer ii amz27744 1",
-    "id": "8445cadf59575664",
-    "company": "Amazon",
-    "title": "Software Dev Engineer II - AMZ27744.1",
-    "url": "https://www.amazon.jobs/jobs/10516899/apply",
-    "role_type": "new_grad",
-    "source": "agg:speedyapply-newgrad2027-usa",
-    "season": "",
-    "category": "swe",
-    "locations": [
-      "Cupertino, CA"
-    ],
-    "date_posted": 1787878716,
-    "date_discovered": 1794445189,
-    "last_checked": 1796208483,
-    "fail_reason": "http 404"
-  },
-  {
-    "dedup_key": "new grad|paychex|software engineer ii net developer",
-    "id": "c29521a8e9b99218",
-    "company": "Paychex",
-    "title": "Software Engineer II - .Net Developer",
-    "url": "https://careers-paychex.icims.com/jobs/49211/job",
-    "role_type": "new_grad",
-    "source": "agg:speedyapply-newgrad2027-usa",
-    "season": "",
-    "category": "swe",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "date_posted": 1794358716,
-    "date_discovered": 1794445189,
-    "last_checked": 1796208483,
-    "fail_reason": "http 410"
-  },
-  {
-    "dedup_key": "new grad|medpace|junior software engineer",
-    "id": "15db22957568db22",
-    "company": "Medpace",
-    "title": "Junior Software Engineer",
-    "url": "https://uscareers-medpace.icims.com/jobs/12385/job",
-    "role_type": "new_grad",
-    "source": "agg:speedyapply-newgrad2027-usa",
-    "season": "",
-    "category": "swe",
-    "locations": [
-      "Cincinnati, OH"
-    ],
-    "date_posted": 1793753916,
-    "date_discovered": 1794445189,
-    "last_checked": 1796208483,
-    "fail_reason": "js-rendered 404 (no title)"
-  },
-  {
-    "dedup_key": "new grad|medpace|software qa test engineer etl tester",
-    "id": "8222043835e3c512",
-    "company": "Medpace",
-    "title": "Software QA Test Engineer/ ETL Tester",
-    "url": "https://uscareers-medpace.icims.com/jobs/12953/job",
-    "role_type": "new_grad",
-    "source": "agg:speedyapply-newgrad2027-usa",
-    "season": "",
-    "category": "swe",
-    "locations": [
-      "Cincinnati, OH"
-    ],
-    "date_posted": 1793753916,
-    "date_discovered": 1794445189,
-    "last_checked": 1796208483,
-    "fail_reason": "js-rendered 404 (no title)"
-  },
-  {
-    "dedup_key": "new grad|msa safety|embedded software engineer",
-    "id": "3319422ba4b1c808",
-    "company": "MSA Safety",
-    "title": "Embedded Software Engineer",
-    "url": "https://careers-msasafety.icims.com/jobs/10038/job",
-    "role_type": "new_grad",
-    "source": "agg:speedyapply-newgrad2027-usa",
-    "season": "",
-    "category": "swe",
-    "locations": [
-      "Cranberry Township, PA"
-    ],
-    "date_posted": 1793753916,
-    "date_discovered": 1794445189,
-    "last_checked": 1796208483,
-    "fail_reason": "http 410"
-  },
-  {
-    "dedup_key": "new grad|arrow child family ministries|family home developer",
-    "id": "cff1b4fc79bc4202",
-    "company": "Arrow Child & Family Ministries",
-    "title": "Family Home Developer",
-    "url": "https://careers-arrow.icims.com/jobs/3721/job",
-    "role_type": "new_grad",
-    "source": "agg:speedyapply-newgrad2027-usa",
-    "season": "",
-    "category": "swe",
-    "locations": [
-      "Tyler, TX"
-    ],
-    "date_posted": 1792544316,
-    "date_discovered": 1794445189,
-    "last_checked": 1796208483,
-    "fail_reason": "js-rendered 404 (no title)"
-  },
-  {
-    "dedup_key": "new grad|bank ozk|software engineer ii",
-    "id": "3d0a37c33ddd05a1",
-    "company": "Bank OZK",
-    "title": "Software Engineer II",
-    "url": "https://careers-ozk.icims.com/jobs/6588/job",
-    "role_type": "new_grad",
-    "source": "agg:speedyapply-newgrad2027-usa",
-    "season": "",
-    "category": "swe",
-    "locations": [
-      "St. Petersburg, FL"
-    ],
-    "date_posted": 1790297916,
-    "date_discovered": 1794445189,
-    "last_checked": 1796208483,
-    "fail_reason": "js-rendered 404 (no title)"
-  },
-  {
-    "dedup_key": "new grad|medpace|entry level business analyst software development",
-    "id": "256615618a6d3053",
-    "company": "Medpace",
-    "title": "Entry-Level Business Analyst - Software Development",
-    "url": "https://uscareers-medpace.icims.com/jobs/12450/job",
-    "role_type": "new_grad",
-    "source": "agg:speedyapply-newgrad2027-usa",
-    "season": "",
-    "category": "swe",
-    "locations": [
-      "Cincinnati, OH"
-    ],
-    "date_posted": 1788915516,
-    "date_discovered": 1794445189,
-    "last_checked": 1796208483,
-    "fail_reason": "http 410"
-  },
-  {
-    "dedup_key": "new grad|arcfield|software engineer",
-    "id": "6f9a4ca9a7728771",
-    "company": "Arcfield",
-    "title": "Software Engineer",
-    "url": "https://careers-arcfield1.icims.com/jobs/8489/job",
-    "role_type": "new_grad",
-    "source": "agg:speedyapply-newgrad2027-usa",
-    "season": "",
-    "category": "swe",
-    "locations": [
-      "Rome, NY"
-    ],
-    "date_posted": 1785805116,
-    "date_discovered": 1794445189,
-    "last_checked": 1796208483,
-    "fail_reason": "js-rendered 404 (no title)"
-  },
-  {
     "dedup_key": "new grad|benchling|software engineer cdc",
     "id": "d2313b4283961f8f",
     "company": "Benchling",
@@ -284,7 +14,7 @@
     ],
     "date_posted": 1794965271,
     "date_discovered": 1795051716,
-    "last_checked": 1796208483,
+    "last_checked": 1796303934,
     "fail_reason": "http 404"
   },
   {
@@ -302,7 +32,7 @@
     ],
     "date_posted": 1795119035,
     "date_discovered": 1795136102,
-    "last_checked": 1796208483,
+    "last_checked": 1796303934,
     "fail_reason": "js-rendered 404 (no title)"
   },
   {
@@ -320,7 +50,7 @@
     ],
     "date_posted": 1795049661,
     "date_discovered": 1795136102,
-    "last_checked": 1796208483,
+    "last_checked": 1796303934,
     "fail_reason": "http 404"
   },
   {
@@ -338,7 +68,7 @@
     ],
     "date_posted": 1793322383,
     "date_discovered": 1795194962,
-    "last_checked": 1796208483,
+    "last_checked": 1796303934,
     "fail_reason": "closed: 'no longer available'"
   },
   {
@@ -356,7 +86,7 @@
     ],
     "date_posted": 1795410616,
     "date_discovered": 1795501364,
-    "last_checked": 1796208483,
+    "last_checked": 1796303934,
     "fail_reason": "closed: 'no longer available'"
   },
   {
@@ -374,7 +104,7 @@
     ],
     "date_posted": 1795647402,
     "date_discovered": 1795733842,
-    "last_checked": 1796208483,
+    "last_checked": 1796303934,
     "fail_reason": "js-rendered 404 (no title)"
   },
   {
@@ -392,7 +122,7 @@
     ],
     "date_posted": 1793934463,
     "date_discovered": 1795874867,
-    "last_checked": 1796208483,
+    "last_checked": 1796303934,
     "fail_reason": "closed: 'no longer available'"
   },
   {
@@ -410,7 +140,7 @@
     ],
     "date_posted": 1796127063,
     "date_discovered": 1796127095,
-    "last_checked": 1796208483,
+    "last_checked": 1796303934,
     "fail_reason": "greenhouse api: job not found"
   },
   {
@@ -428,7 +158,133 @@
     ],
     "date_posted": 1796122035,
     "date_discovered": 1796208483,
-    "last_checked": 1796208483,
+    "last_checked": 1796303934,
     "fail_reason": "http 404"
+  },
+  {
+    "dedup_key": "intern|wing|data scientist intern",
+    "id": "dd8dc0e851265b11",
+    "company": "Wing",
+    "title": "Data Scientist Intern",
+    "url": "https://go.vansh.nyc/1tB",
+    "role_type": "intern",
+    "source": "agg:vanshb03-summer2027",
+    "season": "Summer",
+    "category": "ml_data",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "date_posted": 1791488345,
+    "date_discovered": 1796303934,
+    "last_checked": 1796303934,
+    "fail_reason": "http 404"
+  },
+  {
+    "dedup_key": "intern|wing|machine learning engineering intern",
+    "id": "9de36fa298f468a8",
+    "company": "Wing",
+    "title": "Machine Learning Engineering Intern",
+    "url": "https://go.vansh.nyc/1tH",
+    "role_type": "intern",
+    "source": "agg:vanshb03-summer2027",
+    "season": "Summer",
+    "category": "swe",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "date_posted": 1791928801,
+    "date_discovered": 1796303934,
+    "last_checked": 1796303934,
+    "fail_reason": "http 404"
+  },
+  {
+    "dedup_key": "intern|national grid|data analytics technology intern",
+    "id": "c46947ac1865252b",
+    "company": "National Grid",
+    "title": "Data, Analytics & Technology Intern",
+    "url": "https://go.vansh.nyc/1Qu",
+    "role_type": "intern",
+    "source": "agg:vanshb03-summer2027",
+    "season": "Summer",
+    "category": "swe",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "date_posted": 1794245027,
+    "date_discovered": 1796303934,
+    "last_checked": 1796303934,
+    "fail_reason": "closed: 'no longer available'"
+  },
+  {
+    "dedup_key": "new grad|medpace|software qa test engineer etl tester",
+    "id": "8222043835e3c512",
+    "company": "Medpace",
+    "title": "Software QA Test Engineer/ ETL Tester",
+    "url": "https://uscareers-medpace.icims.com/jobs/12953/job",
+    "role_type": "new_grad",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "season": "",
+    "category": "swe",
+    "locations": [
+      "Cincinnati, OH"
+    ],
+    "date_posted": 1793884687,
+    "date_discovered": 1796303934,
+    "last_checked": 1796303934,
+    "fail_reason": "js-rendered 404 (no title)"
+  },
+  {
+    "dedup_key": "new grad|medpace|junior software engineer",
+    "id": "15db22957568db22",
+    "company": "Medpace",
+    "title": "Junior Software Engineer",
+    "url": "https://uscareers-medpace.icims.com/jobs/12385/job",
+    "role_type": "new_grad",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "season": "",
+    "category": "swe",
+    "locations": [
+      "Cincinnati, OH"
+    ],
+    "date_posted": 1793884687,
+    "date_discovered": 1796303934,
+    "last_checked": 1796303934,
+    "fail_reason": "js-rendered 404 (no title)"
+  },
+  {
+    "dedup_key": "new grad|arrow child family ministries|family home developer",
+    "id": "cff1b4fc79bc4202",
+    "company": "Arrow Child & Family Ministries",
+    "title": "Family Home Developer",
+    "url": "https://careers-arrow.icims.com/jobs/3721/job",
+    "role_type": "new_grad",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "season": "",
+    "category": "swe",
+    "locations": [
+      "Tyler, TX"
+    ],
+    "date_posted": 1792675087,
+    "date_discovered": 1796303934,
+    "last_checked": 1796303934,
+    "fail_reason": "js-rendered 404 (no title)"
+  },
+  {
+    "dedup_key": "new grad|bank ozk|software engineer ii",
+    "id": "3d0a37c33ddd05a1",
+    "company": "Bank OZK",
+    "title": "Software Engineer II",
+    "url": "https://careers-ozk.icims.com/jobs/6588/job",
+    "role_type": "new_grad",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "season": "",
+    "category": "swe",
+    "locations": [
+      "St. Petersburg, FL"
+    ],
+    "date_posted": 1790428687,
+    "date_discovered": 1796303934,
+    "last_checked": 1796303934,
+    "fail_reason": "js-rendered 404 (no title)"
   }
 ]

@@ -1,9 +1,13 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-04 08:23 UTC · 6160 live & eligible postings (showing 400); 168 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-04 17:25 UTC · 6164 live & eligible postings (showing 400); 169 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-04 | 2026-12-04 | Invitation Homes | Software Engineering Intern | Dallas, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Sb) |
+| 2026-12-04 | 2026-12-04 | Chick-fil-A | Digital Transformation and Technology Software Engineer Intern | Atlanta, GA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Se) |
+| 2026-12-04 | 2026-12-04 | Chick-fil-A | Digital Transformation & Technology Software Engineer Intern | Atlanta, GA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Sf) |
+| 2026-12-04 | 2026-12-04 | I 3 Corps | Software Engineering Intern | Huntsville, AL | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Sg) |
 | 2026-12-04 | 2026-10-27 | HCSC | Infrastructure Engineer Intern | Chicago, IL, Richardson, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1R8) |
 | 2026-12-04 | 2026-12-02 | Yazaki | Software Engineer Intern, EI Software | United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Rd) |
 | 2026-12-04 | 2026-10-31 | Voya Financial | Technology Intern | Remote, United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Rh) |
@@ -400,7 +404,3 @@ _Last updated: 2026-12-04 08:23 UTC · 6160 live & eligible postings (showing 40
 | 2026-11-25 | 2026-11-25 | Apex Technology, Inc. | Flight Software Engineering Intern | Los Angeles, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Jg) |
 | 2026-11-25 | 2026-11-24 | Aerospace Corporation | Machine Learning Engineer Undergrad Intern | El Segundo, CA, Chantilly, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Jh) |
 | 2026-11-25 | 2026-11-25 | SambaNova | AI Performance Engineer Intern | Austin, TX, San Jose, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Jj) |
-| 2026-11-25 | 2026-11-25 | SambaNova | Compiler Engineer Intern | Austin, TX, San Jose, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Jk) |
-| 2026-11-25 | 2026-11-24 | Nasdaq | Data Engineering Intern | Denver, CO | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Jl) |
-| 2026-11-25 | 2026-11-25 | Jabil | Data Scientist Intern | St. Petersburg, FL, Tampa, FL | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/1Jo) |
-| 2026-11-25 | 2026-11-25 | SambaNova | ML Infrastructure Engineer Intern | Austin, TX, San Jose, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Jp) |

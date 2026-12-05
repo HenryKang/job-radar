@@ -1,9 +1,10 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-05 07:37 UTC · 6208 live & eligible postings (showing 400); 171 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-05 16:35 UTC · 6209 live & eligible postings (showing 400); 171 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 | 2026-12-05 | Seven Research | Machine Learning Engineer Intern | New York, NY | Summer | swe | ok | [apply](https://go.vansh.nyc/1Tc) |
 | 2026-12-05 | 2026-12-04 | Ambiq | Verification Engineer Intern | Austin, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1SI) |
 | 2026-12-05 | 2026-12-04 | Tactile Medical | Digital Firmware Engineer Intern | Minneapolis, MN | Summer | swe | ok | [apply](https://go.vansh.nyc/1SK) |
 | 2026-12-05 | 2026-12-04 | McKinstry | Software Development Intern, AI | Seattle, WA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1SL) |
@@ -403,4 +404,3 @@ _Last updated: 2026-12-05 07:37 UTC · 6208 live & eligible postings (showing 40
 | 2026-11-26 | 2026-11-24 | Interstates | Control Systems Developer I | Omaha, NE | — | swe | ok | [apply](https://www.interstates.com/careers/jobs?gh_jid=4520575009&gh_jid=4520575009) |
 | 2026-11-26 | 2026-11-24 | Raytheon | Software Engineer I - E2DVA-P1-1 | Sterling, VA | — | swe | unknown | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineer-I--E2DVA-P1-1-_01888039) |
 | 2026-11-26 | 2026-11-24 | Raytheon | Software Engineer I - E2DNY-P1-1 | Binghamton, NY | — | swe | unknown | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-NY-BINGHAMTON-288--31-Lewis-Rd--LEWIS/Software-Engineer-I--E2DNY-P1-1-_01888023) |
-| 2026-11-26 | 2026-11-24 | rubrik | Software Engineer - Data Protection | Palo Alto, CA | — | swe | unknown | [apply](https://www.rubrik.com/company/careers/departments/job.8314058?gh_jid=8314058) |

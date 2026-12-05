@@ -1,9 +1,51 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-05 16:35 UTC · 6209 live & eligible postings (showing 400); 171 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-05 22:50 UTC · 6251 live & eligible postings (showing 400); 172 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 | 2026-12-04 | Reyes Coca-Cola Bottling | Data Science Intern | Niles, IL | Summer | ml_data | ok | [apply](https://go.vansh.nyc/1Te) |
+| 2026-12-05 | 2026-12-04 | Reyes Coca-Cola Bottling | Data Science Intern | Irvine, CA | Summer | ml_data | ok | [apply](https://go.vansh.nyc/1Tf) |
+| 2026-12-05 | 2026-12-04 | Amazon | Amazon Dedicated Cloud Engineer - Pyxis | Arlington, VA | — | swe | unknown | [apply](https://www.amazon.jobs/jobs/10621291/apply) |
+| 2026-12-05 | 2026-12-04 | Snap | Embedded Software Engineer - Camera - Level 3 | San Diego, CA | — | swe | unknown | [apply](https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694) |
+| 2026-12-05 | 2026-12-04 | Snap | Embedded Software Engineer - Camera - Level 3 | San Diego, CA | — | swe | unknown | [apply](https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694-1) |
+| 2026-12-05 | 2026-12-03 | Amazon | Software Dev Engineer II - AMZ27165.2 | Arlington, VA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10620097/apply) |
+| 2026-12-05 | 2026-12-03 | Amazon | Software Dev Engineer II - AMZ10455898 | Portland, OR | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10620423/apply) |
+| 2026-12-05 | 2026-12-03 | Amazon | Software Dev Engineer II - AMZ26886.3 | Austin, TX | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10620098/apply) |
+| 2026-12-05 | 2026-12-03 | Amazon | Front-End Engineer III - AMZ10563917 | Irving, TX | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10620454/apply) |
+| 2026-12-05 | 2026-12-03 | Amazon | Front-End Engineer III - AMZ10563831 | Arlington, VA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10620449/apply) |
+| 2026-12-05 | 2026-12-03 | Google | Platform Customer Engineer - SMB - Google Cloud | Atlanta, GA +1 | — | swe | ok | [apply](https://www.google.com/about/careers/applications/jobs/results/75046531895304902) |
+| 2026-12-05 | 2026-12-03 | NVIDIA | C++ Software Engineer - Chip Design Tools - New College Grad 2027 | Santa Clara, CA | — | swe | unknown | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661) |
+| 2026-12-05 | 2026-12-03 | NVIDIA | Developer Technology Engineer - Compute Compression and Data Processing - New College Grad 2027 | Santa Clara, CA | — | swe | unknown | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--Compute-Compression-and-Data-Processing---New-College-Grad-2027_JR2030999) |
+| 2026-12-05 | 2026-12-02 | Amazon | Software Dev Engineer II - AMZ27607.2 | Portland, OR | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10619450/apply) |
+| 2026-12-05 | 2026-12-02 | Amazon | Software Dev Engineer II - AMZ27754.2 | Irving, TX | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10619460/apply) |
+| 2026-12-05 | 2026-12-02 | Amazon | Software Dev Engineer II - AMZ26546.3 | Dallas, TX | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10619467/apply) |
+| 2026-12-05 | 2026-12-02 | Amazon | Software Dev Engineer II - AMZ26881.3 | San Francisco, CA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10619451/apply) |
+| 2026-12-05 | 2026-12-02 | Amazon | Software Dev Engineer II - AMZ24351.3 | New York City, NY | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10619457/apply) |
+| 2026-12-05 | 2026-12-02 | Amazon | Software Dev Engineer II - AMZ27610.2 | Austin, TX | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10619455/apply) |
+| 2026-12-05 | 2026-11-23 | Microsoft | Cloud Network Engineer - CTJ - Poly | Annapolis Junction, MD +1 | — | swe | unknown | [apply](https://apply.careers.microsoft.com/careers/job/1970393557078459) |
+| 2026-12-05 | 2026-11-05 | Amazon | Front End Engineer II - AWS Solutions | Seattle, WA | — | swe | unknown | [apply](https://www.amazon.jobs/jobs/10612240/apply) |
+| 2026-12-05 | 2026-10-10 | Roblox | Software Engineer - ROS Knowledge Discovery | San Mateo, CA | — | swe | unknown | [apply](https://careers.roblox.com/jobs/8262223?gh_jid=8262223) |
+| 2026-12-05 | 2026-12-05 | Viasat | Software Engineer- CDN Platform - Early Career | Remote - Brazil, IN | — | swe | unknown | [apply](https://careers-viasat.icims.com/jobs/8658/job) |
+| 2026-12-05 | 2026-12-04 | Affirm | Software Engineer I - Backend | Remote - USA | — | swe | ok | [apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
+| 2026-12-05 | 2026-12-04 | American Express GBT | Software Development Engineer III | Bellevue, WA | — | swe | unknown | [apply](https://travelhrportal.wd1.myworkdayjobs.com/en-US/jobs/job/Bellevue-Washington-United-States/Software-Development-Engineer-III_J-87069) |
+| 2026-12-05 | 2026-12-04 | Applied Materials | Software Engineer New College Grad - BS/MS Degree - Santa Clara - CA | Santa Clara, CA | — | swe | unknown | [apply](https://amat.wd1.myworkdayjobs.com/en-US/external/job/Santa-ClaraCA/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1) |
+| 2026-12-05 | 2026-12-04 | Becton Dickinson and Company | eLearning Content Developer | Georgia, USA +8 | — | swe | unknown | [apply](https://bdx.wd1.myworkdayjobs.com/en-US/external_career_site_usa/job/USA---Georgia---Atlanta/eLearning-Content-Developer_R-561492-1) |
+| 2026-12-05 | 2026-12-04 | CACI | Early Career NASA Spacecraft Flight Software Development Engineer | Houston, TX | — | swe | unknown | [apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Flight-Software-Development-Engineer_335800) |
+| 2026-12-05 | 2026-12-04 | Citi | Digital Android Software Engineer | Irving, TX | — | swe | unknown | [apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Digital-Android-Software-Engineer_261011577-1) |
+| 2026-12-05 | 2026-12-04 | GDIT | Applications Developer - TS/SCI with Polygraph | McLean, VA | — | swe | unknown | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-McLean/Applications-Developer---TS-SCI-with-Polygraph_RQ233565) |
+| 2026-12-05 | 2026-12-04 | Goodwill Easterseals Miami Valley | Career Developer - Opportunity Accelerator | Dayton, OH | — | swe | unknown | [apply](https://jobs.dayforcehcm.com/en-US/gesmv/candidateportal/jobs/19765) |
+| 2026-12-05 | 2026-12-04 | Home Depot | Software Engineer II - AI/ML | Remote - Georgia, USA | — | swe | unknown | [apply](https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer-II---AI-ML_Req200671) |
+| 2026-12-05 | 2026-12-04 | Leidos | Software Developer - EO/IR System Algorithm Development | Huntsville, AL | — | swe | unknown | [apply](https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Huntsville-AL/Software-Developer---EO-IR-System-Algorithm-Development_R-00198228) |
+| 2026-12-05 | 2026-12-04 | PayPal | Software Engineer - Backend Python | Austin, TX | — | swe | unknown | [apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer--Backend-Python_R0139311) |
+| 2026-12-05 | 2026-12-04 | PayPal | Software Engineer - Backend Python | Austin, TX +1 | — | swe | unknown | [apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer--Backend-Python_R0139314) |
+| 2026-12-05 | 2026-12-04 | Xfinity | Software Engineer 1 | New York City, NY | — | swe | unknown | [apply](https://comcast.wd115.myworkdayjobs.com/en-US/comcast_careers/job/NY---New-York-1407-Broadway-Floor-12/Software-Engineer-1_R450162) |
+| 2026-12-05 | 2026-12-03 | ASML | Software Quality Assurance Engineer | San Jose, CA | — | swe | unknown | [apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Software-Quality-Assurance-Engineer_J-00359233) |
+| 2026-12-05 | 2026-12-03 | Leidos | Junior Python Developer | Chantilly, VA +1 | — | swe | unknown | [apply](https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Chantilly-VA/Junior-Python-Developer_R-00183794-1) |
+| 2026-12-05 | 2026-12-03 | Motorola Solutions | Business Applications Developer | Schaumburg, IL +1 | — | swe | unknown | [apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Schaumburg-IL/Business-Applications-Developer_R70761) |
+| 2026-12-05 | 2026-12-02 | Booz Allen | Cybersecurity Firmware Engineer - Junior | Rome, NY | — | swe | unknown | [apply](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Rome-NY/Cybersecurity-Firmware-Engineer--Junior_R0254601-1) |
+| 2026-12-05 | 2026-12-02 | Leidos | Software Engineer - Tactical Decision Aids | Bethesda, MD | — | swe | unknown | [apply](https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Bethesda-MD/Software-Engineer--Tactical-Decision-Aids-_R-00198130) |
+| 2026-12-05 | 2026-12-01 | Lockheed Martin | Software Engineer Asc - Early Career | Manassas, VA | — | swe | unknown | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478257782) |
 | 2026-12-05 | 2026-12-05 | Seven Research | Machine Learning Engineer Intern | New York, NY | Summer | swe | ok | [apply](https://go.vansh.nyc/1Tc) |
 | 2026-12-05 | 2026-12-04 | Ambiq | Verification Engineer Intern | Austin, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1SI) |
 | 2026-12-05 | 2026-12-04 | Tactile Medical | Digital Firmware Engineer Intern | Minneapolis, MN | Summer | swe | ok | [apply](https://go.vansh.nyc/1SK) |
@@ -362,45 +404,3 @@ _Last updated: 2026-12-05 16:35 UTC · 6209 live & eligible postings (showing 40
 | 2026-11-27 | 2026-11-25 | UMB | IT Quantum Intern | Kansas City, MO | Summer | quant | unknown | [apply](https://go.vansh.nyc/1L8) |
 | 2026-11-26 | 2026-11-19 | NinjaHoldings | Data Science Intern | Chicago, IL | Summer | ml_data | ok | [apply](https://go.vansh.nyc/1Kf) |
 | 2026-11-26 | 2026-11-19 | NinjaHoldings | Software Engineer Intern | Chicago, IL | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Kg) |
-| 2026-11-26 | 2026-11-24 | Toshiba America Electronic Components | Firmware Engineer Intern | San Jose, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Kk) |
-| 2026-11-26 | 2026-11-24 | ViaSat | Embedded Software Engineer Intern, Government | Tempe, AZ | Summer | swe | ok | [apply](https://go.vansh.nyc/1Kl) |
-| 2026-11-26 | 2026-11-25 | Capital Blue Cross | Data Science, Analytics & AI Intern | Harrisburg, PA | Summer | ml_data | ok | [apply](https://go.vansh.nyc/1Ku) |
-| 2026-11-26 | 2026-11-25 | Capital Blue Cross | Data Engineering Intern | Harrisburg, PA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Kv) |
-| 2026-11-26 | 2026-11-25 | Roto | Creative Developer Intern | Dublin, OH | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Kx) |
-| 2026-11-26 | 2026-11-25 | Aptima Inc. (All Jobs) | AI Engineer Intern | Woburn, MA | Summer | swe | ok | [apply](https://go.vansh.nyc/1KA) |
-| 2026-11-26 | 2026-11-25 | HII | DevOps Engineer Intern | Columbia, MD | Summer | swe | ok | [apply](https://go.vansh.nyc/1KE) |
-| 2026-11-26 | 2026-11-25 | Manufacturers and Traders Trust | New Grad 2027: Technology Development Program - Software Engineering, Identity & Risk Technology | Buffalo, NY | — | swe | unknown | [apply](https://go.vansh.nyc/1Ks) |
-| 2026-11-26 | 2026-01-06 | Evolver | GenAI Engineer (Python) | Palo Alto, CA | — | swe | ok | [apply](https://go.vansh.nyc/1Kt) |
-| 2026-11-26 | 2026-11-24 | Amazon | Software Dev Engineer III - AMZ10563900 | Nashville, TN | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10612944/apply) |
-| 2026-11-26 | 2026-11-24 | Amazon | Front-End Engineer II - AMZ10590895 | Arlington, VA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10612942/apply) |
-| 2026-11-26 | 2026-11-24 | Amazon | Software Dev Engineer III - AMZ10593794 | Herndon, VA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10612941/apply) |
-| 2026-11-26 | 2026-11-24 | Amazon | Software Dev Engineer III - AMZ10564023 | Arlington, VA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10612940/apply) |
-| 2026-11-26 | 2026-11-23 | Amazon | Software Dev Engineer III - AMZ10563921 | Portland, OR | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10612077/apply) |
-| 2026-11-26 | 2026-11-22 | Amazon | Software Dev Engineer II - AMZ9878096 | Irving, TX | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10612996/apply) |
-| 2026-11-26 | 2026-11-22 | Amazon | Software Dev Engineer II - AMZ10564046 | San Luis Obispo, CA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10613011/apply) |
-| 2026-11-26 | 2026-11-06 | Amazon | Front-End Engineer - 2027 - US | Seattle, WA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10610793/apply) |
-| 2026-11-26 | 2026-10-01 | Meta | Software Engineer - Machine Learning | Remote - Menlo Park, CA | — | swe | unknown | [apply](https://www.metacareers.com/jobs/2542490782884946) |
-| 2026-11-26 | 2026-11-26 | Capital Blue Cross | Software Engineer I - Entry Level/ Early Careers | Harrisburg, PA | — | swe | unknown | [apply](https://careers-capbluecross.icims.com/jobs/5201/software-engineer-i--%28entry-level--early-careers%29/job) |
-| 2026-11-26 | 2026-11-26 | CodeRabbit | Software Engineer - New Grad | San Francisco, CA | — | swe | unknown | [apply](https://jobs.ashbyhq.com/coderabbit/50e51501-4421-496f-95ea-c793aed3bd51) |
-| 2026-11-26 | 2026-11-26 | Faropoint | Software Engineer | Hoboken, NJ | — | swe | unknown | [apply](https://job-boards.greenhouse.io/faropoint/jobs/5309821007) |
-| 2026-11-26 | 2026-11-26 | Parallel Web Systems | Early Career Software Engineer - Developer Experience | San Francisco, CA +2 | — | swe | unknown | [apply](https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c) |
-| 2026-11-26 | 2026-11-26 | Valnet | How-to Geek - Tech Writer - Windows - PC Hardware - Software & Linux | Philadelphia, PA | — | swe | unknown | [apply](https://valnettech.applytojob.com/apply/mxhbGuFUR7/Howto-Geek-Tech-Writer-Windows-PC-Hardware-Software-Linux) |
-| 2026-11-26 | 2026-11-26 | Xnurta | Full-Stack Software Engineer - Level I / Level II | Campbell, CA | — | swe | unknown | [apply](https://xnurta.rippling-ats.com/job/1078837) |
-| 2026-11-26 | 2026-11-25 | Arista Networks | Full Stack Application Developer | Cary, NC | — | swe | unknown | [apply](https://jobs.smartrecruiters.com/AristaNetworks/744000163713504-full-stack-application-developer?oga=true) |
-| 2026-11-26 | 2026-11-25 | Base Power Company | Software Engineer - Backend | Austin, TX | — | swe | unknown | [apply](https://jobs.ashbyhq.com/base-power/23bc4e94-d63c-4933-926b-edcb69138410) |
-| 2026-11-26 | 2026-11-25 | CACI | Junior Pega Application Developer | Washington, DC | — | swe | unknown | [apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Washington-DC-US/Junior-Pega-Application-Developer_335532) |
-| 2026-11-26 | 2026-11-25 | CrowdStrike | Network Development Engineer - IT Cloud & Infrastructure | Remote - USA | — | swe | unknown | [apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Remote-CA/Network-Development-Engineer--IT-Cloud---Infrastructure_R30810) |
-| 2026-11-26 | 2026-11-25 | Humana | Big Data Software Engineer | Louisville, KY +3 | — | swe | unknown | [apply](https://humana.wd5.myworkdayjobs.com/en-US/humana_external_career_site/job/Louisville-KY/Big-Data-Software-Engineer_R-436474) |
-| 2026-11-26 | 2026-11-25 | Humana | Software Engineer - Salesforce | Louisville, KY +3 | — | swe | unknown | [apply](https://humana.wd5.myworkdayjobs.com/en-US/humana_external_career_site/job/Louisville-KY/Software-Engineer--Salesforce_R-438497-1) |
-| 2026-11-26 | 2026-11-25 | Omitron | Junior Software Engineer - C++/Python | Albuquerque, NM | — | swe | ok | [apply](https://omitron.applytojob.com/apply/qBB9KHhJCA/Junior-Software-Engineer-CPython) |
-| 2026-11-26 | 2026-11-25 | Sonos | Junior Software Development Engineer - Web | Boston, MA | — | swe | unknown | [apply](https://sonos.wd1.myworkdayjobs.com/en-US/sonos/job/Boston-MA/Junior-Software-Development-Engineer--Web_R2912) |
-| 2026-11-26 | 2026-11-25 | SpaceX | Data Engineer - Application Software | Bastrop, TX | — | swe | ok | [apply](https://boards.greenhouse.io/spacex/jobs/8957969002?gh_jid=8957969002) |
-| 2026-11-26 | 2026-11-25 | Veeva Systems | Associate Software Engineer - 2027 Start Dates | Raleigh, NC | — | swe | ok | [apply](https://jobs.lever.co/veeva/7272b636-1a5e-4e4b-a0af-763d2951429f) |
-| 2026-11-26 | 2026-11-25 | XPENG | Software Engineer - Computing Platform - New Graduate | Santa Clara, CA | — | swe | ok | [apply](https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002) |
-| 2026-11-26 | 2026-11-24 | Allegion | Software Systems Engineer - Indianapolis - IN or Denver - CO | Golden, CO +3 | — | swe | unknown | [apply](https://allegion.wd5.myworkdayjobs.com/en-US/careers/job/Golden-CO/Software-Systems-Engineer---Indianapolis--IN-or-Denver--CO_JR38315) |
-| 2026-11-26 | 2026-11-24 | Dev Technology Group | M365 Front-end Developer - Web Publisher | Reston, VA | — | swe | ok | [apply](https://job-boards.greenhouse.io/devtechnology/jobs/8958794002) |
-| 2026-11-26 | 2026-11-24 | Eide Bailly | Cloud Engineer | Fargo, ND | — | swe | unknown | [apply](https://external-eidebailly.icims.com/jobs/10093/job) |
-| 2026-11-26 | 2026-11-24 | Interstates | Control Systems Developer I | Sioux Center, IA | — | swe | ok | [apply](https://www.interstates.com/careers/jobs?gh_jid=4520822009&gh_jid=4520822009) |
-| 2026-11-26 | 2026-11-24 | Interstates | Control Systems Developer I | Omaha, NE | — | swe | ok | [apply](https://www.interstates.com/careers/jobs?gh_jid=4520575009&gh_jid=4520575009) |
-| 2026-11-26 | 2026-11-24 | Raytheon | Software Engineer I - E2DVA-P1-1 | Sterling, VA | — | swe | unknown | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineer-I--E2DVA-P1-1-_01888039) |
-| 2026-11-26 | 2026-11-24 | Raytheon | Software Engineer I - E2DNY-P1-1 | Binghamton, NY | — | swe | unknown | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-NY-BINGHAMTON-288--31-Lewis-Rd--LEWIS/Software-Engineer-I--E2DNY-P1-1-_01888023) |

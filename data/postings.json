@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1796488513,
+    "date_found": 1796511029,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1796488513,
+    "date_found": 1796511029,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "ml_data",
     "sponsorship": "Other",
     "date_posted": 1791488345,
-    "date_found": 1796488513,
+    "date_found": 1796511029,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "http 404"
@@ -74,7 +74,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1791928801,
-    "date_found": 1796488513,
+    "date_found": 1796511029,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "http 404"
@@ -93,8 +93,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793810076,
-    "date_found": 1796488513,
+    "date_posted": 1793746189,
+    "date_found": 1796511029,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -113,8 +113,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793810076,
-    "date_found": 1796488513,
+    "date_posted": 1793746189,
+    "date_found": 1796511029,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -133,8 +133,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1792600476,
-    "date_found": 1796488513,
+    "date_posted": 1792536589,
+    "date_found": 1796511029,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -153,8 +153,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1791563676,
-    "date_found": 1796488513,
+    "date_posted": 1791499789,
+    "date_found": 1796511029,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -173,8 +173,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1790354076,
-    "date_found": 1796488513,
+    "date_posted": 1790290189,
+    "date_found": 1796511029,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -193,8 +193,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1789144476,
-    "date_found": 1796488513,
+    "date_posted": 1789080589,
+    "date_found": 1796511029,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -214,7 +214,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1796488513,
+    "date_found": 1796511029,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -233,8 +233,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1795710876,
-    "date_found": 1796488513,
+    "date_posted": 1795646989,
+    "date_found": 1796511029,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -254,10 +254,870 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1796488513,
+    "date_found": 1796511029,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "cd3e50d06a6a8fca",
+    "dedup_key": "intern|reyes coca cola bottling|data science intern",
+    "company": "Reyes Coca-Cola Bottling",
+    "title": "Data Science Intern",
+    "locations": [
+      "Niles, IL"
+    ],
+    "url": "https://go.vansh.nyc/1Te",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "ml_data",
+    "sponsorship": "Does Not Offer Sponsorship",
+    "date_posted": 1796388056,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "aa33e3fb7cc871d9",
+    "dedup_key": "intern|reyes coca cola bottling|data science intern",
+    "company": "Reyes Coca-Cola Bottling",
+    "title": "Data Science Intern",
+    "locations": [
+      "Irvine, CA"
+    ],
+    "url": "https://go.vansh.nyc/1Tf",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "ml_data",
+    "sponsorship": "Does Not Offer Sponsorship",
+    "date_posted": 1796388056,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "8c4f2ad335ef38bc",
+    "dedup_key": "new grad|10 netscout|software development engineer master s",
+    "company": "10 NetScout",
+    "title": "Software Development Engineer (Master's)",
+    "locations": [
+      "– Westford, MA"
+    ],
+    "url": "https://go.vansh.nyc/1Ti",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796361368,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "grad_only",
+    "elig_reason": "grad-level title"
+  },
+  {
+    "id": "609728e8dfe2a565",
+    "dedup_key": "new grad|amazon|amazon dedicated cloud engineer pyxis",
+    "company": "Amazon",
+    "title": "Amazon Dedicated Cloud Engineer - Pyxis",
+    "locations": [
+      "Arlington, VA"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10621291/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796424589,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "055060b8309467b6",
+    "dedup_key": "new grad|snap|embedded software engineer camera level 3",
+    "company": "Snap",
+    "title": "Embedded Software Engineer - Camera - Level 3",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796424589,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "97d1cc2d8bf99b2c",
+    "dedup_key": "new grad|snap|embedded software engineer camera level 3",
+    "company": "Snap",
+    "title": "Embedded Software Engineer - Camera - Level 3",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/San-Diego-California/Embedded-Software-Engineer--Camera--Level-3_R0047694-1",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796424589,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "f9f42ef9ca73c9fd",
+    "dedup_key": "new grad|amazon|software dev engineer ii amz27165 2",
+    "company": "Amazon",
+    "title": "Software Dev Engineer II - AMZ27165.2",
+    "locations": [
+      "Arlington, VA"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10620097/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796338189,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "378c75fc6567de8e",
+    "dedup_key": "new grad|amazon|software dev engineer ii amz10455898",
+    "company": "Amazon",
+    "title": "Software Dev Engineer II - AMZ10455898",
+    "locations": [
+      "Portland, OR"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10620423/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796338189,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "f08f412be45b5ea8",
+    "dedup_key": "new grad|amazon|software dev engineer ii amz26886 3",
+    "company": "Amazon",
+    "title": "Software Dev Engineer II - AMZ26886.3",
+    "locations": [
+      "Austin, TX"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10620098/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796338189,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "09ed88b23915bf88",
+    "dedup_key": "new grad|amazon|front end engineer iii amz10563917",
+    "company": "Amazon",
+    "title": "Front-End Engineer III - AMZ10563917",
+    "locations": [
+      "Irving, TX"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10620454/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796338189,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "aaa5456b4207bd51",
+    "dedup_key": "new grad|amazon|front end engineer iii amz10563831",
+    "company": "Amazon",
+    "title": "Front-End Engineer III - AMZ10563831",
+    "locations": [
+      "Arlington, VA"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10620449/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796338189,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "6ab81db8740f46f1",
+    "dedup_key": "new grad|google|platform customer engineer smb google cloud",
+    "company": "Google",
+    "title": "Platform Customer Engineer - SMB - Google Cloud",
+    "locations": [
+      "Atlanta, GA +1"
+    ],
+    "url": "https://www.google.com/about/careers/applications/jobs/results/75046531895304902",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796338189,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "9a084b246d049842",
+    "dedup_key": "new grad|nvidia|c software engineer chip design tools new college grad 2027",
+    "company": "NVIDIA",
+    "title": "C++ Software Engineer - Chip Design Tools - New College Grad 2027",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796338189,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "7891fc3b37b35c4b",
+    "dedup_key": "new grad|nvidia|developer technology engineer compute compression and data processing new college grad 2027",
+    "company": "NVIDIA",
+    "title": "Developer Technology Engineer - Compute Compression and Data Processing - New College Grad 2027",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--Compute-Compression-and-Data-Processing---New-College-Grad-2027_JR2030999",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796338189,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "bb8c600683f46d8d",
+    "dedup_key": "new grad|amazon|software dev engineer ii amz27607 2",
+    "company": "Amazon",
+    "title": "Software Dev Engineer II - AMZ27607.2",
+    "locations": [
+      "Portland, OR"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10619450/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796251789,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "b21c5e02052441a5",
+    "dedup_key": "new grad|amazon|software dev engineer ii amz27754 2",
+    "company": "Amazon",
+    "title": "Software Dev Engineer II - AMZ27754.2",
+    "locations": [
+      "Irving, TX"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10619460/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796251789,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "94e3ec10f8851d6a",
+    "dedup_key": "new grad|amazon|software dev engineer ii amz26546 3",
+    "company": "Amazon",
+    "title": "Software Dev Engineer II - AMZ26546.3",
+    "locations": [
+      "Dallas, TX"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10619467/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796251789,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "f39c233ff60266b1",
+    "dedup_key": "new grad|amazon|software dev engineer ii amz26881 3",
+    "company": "Amazon",
+    "title": "Software Dev Engineer II - AMZ26881.3",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10619451/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796251789,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "c70309ea92264f5e",
+    "dedup_key": "new grad|amazon|software dev engineer ii amz24351 3",
+    "company": "Amazon",
+    "title": "Software Dev Engineer II - AMZ24351.3",
+    "locations": [
+      "New York City, NY"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10619457/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796251789,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "3fc1ca559152bb95",
+    "dedup_key": "new grad|amazon|software dev engineer ii amz27610 2",
+    "company": "Amazon",
+    "title": "Software Dev Engineer II - AMZ27610.2",
+    "locations": [
+      "Austin, TX"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10619455/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796251789,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "4a507480384f1b0d",
+    "dedup_key": "new grad|microsoft|cloud network engineer ctj poly",
+    "company": "Microsoft",
+    "title": "Cloud Network Engineer - CTJ - Poly",
+    "locations": [
+      "Annapolis Junction, MD +1"
+    ],
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557078459",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1795474189,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "5d9548ae94cb92f8",
+    "dedup_key": "new grad|amazon|front end engineer ii aws solutions",
+    "company": "Amazon",
+    "title": "Front End Engineer II - AWS Solutions",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10612240/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1793918989,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "58cf1790ee7c7afd",
+    "dedup_key": "new grad|roblox|software engineer ros knowledge discovery",
+    "company": "Roblox",
+    "title": "Software Engineer - ROS Knowledge Discovery",
+    "locations": [
+      "San Mateo, CA"
+    ],
+    "url": "https://careers.roblox.com/jobs/8262223?gh_jid=8262223",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1791672589,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "fetch failed: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "id": "9edd20ef85ccc321",
+    "dedup_key": "new grad|viasat|software engineer cdn platform early career",
+    "company": "Viasat",
+    "title": "Software Engineer- CDN Platform - Early Career",
+    "locations": [
+      "Remote - Brazil, IN"
+    ],
+    "url": "https://careers-viasat.icims.com/jobs/8658/job",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796510989,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "4f6f827e3faf601b",
+    "dedup_key": "new grad|affirm|software engineer i backend",
+    "company": "Affirm",
+    "title": "Software Engineer I - Backend",
+    "locations": [
+      "Remote - USA"
+    ],
+    "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796424589,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "greenhouse api: undergrad markers"
+  },
+  {
+    "id": "e59aebf4b86f4eb6",
+    "dedup_key": "new grad|american express gbt|software development engineer iii",
+    "company": "American Express GBT",
+    "title": "Software Development Engineer III",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "url": "https://travelhrportal.wd1.myworkdayjobs.com/en-US/jobs/job/Bellevue-Washington-United-States/Software-Development-Engineer-III_J-87069",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796424589,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "6969805495446b32",
+    "dedup_key": "new grad|applied materials|software engineer new college grad bs ms degree santa clara ca",
+    "company": "Applied Materials",
+    "title": "Software Engineer New College Grad - BS/MS Degree - Santa Clara - CA",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "url": "https://amat.wd1.myworkdayjobs.com/en-US/external/job/Santa-ClaraCA/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796424589,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "cf7777a67dc1eb7a",
+    "dedup_key": "new grad|becton dickinson and company|elearning content developer",
+    "company": "Becton Dickinson and Company",
+    "title": "eLearning Content Developer",
+    "locations": [
+      "Georgia, USA +8"
+    ],
+    "url": "https://bdx.wd1.myworkdayjobs.com/en-US/external_career_site_usa/job/USA---Georgia---Atlanta/eLearning-Content-Developer_R-561492-1",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796424589,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "74f1b3d9c351de4d",
+    "dedup_key": "new grad|caci|early career nasa spacecraft flight software development engineer",
+    "company": "CACI",
+    "title": "Early Career NASA Spacecraft Flight Software Development Engineer",
+    "locations": [
+      "Houston, TX"
+    ],
+    "url": "https://caci.wd1.myworkdayjobs.com/en-US/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Flight-Software-Development-Engineer_335800",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796424589,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "7828e85a43ad85a7",
+    "dedup_key": "new grad|citi|digital android software engineer",
+    "company": "Citi",
+    "title": "Digital Android Software Engineer",
+    "locations": [
+      "Irving, TX"
+    ],
+    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Digital-Android-Software-Engineer_261011577-1",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796424589,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "d893fcb76784c9b9",
+    "dedup_key": "new grad|gdit|applications developer ts sci with polygraph",
+    "company": "GDIT",
+    "title": "Applications Developer - TS/SCI with Polygraph",
+    "locations": [
+      "McLean, VA"
+    ],
+    "url": "https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-McLean/Applications-Developer---TS-SCI-with-Polygraph_RQ233565",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796424589,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "d5161785174fa1d1",
+    "dedup_key": "new grad|goodwill easterseals miami valley|career developer opportunity accelerator",
+    "company": "Goodwill Easterseals Miami Valley",
+    "title": "Career Developer - Opportunity Accelerator",
+    "locations": [
+      "Dayton, OH"
+    ],
+    "url": "https://jobs.dayforcehcm.com/en-US/gesmv/candidateportal/jobs/19765",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796424589,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "2e3f25a598741cc8",
+    "dedup_key": "new grad|home depot|software engineer ii ai ml",
+    "company": "Home Depot",
+    "title": "Software Engineer II - AI/ML",
+    "locations": [
+      "Remote - Georgia, USA"
+    ],
+    "url": "https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer-II---AI-ML_Req200671",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796424589,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "8cbe88dd55ba4ba5",
+    "dedup_key": "new grad|leidos|software developer eo ir system algorithm development",
+    "company": "Leidos",
+    "title": "Software Developer - EO/IR System Algorithm Development",
+    "locations": [
+      "Huntsville, AL"
+    ],
+    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Huntsville-AL/Software-Developer---EO-IR-System-Algorithm-Development_R-00198228",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796424589,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "55238b585b3c8f06",
+    "dedup_key": "new grad|paypal|software engineer backend python",
+    "company": "PayPal",
+    "title": "Software Engineer - Backend Python",
+    "locations": [
+      "Austin, TX"
+    ],
+    "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer--Backend-Python_R0139311",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796424589,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "a8f860315b404378",
+    "dedup_key": "new grad|paypal|software engineer backend python",
+    "company": "PayPal",
+    "title": "Software Engineer - Backend Python",
+    "locations": [
+      "Austin, TX +1"
+    ],
+    "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer--Backend-Python_R0139314",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796424589,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "f7bcbd53f2c26f00",
+    "dedup_key": "new grad|xfinity|software engineer 1",
+    "company": "Xfinity",
+    "title": "Software Engineer 1",
+    "locations": [
+      "New York City, NY"
+    ],
+    "url": "https://comcast.wd115.myworkdayjobs.com/en-US/comcast_careers/job/NY---New-York-1407-Broadway-Floor-12/Software-Engineer-1_R450162",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796424589,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "3db96985e42fd0a8",
+    "dedup_key": "new grad|asml|software quality assurance engineer",
+    "company": "ASML",
+    "title": "Software Quality Assurance Engineer",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "url": "https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Software-Quality-Assurance-Engineer_J-00359233",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796338189,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "8cb0fbe8b747b9b4",
+    "dedup_key": "new grad|leidos|junior python developer",
+    "company": "Leidos",
+    "title": "Junior Python Developer",
+    "locations": [
+      "Chantilly, VA +1"
+    ],
+    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Chantilly-VA/Junior-Python-Developer_R-00183794-1",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796338189,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "cd1242a89e36ce2a",
+    "dedup_key": "new grad|motorola solutions|business applications developer",
+    "company": "Motorola Solutions",
+    "title": "Business Applications Developer",
+    "locations": [
+      "Schaumburg, IL +1"
+    ],
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Schaumburg-IL/Business-Applications-Developer_R70761",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796338189,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "d15a426e67364b4a",
+    "dedup_key": "new grad|booz allen|cybersecurity firmware engineer junior",
+    "company": "Booz Allen",
+    "title": "Cybersecurity Firmware Engineer - Junior",
+    "locations": [
+      "Rome, NY"
+    ],
+    "url": "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Rome-NY/Cybersecurity-Firmware-Engineer--Junior_R0254601-1",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796251789,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "efb93989d047a8dc",
+    "dedup_key": "new grad|leidos|software engineer tactical decision aids",
+    "company": "Leidos",
+    "title": "Software Engineer - Tactical Decision Aids",
+    "locations": [
+      "Bethesda, MD"
+    ],
+    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Bethesda-MD/Software-Engineer--Tactical-Decision-Aids-_R-00198130",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796251789,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "a18ef5154dc8a7a1",
+    "dedup_key": "new grad|lockheed martin|software engineer asc early career",
+    "company": "Lockheed Martin",
+    "title": "Software Engineer Asc - Early Career",
+    "locations": [
+      "Manassas, VA"
+    ],
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478257782",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796165389,
+    "date_found": 1796511029,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
   },
   {
     "id": "15f54abb513aaee5",

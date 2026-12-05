@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1796429431,
+    "date_found": 1796456238,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1796429431,
+    "date_found": 1796456238,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "ml_data",
     "sponsorship": "Other",
     "date_posted": 1791488345,
-    "date_found": 1796429431,
+    "date_found": 1796456238,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "http 404"
@@ -74,7 +74,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1791928801,
-    "date_found": 1796429431,
+    "date_found": 1796456238,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "http 404"
@@ -93,8 +93,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793751004,
-    "date_found": 1796429431,
+    "date_posted": 1793777801,
+    "date_found": 1796456238,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -113,8 +113,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793751004,
-    "date_found": 1796429431,
+    "date_posted": 1793777801,
+    "date_found": 1796456238,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -133,8 +133,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1792541404,
-    "date_found": 1796429431,
+    "date_posted": 1792568201,
+    "date_found": 1796456238,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -153,8 +153,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1791504604,
-    "date_found": 1796429431,
+    "date_posted": 1791531401,
+    "date_found": 1796456238,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -173,8 +173,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1790295004,
-    "date_found": 1796429431,
+    "date_posted": 1790321801,
+    "date_found": 1796456238,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -193,8 +193,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1789085404,
-    "date_found": 1796429431,
+    "date_posted": 1789112201,
+    "date_found": 1796456238,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -214,7 +214,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1796429431,
+    "date_found": 1796456238,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -233,8 +233,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1795651804,
-    "date_found": 1796429431,
+    "date_posted": 1795678601,
+    "date_found": 1796456238,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -254,10 +254,311 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1796429431,
+    "date_found": 1796456238,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "15f54abb513aaee5",
+    "dedup_key": "new grad|lucid motors|software support engineer",
+    "company": "Lucid Motors",
+    "title": "Software Support Engineer",
+    "locations": [
+      "Newark, CA"
+    ],
+    "url": "https://lucidmotors.com/careers/search/5311682007?gh_jid=5311682007",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796456201,
+    "date_found": 1796456238,
+    "alive": false,
+    "eligibility": "na",
+    "elig_reason": "closed: 'no longer accepting'"
+  },
+  {
+    "id": "58d9f2e2e5ec81d2",
+    "dedup_key": "intern|ambiq|verification engineer intern",
+    "company": "Ambiq",
+    "title": "Verification Engineer Intern",
+    "locations": [
+      "Austin, TX"
+    ],
+    "url": "https://go.vansh.nyc/1SI",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796403123,
+    "date_found": 1796456238,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "a0042eeb4e91588f",
+    "dedup_key": "intern|tactile medical|digital firmware engineer intern",
+    "company": "Tactile Medical",
+    "title": "Digital Firmware Engineer Intern",
+    "locations": [
+      "Minneapolis, MN"
+    ],
+    "url": "https://go.vansh.nyc/1SK",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796422719,
+    "date_found": 1796456238,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "df28dbf0e29fe1c0",
+    "dedup_key": "intern|mckinstry|software development intern ai",
+    "company": "McKinstry",
+    "title": "Software Development Intern, AI",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://go.vansh.nyc/1SL",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796426657,
+    "date_found": 1796456238,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "97a92a3decff7571",
+    "dedup_key": "intern|tactile medical|salesforce software engineer intern",
+    "company": "Tactile Medical",
+    "title": "Salesforce Software Engineer Intern",
+    "locations": [
+      "Minneapolis, MN"
+    ],
+    "url": "https://go.vansh.nyc/1SN",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796423443,
+    "date_found": 1796456238,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "70cfe0273bdba89f",
+    "dedup_key": "intern|mckinstry|ai software development intern",
+    "company": "McKinstry",
+    "title": "AI Software Development Intern",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://go.vansh.nyc/1SQ",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796429335,
+    "date_found": 1796456238,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "452bb8de3b06a79a",
+    "dedup_key": "intern|dlh corporation|ai technology support intern",
+    "company": "DLH Corporation",
+    "title": "AI & Technology Support Intern",
+    "locations": [
+      "Remote",
+      "United States"
+    ],
+    "url": "https://go.vansh.nyc/1ST",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796408233,
+    "date_found": 1796456238,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "85bccb3a01d1cee5",
+    "dedup_key": "intern|teradyne|software engineering intern",
+    "company": "Teradyne",
+    "title": "Software Engineering Intern",
+    "locations": [
+      "Tualatin, OR"
+    ],
+    "url": "https://go.vansh.nyc/1SU",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796317032,
+    "date_found": 1796456238,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "85d8913450c319b7",
+    "dedup_key": "intern|teza technologies|quantitative research intern",
+    "company": "Teza Technologies",
+    "title": "Quantitative Research Intern",
+    "locations": [
+      "Austin, TX"
+    ],
+    "url": "https://go.vansh.nyc/1SW",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "quant",
+    "sponsorship": "Other",
+    "date_posted": 1796342400,
+    "date_found": 1796456238,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "d0e9c04f4ade51ff",
+    "dedup_key": "intern|terrapower|ai developer intern hr technology and workforce intelligence",
+    "company": "TerraPower",
+    "title": "AI Developer Intern, HR Technology and Workforce Intelligence",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "url": "https://go.vansh.nyc/1SX",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796419292,
+    "date_found": 1796456238,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "c0fe3dba89aae93a",
+    "dedup_key": "intern|terrapower|digital twin developer intern",
+    "company": "TerraPower",
+    "title": "Digital Twin Developer Intern",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "url": "https://go.vansh.nyc/1SY",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796421579,
+    "date_found": 1796456238,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "5dd18520865747ea",
+    "dedup_key": "intern|terrapower|ai developer intern finance",
+    "company": "TerraPower",
+    "title": "AI Developer Intern, Finance",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "url": "https://go.vansh.nyc/1T0",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796420948,
+    "date_found": 1796456238,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "e10a79f8a69186ca",
+    "dedup_key": "intern|starfish space|software engineer intern",
+    "company": "Starfish Space",
+    "title": "Software Engineer Intern",
+    "locations": [
+      "Tukwila, WA"
+    ],
+    "url": "https://go.vansh.nyc/1T4",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796428800,
+    "date_found": 1796456238,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "f4a50c437ee6e8f2",
+    "dedup_key": "intern|air combat effectiveness consulting group|ai application developer intern",
+    "company": "Air Combat Effectiveness Consulting Group",
+    "title": "AI Application Developer Intern",
+    "locations": [
+      "Manchester, NH"
+    ],
+    "url": "https://go.vansh.nyc/1T5",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796342400,
+    "date_found": 1796456238,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "c6f0a8e525857422",
+    "dedup_key": "new grad|mead hunt|junior automation ai solutions developer",
+    "company": "Mead & Hunt",
+    "title": "Junior Automation & AI Solutions Developer",
+    "locations": [
+      "Milwaukee, WI"
+    ],
+    "url": "https://go.vansh.nyc/1SS",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Does Not Offer Sponsorship",
+    "date_posted": 1796410260,
+    "date_found": 1796456238,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
   },
   {
     "id": "93de2738b8c660f3",
@@ -605,26 +906,6 @@
     "alive": true,
     "eligibility": "unknown",
     "elig_reason": "no clear disqualifier"
-  },
-  {
-    "id": "15f54abb513aaee5",
-    "dedup_key": "new grad|lucid motors|software support engineer",
-    "company": "Lucid Motors",
-    "title": "Software Support Engineer",
-    "locations": [
-      "Newark, CA"
-    ],
-    "url": "https://lucidmotors.com/careers/search/5311682007?gh_jid=5311682007",
-    "season": "",
-    "source": "agg:speedyapply-newgrad2027-usa",
-    "role_type": "new_grad",
-    "category": "swe",
-    "sponsorship": "",
-    "date_posted": 1796429404,
-    "date_found": 1796429431,
-    "alive": false,
-    "eligibility": "na",
-    "elig_reason": "closed: 'no longer accepting'"
   },
   {
     "id": "a646795adcec3ecd",

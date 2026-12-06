@@ -1,9 +1,13 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-05 22:50 UTC · 6251 live & eligible postings (showing 400); 172 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-06 03:54 UTC · 6255 live & eligible postings (showing 400); 172 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-06 | 2026-12-05 | US Foods | Application Developer Intern | Rosemont, IL, Remote, United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Tj) |
+| 2026-12-06 | 2026-12-04 | Parsons | Data Science Intern | Huntsville, AL | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/1Tm) |
+| 2026-12-06 | 2026-12-04 | Crane Co. | Software Engineer Intern | Lynnwood, WA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Tp) |
+| 2026-12-06 | 2026-12-04 | Waste Isolation Pilot Plant | Junior Application Developer | Carlsbad, NM | — | swe | ok | [apply](https://go.vansh.nyc/1Tq) |
 | 2026-12-05 | 2026-12-04 | Reyes Coca-Cola Bottling | Data Science Intern | Niles, IL | Summer | ml_data | ok | [apply](https://go.vansh.nyc/1Te) |
 | 2026-12-05 | 2026-12-04 | Reyes Coca-Cola Bottling | Data Science Intern | Irvine, CA | Summer | ml_data | ok | [apply](https://go.vansh.nyc/1Tf) |
 | 2026-12-05 | 2026-12-04 | Amazon | Amazon Dedicated Cloud Engineer - Pyxis | Arlington, VA | — | swe | unknown | [apply](https://www.amazon.jobs/jobs/10621291/apply) |
@@ -400,7 +404,3 @@ _Last updated: 2026-12-05 22:50 UTC · 6251 live & eligible postings (showing 40
 | 2026-11-27 | 2026-11-24 | Samsung | Data Engineer Intern | Plano, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1L3) |
 | 2026-11-27 | 2026-11-24 | Samsung | Software Development Engineer Intern | Mountain View, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1L4) |
 | 2026-11-27 | 2026-11-24 | The Toro Company | Data Science Intern | Bloomington, MN | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/1L5) |
-| 2026-11-27 | 2026-11-24 | PricewaterhouseCoopers (PwC) | Software Engineering Intern, Tax Innovation Delivery Experience (TIDE) | United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/1L7) |
-| 2026-11-27 | 2026-11-25 | UMB | IT Quantum Intern | Kansas City, MO | Summer | quant | unknown | [apply](https://go.vansh.nyc/1L8) |
-| 2026-11-26 | 2026-11-19 | NinjaHoldings | Data Science Intern | Chicago, IL | Summer | ml_data | ok | [apply](https://go.vansh.nyc/1Kf) |
-| 2026-11-26 | 2026-11-19 | NinjaHoldings | Software Engineer Intern | Chicago, IL | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Kg) |

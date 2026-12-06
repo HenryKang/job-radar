@@ -1,9 +1,11 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-06 13:20 UTC · 6258 live & eligible postings (showing 400); 172 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-06 21:29 UTC · 6260 live & eligible postings (showing 400); 172 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-06 | 2026-12-03 | Oracle | Site Reliability Engineer 1 | Nashville, TN | — | swe | unknown | [apply](https://go.vansh.nyc/1TG) |
+| 2026-12-06 | 2026-12-05 | Invesco | Associate Quant Developer-Fixed Income - Downer Grove - IL | Downers Grove, IL | — | swe | unknown | [apply](https://invesco.wd1.myworkdayjobs.com/en-US/ivz/job/Downers-Grove-Illinois/Associate-Quant-Developer-Fixed-Income--Downer-Grove--IL-_R-15991) |
 | 2026-12-06 | 2026-12-06 | RGA Reinsurance Company | Global Technology Intern | Creve Coeur, MO | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Tr) |
 | 2026-12-06 | 2026-12-06 | NetApp | Software Engineer, Systems | Research Triangle Park, NC | — | swe | unknown | [apply](https://go.vansh.nyc/1Tz) |
 | 2026-12-06 | 2026-12-06 | NetApp | Software Engineer, Cloud | Research Triangle Park, NC | — | swe | unknown | [apply](https://go.vansh.nyc/1TA) |
@@ -402,5 +404,3 @@ _Last updated: 2026-12-06 13:20 UTC · 6258 live & eligible postings (showing 40
 | 2026-11-27 | 2026-11-26 | Revvity | Software Engineering Intern, In Vivo Imaging | Morrisville, NC | Summer | swe | unknown | [apply](https://go.vansh.nyc/1KR) |
 | 2026-11-27 | 2026-11-24 | Genentech | Software Engineer Intern, Robotics Lab Automation | South San Francisco, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1KV) |
 | 2026-11-27 | 2026-11-25 | RTX | FPGA Electrical Engineer Intern | El Segundo, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1KX) |
-| 2026-11-27 | 2026-11-26 | ASML | Timing and Energy Software Intern | San Diego, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1KY) |
-| 2026-11-27 | 2026-11-24 | RTX | Embedded System Engineering Intern | Windsor Locks, CT | Summer | swe | unknown | [apply](https://go.vansh.nyc/1L2) |

@@ -1,9 +1,12 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-06 03:54 UTC · 6255 live & eligible postings (showing 400); 172 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-06 13:20 UTC · 6258 live & eligible postings (showing 400); 172 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-06 | 2026-12-06 | RGA Reinsurance Company | Global Technology Intern | Creve Coeur, MO | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Tr) |
+| 2026-12-06 | 2026-12-06 | NetApp | Software Engineer, Systems | Research Triangle Park, NC | — | swe | unknown | [apply](https://go.vansh.nyc/1Tz) |
+| 2026-12-06 | 2026-12-06 | NetApp | Software Engineer, Cloud | Research Triangle Park, NC | — | swe | unknown | [apply](https://go.vansh.nyc/1TA) |
 | 2026-12-06 | 2026-12-05 | US Foods | Application Developer Intern | Rosemont, IL, Remote, United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Tj) |
 | 2026-12-06 | 2026-12-04 | Parsons | Data Science Intern | Huntsville, AL | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/1Tm) |
 | 2026-12-06 | 2026-12-04 | Crane Co. | Software Engineer Intern | Lynnwood, WA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Tp) |
@@ -401,6 +404,3 @@ _Last updated: 2026-12-06 03:54 UTC · 6255 live & eligible postings (showing 40
 | 2026-11-27 | 2026-11-25 | RTX | FPGA Electrical Engineer Intern | El Segundo, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1KX) |
 | 2026-11-27 | 2026-11-26 | ASML | Timing and Energy Software Intern | San Diego, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1KY) |
 | 2026-11-27 | 2026-11-24 | RTX | Embedded System Engineering Intern | Windsor Locks, CT | Summer | swe | unknown | [apply](https://go.vansh.nyc/1L2) |
-| 2026-11-27 | 2026-11-24 | Samsung | Data Engineer Intern | Plano, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1L3) |
-| 2026-11-27 | 2026-11-24 | Samsung | Software Development Engineer Intern | Mountain View, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1L4) |
-| 2026-11-27 | 2026-11-24 | The Toro Company | Data Science Intern | Bloomington, MN | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/1L5) |

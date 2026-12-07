@@ -1,9 +1,15 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-07 02:53 UTC · 6260 live & eligible postings (showing 400); 172 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-07 13:08 UTC · 6266 live & eligible postings (showing 400); 172 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 | 2026-12-04 | Saab | Systems Engineering Co-op | East Syracuse, NY | Summer | swe | unknown | [apply](https://go.vansh.nyc/1TL) |
+| 2026-12-07 | 2026-12-07 | NCR Voyix | Software Engineer Intern | Atlanta, GA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1TP) |
+| 2026-12-07 | 2026-12-06 | Solventum | Data Science Intern | Eagan, MN | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/1TT) |
+| 2026-12-07 | 2026-12-07 | Shield AI | New Grad 2027: Engineer I, Software Integration | Arlington, VA | — | swe | unknown | [apply](https://go.vansh.nyc/1TQ) |
+| 2026-12-07 | 2026-12-07 | Vals AI | Platform Engineer | San Francisco, CA | — | swe | unknown | [apply](https://go.vansh.nyc/1TR) |
+| 2026-12-07 | 2026-12-07 | Microsoft | New Grad 2027: Software Engineering, CoreAI | Remote | — | swe | unknown | [apply](https://go.vansh.nyc/1TU) |
 | 2026-12-06 | 2026-12-03 | Oracle | Site Reliability Engineer 1 | Nashville, TN | — | swe | unknown | [apply](https://go.vansh.nyc/1TG) |
 | 2026-12-06 | 2026-12-05 | Invesco | Associate Quant Developer-Fixed Income - Downer Grove - IL | Downers Grove, IL | — | swe | unknown | [apply](https://invesco.wd1.myworkdayjobs.com/en-US/ivz/job/Downers-Grove-Illinois/Associate-Quant-Developer-Fixed-Income--Downer-Grove--IL-_R-15991) |
 | 2026-12-06 | 2026-12-06 | RGA Reinsurance Company | Global Technology Intern | Creve Coeur, MO | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Tr) |
@@ -398,9 +404,3 @@ _Last updated: 2026-12-07 02:53 UTC · 6260 live & eligible postings (showing 40
 | 2026-11-27 | 2026-11-26 | M&T Bank | New Grad 2027: Technology Development Program - Software Engineering (Commercial Application Development) | Buffalo, NY | — | swe | unknown | [apply](https://go.vansh.nyc/1Lm) |
 | 2026-11-27 | 2026-11-26 | M&T Bank | New Grad 2027: Technology Development Program - Software Engineering (AI & Engineering Platforms) | Buffalo, NY | — | swe | unknown | [apply](https://go.vansh.nyc/1Ln) |
 | 2026-11-27 | 2026-11-13 | ICONIQ Capital | AI Engineer Intern | New York, NY | Summer | swe | ok | [apply](https://go.vansh.nyc/1KM) |
-| 2026-11-27 | 2026-11-16 | ICONIQ Capital | Data Science Intern | San Francisco, CA | Summer | ml_data | ok | [apply](https://go.vansh.nyc/1KN) |
-| 2026-11-27 | 2026-11-16 | ICONIQ Capital | Engineering Intern | San Francisco, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/1KP) |
-| 2026-11-27 | 2026-11-26 | ASML | Software Engineer Intern | San Diego, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1KQ) |
-| 2026-11-27 | 2026-11-26 | Revvity | Software Engineering Intern, In Vivo Imaging | Morrisville, NC | Summer | swe | unknown | [apply](https://go.vansh.nyc/1KR) |
-| 2026-11-27 | 2026-11-24 | Genentech | Software Engineer Intern, Robotics Lab Automation | South San Francisco, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1KV) |
-| 2026-11-27 | 2026-11-25 | RTX | FPGA Electrical Engineer Intern | El Segundo, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1KX) |

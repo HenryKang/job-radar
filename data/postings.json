@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1796611976,
+    "date_found": 1796648909,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1796611976,
+    "date_found": 1796648909,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "ml_data",
     "sponsorship": "Other",
     "date_posted": 1791488345,
-    "date_found": 1796611976,
+    "date_found": 1796648909,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "http 404"
@@ -74,7 +74,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1791928801,
-    "date_found": 1796611976,
+    "date_found": 1796648909,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "http 404"
@@ -93,8 +93,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793760732,
-    "date_found": 1796611976,
+    "date_posted": 1793797673,
+    "date_found": 1796648909,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -113,8 +113,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793760732,
-    "date_found": 1796611976,
+    "date_posted": 1793797673,
+    "date_found": 1796648909,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -133,8 +133,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1792551132,
-    "date_found": 1796611976,
+    "date_posted": 1792588073,
+    "date_found": 1796648909,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -153,8 +153,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1791514332,
-    "date_found": 1796611976,
+    "date_posted": 1791551273,
+    "date_found": 1796648909,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -173,8 +173,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1790304732,
-    "date_found": 1796611976,
+    "date_posted": 1790341673,
+    "date_found": 1796648909,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -193,8 +193,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1789095132,
-    "date_found": 1796611976,
+    "date_posted": 1789132073,
+    "date_found": 1796648909,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -214,7 +214,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1796611976,
+    "date_found": 1796648909,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -233,8 +233,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1795661532,
-    "date_found": 1796611976,
+    "date_posted": 1795698473,
+    "date_found": 1796648909,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -254,10 +254,130 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1796611976,
+    "date_found": 1796648909,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "96e520472d870ae7",
+    "dedup_key": "intern|saab|systems engineering co op",
+    "company": "Saab",
+    "title": "Systems Engineering Co-op",
+    "locations": [
+      "East Syracuse, NY"
+    ],
+    "url": "https://go.vansh.nyc/1TL",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796426981,
+    "date_found": 1796648909,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "f8252ebe9f0df501",
+    "dedup_key": "intern|ncr voyix|software engineer intern",
+    "company": "NCR Voyix",
+    "title": "Software Engineer Intern",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "url": "https://go.vansh.nyc/1TP",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796601600,
+    "date_found": 1796648909,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "7ca2696c813bf846",
+    "dedup_key": "intern|solventum|data science intern",
+    "company": "Solventum",
+    "title": "Data Science Intern",
+    "locations": [
+      "Eagan, MN"
+    ],
+    "url": "https://go.vansh.nyc/1TT",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "ml_data",
+    "sponsorship": "Other",
+    "date_posted": 1796515200,
+    "date_found": 1796648909,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "9cb5fd36cbd94047",
+    "dedup_key": "new grad|shield ai|new grad 2027 engineer i software integration",
+    "company": "Shield AI",
+    "title": "New Grad 2027: Engineer I, Software Integration",
+    "locations": [
+      "Arlington, VA"
+    ],
+    "url": "https://go.vansh.nyc/1TQ",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796621007,
+    "date_found": 1796648909,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "efab5919479c35a3",
+    "dedup_key": "new grad|vals ai|platform engineer",
+    "company": "Vals AI",
+    "title": "Platform Engineer",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://go.vansh.nyc/1TR",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796623854,
+    "date_found": 1796648909,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "3c389d794dfaae9e",
+    "dedup_key": "new grad|microsoft|new grad 2027 software engineering coreai",
+    "company": "Microsoft",
+    "title": "New Grad 2027: Software Engineering, CoreAI",
+    "locations": [
+      "Remote"
+    ],
+    "url": "https://go.vansh.nyc/1TU",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796638609,
+    "date_found": 1796648909,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
   },
   {
     "id": "bc8d118df47a6e9f",

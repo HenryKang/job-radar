@@ -1,9 +1,18 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-08 02:57 UTC · 6300 live & eligible postings (showing 400); 172 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-08 14:15 UTC · 6309 live & eligible postings (showing 400); 172 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 | 2026-12-07 | Smartsheet Job Ads | Software Engineer Intern, Find Team | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1UE) |
+| 2026-12-08 | 2026-12-08 | Smartsheet Job Ads | Software Engineering Intern, Vsactual | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1UF) |
+| 2026-12-08 | 2026-12-08 | ViaSat | Cybersecurity Software Engineer Intern | Carlsbad, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1UL) |
+| 2026-12-08 | 2026-12-07 | Ally Financial | Technology Intern, Software Engineering | Detroit, MI, Charlotte, NC | Summer | swe | unknown | [apply](https://go.vansh.nyc/1UN) |
+| 2026-12-08 | 2026-12-08 | Samsung Semiconductor | Generative AI Software Engineer Intern | San Jose, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/1UO) |
+| 2026-12-08 | 2026-12-07 | Takeda | Process Data Engineer Intern | Lexington, MA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1UP) |
+| 2026-12-08 | 2026-12-08 | ConocoPhillips | Information Technology Intern | Bartlesville, OK, Houston, TX, Anchorage, AK | Summer | swe | unknown | [apply](https://go.vansh.nyc/1UQ) |
+| 2026-12-08 | 2026-12-08 | Dell Technologies | New Grad 2027: ISG Software Engineer 1 | Hopkinton, MA | — | swe | unknown | [apply](https://go.vansh.nyc/1UM) |
+| 2026-12-08 | 2026-12-08 | Hpe Simplivity | Cloud Engineer | Sunnyvale, CA | — | swe | unknown | [apply](https://go.vansh.nyc/1US) |
 | 2026-12-08 | 2026-12-07 | Shure | Artificial Intelligence (AI) Engineering Intern | Niles, IL | Summer | swe | unknown | [apply](https://go.vansh.nyc/1TX) |
 | 2026-12-08 | 2026-12-07 | KLA | AI and Machine Learning Engineering Intern, Multiple Teams | Milpitas, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1U0) |
 | 2026-12-08 | 2026-12-07 | Textron | Software Engineer 1 Intern | Hunt Valley, MD, Cockeysville, MD | Summer | swe | unknown | [apply](https://go.vansh.nyc/1U1) |
@@ -395,12 +404,3 @@ _Last updated: 2026-12-08 02:57 UTC · 6300 live & eligible postings (showing 40
 | 2026-11-28 | 2026-11-28 | Pinterest | Software Engineer Intern | United States | Summer | swe | ok | [apply](https://go.vansh.nyc/1M4) |
 | 2026-11-28 | 2026-11-27 | HireHawk | Associate Software Engineer - Remote - United States | Chicago, IL +1 | — | swe | unknown | [apply](https://apply.workable.com/hirehawk/j/E300AE4F78/) |
 | 2026-11-28 | 2026-11-27 | Marvell | Software/Firmware Engineer - Early Career | Santa Clara, CA | — | swe | unknown | [apply](https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933) |
-| 2026-11-28 | 2026-11-27 | RIVA Solutions | DevOps Security Engineer | Boulder, CO | — | swe | ok | [apply](https://job-boards.greenhouse.io/rivasolutionsinc/jobs/4525170009) |
-| 2026-11-28 | 2026-11-25 | Oracle | Platform Software Engineer 2 | Kansas City, MO | — | swe | unknown | [apply](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/351580) |
-| 2026-11-28 | 2026-11-09 | Oracle | OD Software Sales Representative- Federal Civilian | USA | — | swe | unknown | [apply](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/347942) |
-| 2026-11-28 | 2026-11-04 | Ford Motor Company | Thermal Firmware Integration Engineer - Early Career Program - Advanced EV | Palo Alto, CA | — | swe | unknown | [apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73527) |
-| 2026-11-28 | 2026-09-04 | Texas Instruments | Software Applications Engineer | Dallas, TX | — | swe | unknown | [apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016807) |
-| 2026-11-28 | 2026-09-02 | Goldman Sachs | The Core Engineering-Corporate Treasury - New York - Associate - Software Engineering | New York City, NY | — | swe | unknown | [apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/178036) |
-| 2026-11-28 | 2026-11-24 | Intel | Design Verification Engineer Intern | Austin, TX, Santa Clara, CA, Hillsboro, OR, Fort Collins, CO | Summer | swe | unknown | [apply](https://go.vansh.nyc/1M3) |
-| 2026-11-28 | 2026-11-24 | General Dynamics Information Technology | Artificial Intelligence/Machine Learning Software Development and Engineer Intern | Bossier City, LA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1LA) |
-| 2026-11-28 | 2026-11-20 | State Street | Quantitative Analyst Intern | Boston, MA | Summer | quant | unknown | [apply](https://go.vansh.nyc/1LF) |

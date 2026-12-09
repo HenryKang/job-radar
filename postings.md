@@ -1,9 +1,17 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-09 00:57 UTC · 6358 live & eligible postings (showing 400); 172 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-09 12:41 UTC · 6366 live & eligible postings (showing 400); 172 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-09 | 2026-12-08 | The Aerospace Corporation | Data Engineer Intern | Chantilly, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Vz) |
+| 2026-12-09 | 2026-12-09 | Emerson Electric | Cloud Software Engineer Intern | Austin, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1VG) |
+| 2026-12-09 | 2026-12-09 | Tools for Humanity | Software Engineering Fellow | San Francisco, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1VJ) |
+| 2026-12-09 | 2026-12-07 | Ericsson | Integration Engineer Intern | Plano, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1VK) |
+| 2026-12-09 | 2026-12-09 | NewsBreak | New Grad: Data Infrastructure Engineer | Mountain View, CA | — | swe | unknown | [apply](https://go.vansh.nyc/1VB) |
+| 2026-12-09 | 2026-12-09 | ByteDance | New Grad 2027: Software Engineer (GPU Resource Efficiency) | San Jose, CA | — | swe | ok | [apply](https://go.vansh.nyc/1VE) |
+| 2026-12-09 | 2026-12-09 | ByteDance | New Grad 2027: Software Engineer (GPU Resource Efficiency) | Seattle, WA | — | swe | ok | [apply](https://go.vansh.nyc/1VF) |
+| 2026-12-09 | 2026-12-07 | Astera Labs | New Grad 2027: Platform Software Diagnostics Engineer | San Jose, CA | — | swe | ok | [apply](https://go.vansh.nyc/1VI) |
 | 2026-12-09 | 2026-12-08 | Medpace | Software Development Co-op | Cincinnati, OH | Summer | swe | unknown | [apply](https://go.vansh.nyc/1UV) |
 | 2026-12-09 | 2026-12-08 | Innovative Defense Technologies | Tactical Software Engineer Intern | Mt Laurel, NJ | Summer | swe | unknown | [apply](https://go.vansh.nyc/1UX) |
 | 2026-12-09 | 2026-12-08 | Innovative Defense Technologies | AI Software Engineer Intern | Mt Laurel, NJ, Arlington, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1UY) |
@@ -396,11 +404,3 @@ _Last updated: 2026-12-09 00:57 UTC · 6358 live & eligible postings (showing 40
 | 2026-12-02 | 2026-12-01 | SpaceX | Software Engineer - Ads Product | Palo Alto, CA | — | swe | unknown | [apply](https://boards.greenhouse.io/spacex/jobs/8946067002?gh_jid=8946067002) |
 | 2026-12-02 | 2026-12-01 | SpaceX | Software Engineer - Linux Kernel | Palo Alto, CA | — | swe | unknown | [apply](https://boards.greenhouse.io/spacex/jobs/8966030002?gh_jid=8966030002) |
 | 2026-12-02 | 2026-12-01 | Transamerica | Cloud Engineer | Cedar Rapids, IA +2 | — | swe | unknown | [apply](https://transamerica.wd5.myworkdayjobs.com/en-US/us/job/Cedar-Rapids-Iowa/Cloud-Engineer_R20063326) |
-| 2026-12-02 | 2026-11-30 | BRG | Junior Software Engineer | Chicago, IL | — | swe | unknown | [apply](https://thinkbrg.wd5.myworkdayjobs.com/en-US/brg_external_career_site/job/Chicago-IL/Junior-Software-Engineer_JR101279) |
-| 2026-12-02 | 2026-11-30 | ConstructConnect | Software Engineer I - Full Stack | Atlanta, GA | — | swe | unknown | [apply](https://careers-constructconnect.icims.com/jobs/2373/software-engineer-i---%28full-stack%29/job) |
-| 2026-12-02 | 2026-11-30 | Ford Motor Company | Software & Embedded Engineering - Talent Pipeline - Early Career Program - Advanced EV | Palo Alto, CA | — | swe | unknown | [apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72607) |
-| 2026-12-02 | 2026-11-30 | ING | DevOps Engineer What's Next | Waco, TX +1 | — | swe | unknown | [apply](https://ing.wd3.myworkdayjobs.com/en-US/icsgblcor/job/ACT-Amsterdam---Acanthus/DevOps-Engineer-What-s-Next_REQ-10124873-1) |
-| 2026-12-02 | 2026-11-30 | Marvell | Software/Firmware Engineer - Early Career - Dec 2026/Jan 2027 Start | Santa Clara, CA | — | swe | unknown | [apply](https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers2/job/Santa-Clara-CA/Software-Firmware-Engineer---Early-Career_2604933-2) |
-| 2026-12-02 | 2026-11-30 | Oxy | Full-Stack Software Engineer - University Relations | Houston, TX +3 | — | swe | unknown | [apply](https://oxy.wd5.myworkdayjobs.com/en-US/universityrelations/job/Houston-Texas/Full-Stack-Software-Engineer--University-Relations-_JR111543) |
-| 2026-12-02 | 2026-11-30 | Torch Technologies | Entry Level Software Engineer | Huntsville, AL | — | swe | unknown | [apply](https://starfish.wd501.myworkdayjobs.com/en-US/careers/job/Huntsville-AL/Entry-Level-Software-Engineer_R2232) |
-| 2026-12-02 | 2026-11-30 | Veradigm | Associate Software Engineer | Raleigh, NC | — | swe | unknown | [apply](https://veradigm.wd12.myworkdayjobs.com/en-US/vr/job/Raleigh-NC/Associate-Software-Engineer_JR11219) |

@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1796777870,
+    "date_found": 1796820067,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1796777870,
+    "date_found": 1796820067,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1791928801,
-    "date_found": 1796777870,
+    "date_found": 1796820067,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "http 404"
@@ -73,8 +73,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793753823,
-    "date_found": 1796777870,
+    "date_posted": 1793796020,
+    "date_found": 1796820067,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -93,8 +93,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793753823,
-    "date_found": 1796777870,
+    "date_posted": 1793796020,
+    "date_found": 1796820067,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -113,8 +113,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1792544223,
-    "date_found": 1796777870,
+    "date_posted": 1792586420,
+    "date_found": 1796820067,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "http 410"
@@ -133,8 +133,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1791421023,
-    "date_found": 1796777870,
+    "date_posted": 1791463220,
+    "date_found": 1796820067,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -153,8 +153,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1790297823,
-    "date_found": 1796777870,
+    "date_posted": 1790340020,
+    "date_found": 1796820067,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -174,7 +174,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1796777870,
+    "date_found": 1796820067,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -193,8 +193,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1795654623,
-    "date_found": 1796777870,
+    "date_posted": 1795696820,
+    "date_found": 1796820067,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -214,10 +214,170 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1796777870,
+    "date_found": 1796820067,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "34dff7db3ca74d80",
+    "dedup_key": "intern|the aerospace corporation|data engineer intern",
+    "company": "The Aerospace Corporation",
+    "title": "Data Engineer Intern",
+    "locations": [
+      "Chantilly, VA"
+    ],
+    "url": "https://go.vansh.nyc/1Vz",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796688000,
+    "date_found": 1796820067,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "b06055c81e877c44",
+    "dedup_key": "intern|emerson electric|cloud software engineer intern",
+    "company": "Emerson Electric",
+    "title": "Cloud Software Engineer Intern",
+    "locations": [
+      "Austin, TX"
+    ],
+    "url": "https://go.vansh.nyc/1VG",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796802064,
+    "date_found": 1796820067,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "1865f7b0edc19686",
+    "dedup_key": "intern|tools for humanity|software engineering fellow",
+    "company": "Tools for Humanity",
+    "title": "Software Engineering Fellow",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://go.vansh.nyc/1VJ",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Offers Sponsorship",
+    "date_posted": 1796815067,
+    "date_found": 1796820067,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "dd2a9a11d36cfd6d",
+    "dedup_key": "intern|ericsson|integration engineer intern",
+    "company": "Ericsson",
+    "title": "Integration Engineer Intern",
+    "locations": [
+      "Plano, TX"
+    ],
+    "url": "https://go.vansh.nyc/1VK",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Does Not Offer Sponsorship",
+    "date_posted": 1796679002,
+    "date_found": 1796820067,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "fab3df9440190996",
+    "dedup_key": "new grad|newsbreak|new grad data infrastructure engineer",
+    "company": "NewsBreak",
+    "title": "New Grad: Data Infrastructure Engineer",
+    "locations": [
+      "Mountain View, CA"
+    ],
+    "url": "https://go.vansh.nyc/1VB",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796779926,
+    "date_found": 1796820067,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "ec98699f6d251534",
+    "dedup_key": "new grad|bytedance|new grad 2027 software engineer gpu resource efficiency",
+    "company": "ByteDance",
+    "title": "New Grad 2027: Software Engineer (GPU Resource Efficiency)",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "url": "https://go.vansh.nyc/1VE",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796793102,
+    "date_found": 1796820067,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "73dc3b6bd425e8c6",
+    "dedup_key": "new grad|bytedance|new grad 2027 software engineer gpu resource efficiency",
+    "company": "ByteDance",
+    "title": "New Grad 2027: Software Engineer (GPU Resource Efficiency)",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://go.vansh.nyc/1VF",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796793102,
+    "date_found": 1796820067,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "bbe9299a972669cc",
+    "dedup_key": "new grad|astera labs|new grad 2027 platform software diagnostics engineer",
+    "company": "Astera Labs",
+    "title": "New Grad 2027: Platform Software Diagnostics Engineer",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "url": "https://go.vansh.nyc/1VI",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796667020,
+    "date_found": 1796820067,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
   },
   {
     "id": "26c1a9baee73895d",

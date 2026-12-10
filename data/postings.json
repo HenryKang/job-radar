@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1796873979,
+    "date_found": 1796928921,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1796873979,
+    "date_found": 1796928921,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1791928801,
-    "date_found": 1796873979,
+    "date_found": 1796928921,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "http 404"
@@ -73,8 +73,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793763522,
-    "date_found": 1796873979,
+    "date_posted": 1793818462,
+    "date_found": 1796928921,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -93,8 +93,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793763522,
-    "date_found": 1796873979,
+    "date_posted": 1793818462,
+    "date_found": 1796928921,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -113,8 +113,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1791430722,
-    "date_found": 1796873979,
+    "date_posted": 1791485662,
+    "date_found": 1796928921,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -133,8 +133,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1790307522,
-    "date_found": 1796873979,
+    "date_posted": 1790362462,
+    "date_found": 1796928921,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -154,7 +154,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1796873979,
+    "date_found": 1796928921,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -173,8 +173,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1795664322,
-    "date_found": 1796873979,
+    "date_posted": 1795719262,
+    "date_found": 1796928921,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -194,10 +194,251 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1796873979,
+    "date_found": 1796928921,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "3632f9d2dda9defe",
+    "dedup_key": "new grad|charles schwab|jr software developer java",
+    "company": "Charles Schwab",
+    "title": "Jr. Software Developer - Java",
+    "locations": [
+      "Omaha, NE +1"
+    ],
+    "url": "https://career-schwab.icims.com/jobs/129410/jr.-software-developer---java/job",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796928862,
+    "date_found": 1796928921,
+    "alive": false,
+    "eligibility": "na",
+    "elig_reason": "http 410"
+  },
+  {
+    "id": "5b8c317a56a8f0e7",
+    "dedup_key": "intern|emerson collective|technology intern crm ai enablement",
+    "company": "Emerson Collective",
+    "title": "Technology Intern, CRM AI Enablement",
+    "locations": [
+      "New York, NY"
+    ],
+    "url": "https://go.vansh.nyc/1WJ",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1795131793,
+    "date_found": 1796928921,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "25970a2460647c67",
+    "dedup_key": "intern|motorola solutions|audio software engineering intern",
+    "company": "Motorola Solutions",
+    "title": "Audio Software Engineering Intern",
+    "locations": [
+      "Plantation, FL"
+    ],
+    "url": "https://go.vansh.nyc/1WK",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796774400,
+    "date_found": 1796928921,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "e2c49989acfb1bb4",
+    "dedup_key": "intern|troon|information technology intern security",
+    "company": "Troon",
+    "title": "Information Technology Intern, Security",
+    "locations": [
+      "Scottsdale, AZ"
+    ],
+    "url": "https://go.vansh.nyc/1WP",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796752780,
+    "date_found": 1796928921,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "402f33e2a2e27855",
+    "dedup_key": "intern|united educators|data scientist intern",
+    "company": "United Educators",
+    "title": "Data Scientist Intern",
+    "locations": [
+      "Bethesda, MD"
+    ],
+    "url": "https://go.vansh.nyc/1WU",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "ml_data",
+    "sponsorship": "Other",
+    "date_posted": 1796910737,
+    "date_found": 1796928921,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "6bb8f1c10ef98640",
+    "dedup_key": "intern|clearedge|software engineer intern artificial intelligence machine learning",
+    "company": "ClearEdge",
+    "title": "Software Engineer Intern, Artificial Intelligence/Machine Learning",
+    "locations": [
+      "Annapolis Junction, MD"
+    ],
+    "url": "https://go.vansh.nyc/1WV",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796917590,
+    "date_found": 1796928921,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "f26f8dde02bfa0f2",
+    "dedup_key": "intern|johnson controls|software engineer intern",
+    "company": "Johnson Controls",
+    "title": "Software Engineer Intern",
+    "locations": [
+      "Glendale, WI"
+    ],
+    "url": "https://go.vansh.nyc/1WW",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796860800,
+    "date_found": 1796928921,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "bf92ffbf0d58d21c",
+    "dedup_key": "intern|motorola solutions|embedded software intern",
+    "company": "Motorola Solutions",
+    "title": "Embedded Software Intern",
+    "locations": [
+      "Schaumburg, IL"
+    ],
+    "url": "https://go.vansh.nyc/1WY",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796860800,
+    "date_found": 1796928921,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "693bd38f578cb545",
+    "dedup_key": "intern|draper|software engineering intern",
+    "company": "Draper",
+    "title": "Software Engineering Intern",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "url": "https://go.vansh.nyc/1WZ",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796860800,
+    "date_found": 1796928921,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "e8839c67650a03c8",
+    "dedup_key": "intern|salesforce|devops engineer intern security government",
+    "company": "Salesforce",
+    "title": "DevOps Engineer Intern, Security & Government",
+    "locations": [
+      "San Francisco, CA",
+      "Bellevue, WA"
+    ],
+    "url": "https://go.vansh.nyc/1X0",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "U.S. Citizenship is Required",
+    "date_posted": 1796921715,
+    "date_found": 1796928921,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "a45c67c091547da3",
+    "dedup_key": "new grad|infinitive|new grad 2027 consultant technology",
+    "company": "Infinitive",
+    "title": "New Grad 2027: Consultant, Technology",
+    "locations": [
+      "Remote"
+    ],
+    "url": "https://go.vansh.nyc/1WO",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796860800,
+    "date_found": 1796928921,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "20d6e6265a720910",
+    "dedup_key": "new grad|amazon|new grad 2027 software development engineer robotics manipulation and automation",
+    "company": "Amazon",
+    "title": "New Grad 2027: Software Development Engineer, Robotics Manipulation and Automation",
+    "locations": [
+      "North Reading, MA"
+    ],
+    "url": "https://go.vansh.nyc/1X2",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796922643,
+    "date_found": 1796928921,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
   },
   {
     "id": "3ff42cdb5c3643ca",
@@ -1039,26 +1280,6 @@
     "alive": true,
     "eligibility": "unknown",
     "elig_reason": "no clear disqualifier"
-  },
-  {
-    "id": "3632f9d2dda9defe",
-    "dedup_key": "new grad|charles schwab|jr software developer java",
-    "company": "Charles Schwab",
-    "title": "Jr. Software Developer - Java",
-    "locations": [
-      "Omaha, NE +1"
-    ],
-    "url": "https://career-schwab.icims.com/jobs/129410/jr.-software-developer---java/job",
-    "season": "",
-    "source": "agg:speedyapply-newgrad2027-usa",
-    "role_type": "new_grad",
-    "category": "swe",
-    "sponsorship": "",
-    "date_posted": 1796873922,
-    "date_found": 1796873979,
-    "alive": false,
-    "eligibility": "na",
-    "elig_reason": "http 410"
   },
   {
     "id": "f4ec6292a683231e",

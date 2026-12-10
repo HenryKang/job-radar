@@ -1,9 +1,20 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-10 03:39 UTC · 6436 live & eligible postings (showing 400); 173 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-10 18:55 UTC · 6447 live & eligible postings (showing 400); 173 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 | 2026-11-19 | Emerson Collective | Technology Intern, CRM AI Enablement | New York, NY | Summer | swe | ok | [apply](https://go.vansh.nyc/1WJ) |
+| 2026-12-10 | 2026-12-09 | Motorola Solutions | Audio Software Engineering Intern | Plantation, FL | Summer | swe | unknown | [apply](https://go.vansh.nyc/1WK) |
+| 2026-12-10 | 2026-12-08 | Troon | Information Technology Intern, Security | Scottsdale, AZ | Summer | swe | unknown | [apply](https://go.vansh.nyc/1WP) |
+| 2026-12-10 | 2026-12-10 | United Educators | Data Scientist Intern | Bethesda, MD | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/1WU) |
+| 2026-12-10 | 2026-12-10 | ClearEdge | Software Engineer Intern, Artificial Intelligence/Machine Learning | Annapolis Junction, MD | Summer | swe | unknown | [apply](https://go.vansh.nyc/1WV) |
+| 2026-12-10 | 2026-12-10 | Johnson Controls | Software Engineer Intern | Glendale, WI | Summer | swe | unknown | [apply](https://go.vansh.nyc/1WW) |
+| 2026-12-10 | 2026-12-10 | Motorola Solutions | Embedded Software Intern | Schaumburg, IL | Summer | swe | unknown | [apply](https://go.vansh.nyc/1WY) |
+| 2026-12-10 | 2026-12-10 | Draper | Software Engineering Intern | Cambridge, MA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1WZ) |
+| 2026-12-10 | 2026-12-10 | Salesforce | DevOps Engineer Intern, Security & Government | San Francisco, CA, Bellevue, WA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1X0) |
+| 2026-12-10 | 2026-12-10 | Infinitive | New Grad 2027: Consultant, Technology | Remote | — | swe | unknown | [apply](https://go.vansh.nyc/1WO) |
+| 2026-12-10 | 2026-12-10 | Amazon | New Grad 2027: Software Development Engineer, Robotics Manipulation and Automation | North Reading, MA | — | swe | ok | [apply](https://go.vansh.nyc/1X2) |
 | 2026-12-10 | 2026-12-09 | iCapital Network | Post-Investments Technology Intern | New York, NY | Summer | swe | ok | [apply](https://go.vansh.nyc/1VQ) |
 | 2026-12-10 | 2026-12-09 | Schneider Electric | Firmware/Software Engineer Intern | Cedar Rapids, IA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1VR) |
 | 2026-12-10 | 2026-12-09 | QTS | Software Product Development Intern | Ashburn, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1VY) |
@@ -393,14 +404,3 @@ _Last updated: 2026-12-10 03:39 UTC · 6436 live & eligible postings (showing 40
 | 2026-12-02 | 2026-12-01 | Daycos | Software Engineer Intern | Norfolk, NE | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Ns) |
 | 2026-12-02 | 2026-12-01 | QTS | Software Engineering & DevOps Intern | Ashburn, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Nv) |
 | 2026-12-02 | 2026-12-01 | Bandwidth Inc. | Data Platform Engineer Intern | Raleigh, NC | Summer | swe | ok | [apply](https://go.vansh.nyc/1Nx) |
-| 2026-12-02 | 2026-12-01 | Eversource Energy | IT Security Intern, Artificial Intelligence | Westwood, MA | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/1Ny) |
-| 2026-12-02 | 2026-12-01 | Tokio Marine North America Services | Information Technology Intern | Bala Cynwyd, PA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1NB) |
-| 2026-12-02 | 2026-12-01 | Federal Home Loan Bank of Indianapolis | Analytics Engineer Intern | Indianapolis, IN | Summer | swe | unknown | [apply](https://go.vansh.nyc/1NE) |
-| 2026-12-02 | 2026-12-01 | Genworth | Software Engineering Intern | Raleigh, NC | Summer | swe | unknown | [apply](https://go.vansh.nyc/1NF) |
-| 2026-12-02 | 2026-12-01 | PricewaterhouseCoopers (PwC) | Data Engineering Intern, State and Local Tax (SALT) | Rosemont, IL, Dallas, TX, Chicago, IL, Washington, DC, New York, NY, Houston, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1NH) |
-| 2026-12-02 | 2026-12-01 | Oceaneering | Software Engineering Intern | Hanover, MD | Summer | swe | unknown | [apply](https://go.vansh.nyc/1NK) |
-| 2026-12-02 | 2026-12-01 | Rodriguez Services | Full-Stack Software Engineer Intern | Remote, United States | Summer | swe | ok | [apply](https://go.vansh.nyc/1NM) |
-| 2026-12-02 | 2026-12-01 | ASML | Firmware Engineer Intern | San Jose, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1NN) |
-| 2026-12-02 | 2026-12-01 | Moloco | Software Engineer Intern | Menlo Park, CA, Seattle, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1NT) |
-| 2026-12-02 | 2026-12-01 | Moloco | Machine Learning Engineer Intern | Menlo Park, CA, Seattle, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1NU) |
-| 2026-12-02 | 2026-12-01 | RaceTrac | Data Science Intern | Atlanta, GA | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/1NW) |

@@ -1,9 +1,20 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-12 02:51 UTC · 6525 live & eligible postings (showing 400); 174 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-12 18:00 UTC · 6536 live & eligible postings (showing 400); 174 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-12 | 2026-12-11 | Philadelphia Gas Works | Data Science Intern, Engineering Services | Philadelphia, PA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YI) |
+| 2026-12-12 | 2026-12-11 | Johns Hopkins Applied Physics Laboratory | Electrical & Computer Engineer Intern, Miniature Device Technologies | United States | Summer | swe | ok | [apply](https://go.vansh.nyc/1YK) |
+| 2026-12-12 | 2026-12-03 | Cantor Fitzgerald | FPGA Technology Intern | New York, NY | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YL) |
+| 2026-12-12 | 2026-12-12 | Leidos | Software Engineering Intern | Huntsville, AL | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YO) |
+| 2026-12-12 | 2026-12-11 | WGU | Software Product Intern | Salt Lake City, UT | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YP) |
+| 2026-12-12 | 2026-12-11 | General Dynamics Information Technology | Artificial Intelligence / Software Developer Intern | Sterling, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YQ) |
+| 2026-12-12 | 2026-12-12 | Hubcareers Docusign | Software Engineer Intern | Chicago, IL | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YR) |
+| 2026-12-12 | 2026-12-12 | World View Enterprises | Software Engineer I | Tucson, AZ | — | swe | unknown | [apply](https://go.vansh.nyc/1YN) |
+| 2026-12-12 | 2026-12-12 | Roblox | Software Engineer - Identity and Access Management | San Mateo, CA | — | swe | unknown | [apply](https://careers.roblox.com/jobs/8402973?gh_jid=8402973) |
+| 2026-12-12 | 2026-12-11 | Netic | Software Engineer - Product - New Grad | San Francisco, CA | — | swe | unknown | [apply](https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf) |
+| 2026-12-12 | 2026-12-10 | Accenture | Application Developer Springboot Java 6616263 | Reston, VA +1 | — | swe | unknown | [apply](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/VA---Reston/Application-Developer-Springboot-Java-6616263_14944850) |
 | 2026-12-12 | 2026-12-10 | Adobe | Design Engineer Intern | San Francisco, CA, San Jose, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1XW) |
 | 2026-12-12 | 2026-12-11 | Atlas Copco Group | Applications Engineer Intern, AI | Houston, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1XY) |
 | 2026-12-12 | 2026-12-11 | Allianz | Data Science Intern | Richmond, VA | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/1Y7) |
@@ -393,14 +404,3 @@ _Last updated: 2026-12-12 02:51 UTC · 6525 live & eligible postings (showing 40
 | 2026-12-04 | 2026-11-20 | Illinois Tool Works | Software Engineering Intern, PWS | Appleton, WI | Summer | swe | unknown | [apply](https://go.vansh.nyc/1RM) |
 | 2026-12-04 | 2026-11-25 | Carrier Global | Digital Technology Intern | Palm Beach Gardens, FL, Atlanta, GA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1RO) |
 | 2026-12-04 | 2026-12-01 | UCAR - The University Corporation for Atmospheric Research | Undergraduate Program for Engineering Research (SUPER) Intern, EOL | Boulder, CO, Broomfield, CO | Summer | swe | unknown | [apply](https://go.vansh.nyc/1RP) |
-| 2026-12-04 | 2026-12-03 | Zebra Technologies | Machine Learning Engineer Intern, WLAN Engineer, Mobile Computing | Holtsville, NY | Summer | swe | unknown | [apply](https://go.vansh.nyc/1RQ) |
-| 2026-12-04 | 2026-12-03 | CARIAD | Engineer Intern, VLA Triage & Infrastructure Optimization | Mountain View, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/1RR) |
-| 2026-12-04 | 2026-12-03 | Reyes Coca-Cola | Data Science Intern | Irvine, CA | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/1RT) |
-| 2026-12-04 | 2026-12-03 | Reyes Coca-Cola | Data Science Intern | Niles, IL | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/1RU) |
-| 2026-12-04 | 2026-12-03 | Hyundai Motor Company | ADAS Software Engineer Intern | Superior Township, MI | Summer | swe | unknown | [apply](https://go.vansh.nyc/1RV) |
-| 2026-12-04 | 2026-12-03 | Pacific Defense | Software Engineer Intern | Mukilteo, WA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1RW) |
-| 2026-12-04 | 2026-12-03 | Pacific Defense | Software Engineering Intern | Mukilteo, WA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1S1) |
-| 2026-12-04 | 2026-12-04 | Capula | Trading and Research Intern | New York, NY | Summer | quant | unknown | [apply](https://go.vansh.nyc/1S9) |
-| 2026-12-04 | 2026-12-04 | Amazon | Software Engineering Intern | San Francisco, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Sa) |
-| 2026-12-04 | 2026-12-02 | ID.me | Product Security Engineer | Mountain View, CA | — | swe | ok | [apply](https://go.vansh.nyc/1Re) |
-| 2026-12-04 | 2026-12-03 | Relativity Space | Software Engineer I | Long Beach, CA | — | swe | ok | [apply](https://go.vansh.nyc/1RN) |

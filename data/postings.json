@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1797043900,
+    "date_found": 1797098415,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1797043900,
+    "date_found": 1797098415,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -53,8 +53,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793847051,
-    "date_found": 1797043900,
+    "date_posted": 1793815181,
+    "date_found": 1797098415,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -73,8 +73,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793847051,
-    "date_found": 1797043900,
+    "date_posted": 1793815181,
+    "date_found": 1797098415,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -93,8 +93,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1791514251,
-    "date_found": 1797043900,
+    "date_posted": 1791482381,
+    "date_found": 1797098415,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -113,8 +113,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1790391051,
-    "date_found": 1797043900,
+    "date_posted": 1790359181,
+    "date_found": 1797098415,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -134,7 +134,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1797043900,
+    "date_found": 1797098415,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -153,8 +153,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1795747851,
-    "date_found": 1797043900,
+    "date_posted": 1795715981,
+    "date_found": 1797098415,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -174,10 +174,230 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1797043900,
+    "date_found": 1797098415,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "4a9d5c5c7d7033cf",
+    "dedup_key": "intern|philadelphia gas works|data science intern engineering services",
+    "company": "Philadelphia Gas Works",
+    "title": "Data Science Intern, Engineering Services",
+    "locations": [
+      "Philadelphia, PA"
+    ],
+    "url": "https://go.vansh.nyc/1YI",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796947200,
+    "date_found": 1797098415,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "ffc8957194f6692c",
+    "dedup_key": "intern|johns hopkins applied physics laboratory|electrical computer engineer intern miniature device technologies",
+    "company": "Johns Hopkins Applied Physics Laboratory",
+    "title": "Electrical & Computer Engineer Intern, Miniature Device Technologies",
+    "locations": [
+      "United States"
+    ],
+    "url": "https://go.vansh.nyc/1YK",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796954018,
+    "date_found": 1797098415,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "e64bd9fee979374f",
+    "dedup_key": "intern|cantor fitzgerald|fpga technology intern",
+    "company": "Cantor Fitzgerald",
+    "title": "FPGA Technology Intern",
+    "locations": [
+      "New York, NY"
+    ],
+    "url": "https://go.vansh.nyc/1YL",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796342158,
+    "date_found": 1797098415,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "14358172a1557d68",
+    "dedup_key": "intern|leidos|software engineering intern",
+    "company": "Leidos",
+    "title": "Software Engineering Intern",
+    "locations": [
+      "Huntsville, AL"
+    ],
+    "url": "https://go.vansh.nyc/1YO",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "U.S. Citizenship is Required",
+    "date_posted": 1797033600,
+    "date_found": 1797098415,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "8ae2b4d1845247d0",
+    "dedup_key": "intern|wgu|software product intern",
+    "company": "WGU",
+    "title": "Software Product Intern",
+    "locations": [
+      "Salt Lake City, UT"
+    ],
+    "url": "https://go.vansh.nyc/1YP",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796947200,
+    "date_found": 1797098415,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "ae93f28ce0217701",
+    "dedup_key": "intern|general dynamics information technology|artificial intelligence software developer intern",
+    "company": "General Dynamics Information Technology",
+    "title": "Artificial Intelligence / Software Developer Intern",
+    "locations": [
+      "Sterling, VA"
+    ],
+    "url": "https://go.vansh.nyc/1YQ",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796947200,
+    "date_found": 1797098415,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "c99b82dc581af341",
+    "dedup_key": "intern|hubcareers docusign|software engineer intern",
+    "company": "Hubcareers Docusign",
+    "title": "Software Engineer Intern",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "url": "https://go.vansh.nyc/1YR",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Does Not Offer Sponsorship",
+    "date_posted": 1797095303,
+    "date_found": 1797098415,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "17e78f2996db363e",
+    "dedup_key": "new grad|world view enterprises|software engineer i",
+    "company": "World View Enterprises",
+    "title": "Software Engineer I",
+    "locations": [
+      "Tucson, AZ"
+    ],
+    "url": "https://go.vansh.nyc/1YN",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797078361,
+    "date_found": 1797098415,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "d58f5e556ec7e9d6",
+    "dedup_key": "new grad|roblox|software engineer identity and access management",
+    "company": "Roblox",
+    "title": "Software Engineer - Identity and Access Management",
+    "locations": [
+      "San Mateo, CA"
+    ],
+    "url": "https://careers.roblox.com/jobs/8402973?gh_jid=8402973",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797098381,
+    "date_found": 1797098415,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "fetch failed: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "id": "aec53786153a70c2",
+    "dedup_key": "new grad|netic|software engineer product new grad",
+    "company": "Netic",
+    "title": "Software Engineer - Product - New Grad",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797011981,
+    "date_found": 1797098415,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "4d499ba628d26ef0",
+    "dedup_key": "new grad|accenture|application developer springboot java 6616263",
+    "company": "Accenture",
+    "title": "Application Developer Springboot Java 6616263",
+    "locations": [
+      "Reston, VA +1"
+    ],
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/VA---Reston/Application-Developer-Springboot-Java-6616263_14944850",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796925581,
+    "date_found": 1797098415,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
   },
   {
     "id": "17226e9a0a0b600c",

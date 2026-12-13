@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1797098415,
+    "date_found": 1797147065,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1797098415,
+    "date_found": 1797147065,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -53,8 +53,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793815181,
-    "date_found": 1797098415,
+    "date_posted": 1793777423,
+    "date_found": 1797147065,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -73,8 +73,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793815181,
-    "date_found": 1797098415,
+    "date_posted": 1793777423,
+    "date_found": 1797147065,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -93,8 +93,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1791482381,
-    "date_found": 1797098415,
+    "date_posted": 1791444623,
+    "date_found": 1797147065,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -113,8 +113,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1790359181,
-    "date_found": 1797098415,
+    "date_posted": 1790321423,
+    "date_found": 1797147065,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -134,7 +134,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1797098415,
+    "date_found": 1797147065,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -153,8 +153,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1795715981,
-    "date_found": 1797098415,
+    "date_posted": 1795678223,
+    "date_found": 1797147065,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -174,10 +174,490 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1797098415,
+    "date_found": 1797147065,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "196a562bfc7f2a5c",
+    "dedup_key": "intern|genuine parts company|technology intern cybersecurity",
+    "company": "Genuine Parts Company",
+    "title": "Technology Intern, Cybersecurity",
+    "locations": [
+      "United States"
+    ],
+    "url": "https://go.vansh.nyc/1YS",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797033600,
+    "date_found": 1797147065,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "39bd8a59a45a128f",
+    "dedup_key": "intern|terranova|embedded systems engineer intern",
+    "company": "Terranova",
+    "title": "Embedded Systems Engineer Intern",
+    "locations": [
+      "Berkeley, CA"
+    ],
+    "url": "https://go.vansh.nyc/1YW",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797033600,
+    "date_found": 1797147065,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "f2533f7e9fb58134",
+    "dedup_key": "intern|port authority ny nj|engineering technology solutions intern",
+    "company": "Port Authority NY NJ",
+    "title": "Engineering Technology Solutions Intern",
+    "locations": [
+      "Jersey City, NJ"
+    ],
+    "url": "https://go.vansh.nyc/1YZ",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797000409,
+    "date_found": 1797147065,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "14fad376f7281e34",
+    "dedup_key": "new grad|apple|software developer ai development workflows",
+    "company": "Apple",
+    "title": "Software Developer - AI Development Workflows",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "url": "https://jobs.apple.com/en-us/details/200699328-3956",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797060623,
+    "date_found": 1797147065,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "0471329b3258372e",
+    "dedup_key": "new grad|snap|software engineer augmented reality level 3",
+    "company": "Snap",
+    "title": "Software Engineer - Augmented Reality - Level 3",
+    "locations": [
+      "Los Angeles, CA +2"
+    ],
+    "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766-1",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796974223,
+    "date_found": 1797147065,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "38d78208764d2663",
+    "dedup_key": "new grad|snap|software engineer augmented reality level 3",
+    "company": "Snap",
+    "title": "Software Engineer - Augmented Reality - Level 3",
+    "locations": [
+      "Los Angeles, CA +2"
+    ],
+    "url": "https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796974223,
+    "date_found": 1797147065,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "6ecc653a9e7456ce",
+    "dedup_key": "new grad|amazon|front end engineer ii amz10587263",
+    "company": "Amazon",
+    "title": "Front-End Engineer II - AMZ10587263",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10624933/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796887823,
+    "date_found": 1797147065,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "8dfaeedb821c882f",
+    "dedup_key": "new grad|amazon|software dev engineer ii amz27370 1",
+    "company": "Amazon",
+    "title": "Software Dev Engineer II - AMZ27370.1",
+    "locations": [
+      "Denver, CO"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10624553/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796887823,
+    "date_found": 1797147065,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "e9ecb3d6d8df4468",
+    "dedup_key": "new grad|amazon|software dev engineer iii amz10618419 api gateway workflows team",
+    "company": "Amazon",
+    "title": "Software Dev Engineer III - AMZ10618419 - API Gateway Workflows Team",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10624937/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796887823,
+    "date_found": 1797147065,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "25fad6208cf71426",
+    "dedup_key": "new grad|wellmark|associate enterprise cloud engineer open to hiring at the enterprise cloud engineer 1 level",
+    "company": "Wellmark",
+    "title": "Associate Enterprise Cloud Engineer - Open to hiring at the Enterprise Cloud Engineer 1 level",
+    "locations": [
+      "Des Moines, IA"
+    ],
+    "url": "https://jobs.smartrecruiters.com/WellmarkInc/744000166789739-associate-enterprise-cloud-engineer-open-to-hiring-at-the-enterprise-cloud-engineer-1-level-?oga=true",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797147023,
+    "date_found": 1797147065,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "03d81f37316de5c5",
+    "dedup_key": "new grad|alarm com|software engineer",
+    "company": "Alarm.com",
+    "title": "Software Engineer",
+    "locations": [
+      "Tysons, VA"
+    ],
+    "url": "https://job-boards.greenhouse.io/alarmcom/jobs/8958980002",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797060623,
+    "date_found": 1797147065,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "greenhouse api: undergrad markers"
+  },
+  {
+    "id": "c6f97c03e9119f4f",
+    "dedup_key": "new grad|auld white constructors|software developer",
+    "company": "Auld & White Constructors",
+    "title": "Software Developer",
+    "locations": [
+      "Jacksonville, FL"
+    ],
+    "url": "https://job-boards.greenhouse.io/auldwhiteconstructors/jobs/5508790008",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797060623,
+    "date_found": 1797147065,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "greenhouse api: undergrad markers"
+  },
+  {
+    "id": "991f6bc1ba4898cc",
+    "dedup_key": "new grad|digitalocean|associate cloud support engineer",
+    "company": "DigitalOcean",
+    "title": "Associate Cloud Support Engineer",
+    "locations": [
+      "Boston, MA"
+    ],
+    "url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8351047",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797060623,
+    "date_found": 1797147065,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "36bab0d2b9fcbd98",
+    "dedup_key": "new grad|digitalocean|associate cloud support engineer",
+    "company": "DigitalOcean",
+    "title": "Associate Cloud Support Engineer",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8351049",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797060623,
+    "date_found": 1797147065,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "af527c6943c8fae1",
+    "dedup_key": "new grad|digitalocean|associate cloud support engineer",
+    "company": "DigitalOcean",
+    "title": "Associate Cloud Support Engineer",
+    "locations": [
+      "Denver, CO"
+    ],
+    "url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8351048",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797060623,
+    "date_found": 1797147065,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "28556b70477a8fc1",
+    "dedup_key": "new grad|digitalocean|associate cloud support engineer",
+    "company": "DigitalOcean",
+    "title": "Associate Cloud Support Engineer",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8351045",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797060623,
+    "date_found": 1797147065,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "5ba367aabf7a0e1a",
+    "dedup_key": "new grad|digitalocean|associate cloud support engineer",
+    "company": "DigitalOcean",
+    "title": "Associate Cloud Support Engineer",
+    "locations": [
+      "Austin, TX"
+    ],
+    "url": "https://www.digitalocean.com/careers/position/apply/?gh_jid=8351046",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797060623,
+    "date_found": 1797147065,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "233bb6e7d2cec8dc",
+    "dedup_key": "new grad|noblis|air force a10 software developers engineers apacs multiple levels",
+    "company": "Noblis",
+    "title": "Air Force A10 Software Developers/Engineers - APACS - Multiple Levels",
+    "locations": [
+      "Reston, VA"
+    ],
+    "url": "https://jobs-noblis.icims.com/jobs/30194/job",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797060623,
+    "date_found": 1797147065,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "cd0fc56dc311999f",
+    "dedup_key": "new grad|spacex|new graduate software engineer starshield",
+    "company": "SpaceX",
+    "title": "New Graduate Software Engineer - Starshield",
+    "locations": [
+      "Hawthorne, CA"
+    ],
+    "url": "https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797060623,
+    "date_found": 1797147065,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "greenhouse api: undergrad markers"
+  },
+  {
+    "id": "f7deb130af14bbe0",
+    "dedup_key": "new grad|world view enterprises|software engineer i entry level",
+    "company": "World View Enterprises",
+    "title": "Software Engineer I - Entry Level",
+    "locations": [
+      "Tucson, AZ"
+    ],
+    "url": "https://jobs.lever.co/world-view-enterprises-inc./1c81d5e6-89e8-4445-b938-c871c37d68d8",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797060623,
+    "date_found": 1797147065,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "1235226940b5236e",
+    "dedup_key": "new grad|new jersey resources|associate business application developer",
+    "company": "New Jersey Resources",
+    "title": "Associate Business Application Developer",
+    "locations": [
+      "Wall Township, NJ"
+    ],
+    "url": "https://jobs.dayforcehcm.com/en-US/njr/candidateportal/jobs/8703",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796974223,
+    "date_found": 1797147065,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "a4cff1545a57ccac",
+    "dedup_key": "new grad|paypal|backend engineer fraud protection",
+    "company": "PayPal",
+    "title": "Backend Engineer - Fraud Protection",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Backend-Engineer--Fraud-Protection_R0139331",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796974223,
+    "date_found": 1797147065,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "dfd63a4e8f2f59cf",
+    "dedup_key": "new grad|qualcomm|cad software engineer",
+    "company": "Qualcomm",
+    "title": "CAD Software Engineer",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "url": "https://careers.qualcomm.com/careers/job/446722648303",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796974223,
+    "date_found": 1797147065,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "74fdec6b7bbd97b2",
+    "dedup_key": "new grad|ringcentral|software engineer full time multiple openings",
+    "company": "RingCentral",
+    "title": "Software Engineer - Full Time; Multiple Openings",
+    "locations": [
+      "Belmont, CA"
+    ],
+    "url": "https://ringcentral.wd1.myworkdayjobs.com/en-US/ringcentral_careers/job/Belmont-California/Software-Engineer--Full-Time--Multiple-Openings-_R078903",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796974223,
+    "date_found": 1797147065,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
   },
   {
     "id": "4a9d5c5c7d7033cf",

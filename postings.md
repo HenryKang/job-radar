@@ -1,9 +1,33 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-12 18:00 UTC · 6536 live & eligible postings (showing 400); 174 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-13 07:31 UTC · 6560 live & eligible postings (showing 400); 174 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-13 | 2026-12-12 | Genuine Parts Company | Technology Intern, Cybersecurity | United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YS) |
+| 2026-12-13 | 2026-12-12 | Terranova | Embedded Systems Engineer Intern | Berkeley, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YW) |
+| 2026-12-13 | 2026-12-11 | Port Authority NY NJ | Engineering Technology Solutions Intern | Jersey City, NJ | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YZ) |
+| 2026-12-13 | 2026-12-12 | Apple | Software Developer - AI Development Workflows | Sunnyvale, CA | — | swe | unknown | [apply](https://jobs.apple.com/en-us/details/200699328-3956) |
+| 2026-12-13 | 2026-12-11 | Snap | Software Engineer - Augmented Reality - Level 3 | Los Angeles, CA +2 | — | swe | unknown | [apply](https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766-1) |
+| 2026-12-13 | 2026-12-11 | Snap | Software Engineer - Augmented Reality - Level 3 | Los Angeles, CA +2 | — | swe | unknown | [apply](https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766) |
+| 2026-12-13 | 2026-12-10 | Amazon | Front-End Engineer II - AMZ10587263 | Seattle, WA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10624933/apply) |
+| 2026-12-13 | 2026-12-10 | Amazon | Software Dev Engineer II - AMZ27370.1 | Denver, CO | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10624553/apply) |
+| 2026-12-13 | 2026-12-10 | Amazon | Software Dev Engineer III - AMZ10618419 - API Gateway Workflows Team | Seattle, WA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10624937/apply) |
+| 2026-12-13 | 2026-12-13 | Wellmark | Associate Enterprise Cloud Engineer - Open to hiring at the Enterprise Cloud Engineer 1 level | Des Moines, IA | — | swe | unknown | [apply](https://jobs.smartrecruiters.com/WellmarkInc/744000166789739-associate-enterprise-cloud-engineer-open-to-hiring-at-the-enterprise-cloud-engineer-1-level-?oga=true) |
+| 2026-12-13 | 2026-12-12 | Alarm.com | Software Engineer | Tysons, VA | — | swe | ok | [apply](https://job-boards.greenhouse.io/alarmcom/jobs/8958980002) |
+| 2026-12-13 | 2026-12-12 | Auld & White Constructors | Software Developer | Jacksonville, FL | — | swe | ok | [apply](https://job-boards.greenhouse.io/auldwhiteconstructors/jobs/5508790008) |
+| 2026-12-13 | 2026-12-12 | DigitalOcean | Associate Cloud Support Engineer | Boston, MA | — | swe | unknown | [apply](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351047) |
+| 2026-12-13 | 2026-12-12 | DigitalOcean | Associate Cloud Support Engineer | Seattle, WA | — | swe | unknown | [apply](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351049) |
+| 2026-12-13 | 2026-12-12 | DigitalOcean | Associate Cloud Support Engineer | Denver, CO | — | swe | unknown | [apply](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351048) |
+| 2026-12-13 | 2026-12-12 | DigitalOcean | Associate Cloud Support Engineer | San Francisco, CA | — | swe | unknown | [apply](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351045) |
+| 2026-12-13 | 2026-12-12 | DigitalOcean | Associate Cloud Support Engineer | Austin, TX | — | swe | unknown | [apply](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351046) |
+| 2026-12-13 | 2026-12-12 | Noblis | Air Force A10 Software Developers/Engineers - APACS - Multiple Levels | Reston, VA | — | swe | unknown | [apply](https://jobs-noblis.icims.com/jobs/30194/job) |
+| 2026-12-13 | 2026-12-12 | SpaceX | New Graduate Software Engineer - Starshield | Hawthorne, CA | — | swe | ok | [apply](https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002) |
+| 2026-12-13 | 2026-12-12 | World View Enterprises | Software Engineer I - Entry Level | Tucson, AZ | — | swe | unknown | [apply](https://jobs.lever.co/world-view-enterprises-inc./1c81d5e6-89e8-4445-b938-c871c37d68d8) |
+| 2026-12-13 | 2026-12-11 | New Jersey Resources | Associate Business Application Developer | Wall Township, NJ | — | swe | unknown | [apply](https://jobs.dayforcehcm.com/en-US/njr/candidateportal/jobs/8703) |
+| 2026-12-13 | 2026-12-11 | PayPal | Backend Engineer - Fraud Protection | San Jose, CA | — | swe | unknown | [apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Backend-Engineer--Fraud-Protection_R0139331) |
+| 2026-12-13 | 2026-12-11 | Qualcomm | CAD Software Engineer | San Diego, CA | — | swe | unknown | [apply](https://careers.qualcomm.com/careers/job/446722648303) |
+| 2026-12-13 | 2026-12-11 | RingCentral | Software Engineer - Full Time; Multiple Openings | Belmont, CA | — | swe | unknown | [apply](https://ringcentral.wd1.myworkdayjobs.com/en-US/ringcentral_careers/job/Belmont-California/Software-Engineer--Full-Time--Multiple-Openings-_R078903) |
 | 2026-12-12 | 2026-12-11 | Philadelphia Gas Works | Data Science Intern, Engineering Services | Philadelphia, PA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YI) |
 | 2026-12-12 | 2026-12-11 | Johns Hopkins Applied Physics Laboratory | Electrical & Computer Engineer Intern, Miniature Device Technologies | United States | Summer | swe | ok | [apply](https://go.vansh.nyc/1YK) |
 | 2026-12-12 | 2026-12-03 | Cantor Fitzgerald | FPGA Technology Intern | New York, NY | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YL) |
@@ -380,27 +404,3 @@ _Last updated: 2026-12-12 18:00 UTC · 6536 live & eligible postings (showing 40
 | 2026-12-04 | 2026-12-04 | Chick-fil-A | Digital Transformation and Technology Software Engineer Intern | Atlanta, GA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Se) |
 | 2026-12-04 | 2026-12-04 | Chick-fil-A | Digital Transformation & Technology Software Engineer Intern | Atlanta, GA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Sf) |
 | 2026-12-04 | 2026-12-04 | I 3 Corps | Software Engineering Intern | Huntsville, AL | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Sg) |
-| 2026-12-04 | 2026-10-27 | HCSC | Infrastructure Engineer Intern | Chicago, IL, Richardson, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1R8) |
-| 2026-12-04 | 2026-12-02 | Yazaki | Software Engineer Intern, EI Software | United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Rd) |
-| 2026-12-04 | 2026-10-31 | Voya Financial | Technology Intern | Remote, United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Rh) |
-| 2026-12-04 | 2026-11-03 | Copeland | Information Technology Intern | Sidney, OH, St. Louis, MO | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Ri) |
-| 2026-12-04 | 2026-11-03 | FOX | Technology Intern | New York, NY | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Rj) |
-| 2026-12-04 | 2026-11-03 | Midland States Bank | Service Center Engineer Intern, I.A.M. | St. Louis, MO | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Rk) |
-| 2026-12-04 | 2026-11-04 | KLA | Applications Engineering Intern | Ann Arbor, MI | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Rl) |
-| 2026-12-04 | 2026-12-03 | Shure | Data Engineering Intern | Niles, IL | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Rm) |
-| 2026-12-04 | 2026-12-03 | Space Dynamics Laboratory | Applied Scientific AI and Machine Learning Intern | Albuquerque, NM | Summer | ml_data | ok | [apply](https://go.vansh.nyc/1Ro) |
-| 2026-12-04 | 2026-12-03 | Podium Automation | Software Engineer Intern | New York, NY | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Rp) |
-| 2026-12-04 | 2026-12-03 | Lazard | AI Engineer Intern | New York, NY | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Rt) |
-| 2026-12-04 | 2026-12-02 | Texas Capital Bank | Technology Intern | Richardson, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Rv) |
-| 2026-12-04 | 2026-12-03 | CARIAD | Engineer I Intern, VLA Data | Mountain View, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Rx) |
-| 2026-12-04 | 2026-11-03 | Auto-Owners Insurance | IT Document Automation Developer Intern | Lansing, MI | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Rz) |
-| 2026-12-04 | 2026-11-03 | Auto-Owners Insurance | Business Intelligence Engineering Intern | Lansing, MI | Summer | swe | unknown | [apply](https://go.vansh.nyc/1RA) |
-| 2026-12-04 | 2026-11-10 | GlobalFoundries | Systems Engineering Intern | Richardson, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1RB) |
-| 2026-12-04 | 2026-12-03 | Vertiv | Software Engineering Intern | Austin, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1RE) |
-| 2026-12-04 | 2026-12-03 | STARKEY DE MÉXICO S.A. DE C.V. | Systems Engineering Intern | Eden Prairie, MN | Summer | swe | unknown | [apply](https://go.vansh.nyc/1RF) |
-| 2026-12-04 | 2026-12-03 | Sonatype | Software Engineer Intern | Atlanta, GA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1RI) |
-| 2026-12-04 | 2026-11-13 | HP Inc. | Software and Engineering Intern, Imaging and Print | Corvallis, OR | Summer | swe | unknown | [apply](https://go.vansh.nyc/1RJ) |
-| 2026-12-04 | 2026-11-13 | GE Aerospace | Digital Systems Engineering Intern | Bohemia, NY | Summer | swe | unknown | [apply](https://go.vansh.nyc/1RK) |
-| 2026-12-04 | 2026-11-20 | Illinois Tool Works | Software Engineering Intern, PWS | Appleton, WI | Summer | swe | unknown | [apply](https://go.vansh.nyc/1RM) |
-| 2026-12-04 | 2026-11-25 | Carrier Global | Digital Technology Intern | Palm Beach Gardens, FL, Atlanta, GA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1RO) |
-| 2026-12-04 | 2026-12-01 | UCAR - The University Corporation for Atmospheric Research | Undergraduate Program for Engineering Research (SUPER) Intern, EOL | Boulder, CO, Broomfield, CO | Summer | swe | unknown | [apply](https://go.vansh.nyc/1RP) |

@@ -1,9 +1,20 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-13 07:31 UTC · 6560 live & eligible postings (showing 400); 174 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-13 23:06 UTC · 6571 live & eligible postings (showing 400); 174 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-13 | 2026-12-13 | CarMax | Technology Intern, Auto Finance Credit | Richmond, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Z1) |
+| 2026-12-13 | 2026-12-10 | Paccar | Vehicle Software and Diagnostics Engineer Intern | Mount Vernon, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Z3) |
+| 2026-12-13 | 2026-12-10 | Hyundai Motor Company | ADAS Perception & ML Engineering Intern | Superior Charter Township, MI | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Z4) |
+| 2026-12-13 | 2026-12-10 | B. Braun Group | Software Engineering Intern | Allentown, PA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Z5) |
+| 2026-12-13 | 2026-12-11 | Siemens | Software & Quality Assurance Intern, EBS | Huntsville, AL | Summer | swe | ok | [apply](https://go.vansh.nyc/1Z7) |
+| 2026-12-13 | 2026-12-13 | CarMax | Technology Intern, Auto Finance | Atlanta, GA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Zc) |
+| 2026-12-13 | 2026-12-13 | United Imaging | AI Engineer Intern | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Zg) |
+| 2026-12-13 | 2026-12-13 | Siemens Digital Industries Software | Strategic Student Program Software Development Intern, Eda Hav | Burlington, MA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Zh) |
+| 2026-12-13 | 2026-12-13 | Siemens Digital Industries Software | Strategic Student Program Software Development Intern, Lcs | Troy, MI | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Zi) |
+| 2026-12-13 | 2026-12-13 | Siemens Digital Industries Software | Strategic Student Program Software Development Intern, Lcs | Livonia, MI | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Zj) |
+| 2026-12-13 | 2026-12-13 | Siemens Digital Industries Software | Strategic Student Program Software Development Intern, Eda | Burlington, MA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Zk) |
 | 2026-12-13 | 2026-12-12 | Genuine Parts Company | Technology Intern, Cybersecurity | United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YS) |
 | 2026-12-13 | 2026-12-12 | Terranova | Embedded Systems Engineer Intern | Berkeley, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YW) |
 | 2026-12-13 | 2026-12-11 | Port Authority NY NJ | Engineering Technology Solutions Intern | Jersey City, NJ | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YZ) |
@@ -393,14 +404,3 @@ _Last updated: 2026-12-13 07:31 UTC · 6560 live & eligible postings (showing 40
 | 2026-12-05 | 2026-12-04 | Coinbase | Software Engineer | Remote - USA | — | swe | unknown | [apply](https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792) |
 | 2026-12-05 | 2026-12-04 | Reyes Beverage Group | Developer - IBM iSeries - RPG | Rosemont, IL | — | swe | unknown | [apply](https://careers-reyesbeveragegroup.icims.com/jobs/42741/job) |
 | 2026-12-05 | 2026-12-03 | Home Depot | Software Engineer II - Tiny Homes Platform Engineering - Remote | Remote - Georgia, USA | — | swe | unknown | [apply](https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer-II---Tiny-Homes-Platform-Engineering--Remote-_Req200274) |
-| 2026-12-05 | 2026-12-03 | Nike | Software Engineer I | Beaverton, OR | — | swe | unknown | [apply](https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97300) |
-| 2026-12-05 | 2026-12-03 | Northrop Grumman | 2027 Associate Software Engineer | Palmdale, CA | — | swe | unknown | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-California-Palmdale/XMLNAME-2027-Associate-Software-Engineer_R10262843) |
-| 2026-12-05 | 2026-12-03 | Northrop Grumman | 2027 Associate Software Engineer - San Diego CA | San Diego, CA | — | swe | unknown | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-California-San-Diego/XMLNAME-2027-Associate-Software-Engineer---San-Diego-CA_R10262862) |
-| 2026-12-05 | 2026-11-13 | Foxconn Industrial Internet - FII | Site Reliability Engineer | Houston, TX | — | swe | unknown | [apply](https://foxconnassemblyllc.applytojob.com/apply/R2s19hSWdZ/Site-Reliability-Engineer) |
-| 2026-12-05 | 2026-09-15 | VTG | Front End Developer | Chantilly, VA | — | swe | unknown | [apply](https://careers-vtgdefense.icims.com/jobs/9554/job) |
-| 2026-12-05 | 2026-12-04 | Virtu Financial | Internship - Trading Operations Analyst | New York | — | quant | ok | [apply](https://job-boards.greenhouse.io/virtu/jobs/5827302002) |
-| 2026-12-05 | 2026-12-04 | Affirm | Software Engineer I, Backend | Remote US | — | swe | ok | [apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) |
-| 2026-12-04 | 2026-12-04 | Invitation Homes | Software Engineering Intern | Dallas, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Sb) |
-| 2026-12-04 | 2026-12-04 | Chick-fil-A | Digital Transformation and Technology Software Engineer Intern | Atlanta, GA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Se) |
-| 2026-12-04 | 2026-12-04 | Chick-fil-A | Digital Transformation & Technology Software Engineer Intern | Atlanta, GA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Sf) |
-| 2026-12-04 | 2026-12-04 | I 3 Corps | Software Engineering Intern | Huntsville, AL | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Sg) |

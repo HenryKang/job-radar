@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1797203195,
+    "date_found": 1797244853,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1797203195,
+    "date_found": 1797244853,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -53,8 +53,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793833553,
-    "date_found": 1797203195,
+    "date_posted": 1793788807,
+    "date_found": 1797244853,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -73,8 +73,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793833553,
-    "date_found": 1797203195,
+    "date_posted": 1793788807,
+    "date_found": 1797244853,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -93,8 +93,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1791500753,
-    "date_found": 1797203195,
+    "date_posted": 1791456007,
+    "date_found": 1797244853,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -113,8 +113,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1790377553,
-    "date_found": 1797203195,
+    "date_posted": 1790332807,
+    "date_found": 1797244853,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -134,7 +134,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1797203195,
+    "date_found": 1797244853,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -153,8 +153,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1795734353,
-    "date_found": 1797203195,
+    "date_posted": 1795689607,
+    "date_found": 1797244853,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -174,10 +174,112 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1797203195,
+    "date_found": 1797244853,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "7762763faf533eaa",
+    "dedup_key": "intern|passive logic|embedded system engineer intern wireless product",
+    "company": "Passive Logic",
+    "title": "Embedded System Engineer Intern, Wireless Product",
+    "locations": [
+      "Holladay, UT"
+    ],
+    "url": "https://go.vansh.nyc/1Zs",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797095568,
+    "date_found": 1797244853,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "bd2ac6c25c2fa250",
+    "dedup_key": "intern|vizo financial corporate credit union|software development intern",
+    "company": "Vizo Financial Corporate Credit Union",
+    "title": "Software Development Intern",
+    "locations": [
+      "Middletown, PA",
+      "Remote",
+      "United States"
+    ],
+    "url": "https://go.vansh.nyc/1Zt",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797101518,
+    "date_found": 1797244853,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "df249c734020e13c",
+    "dedup_key": "intern|bloomberg industry group|engineering intern news automation",
+    "company": "Bloomberg Industry Group",
+    "title": "Engineering Intern, News Automation",
+    "locations": [
+      "Arlington, VA"
+    ],
+    "url": "https://go.vansh.nyc/1Zw",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797206400,
+    "date_found": 1797244853,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "5e659147cebdd5ae",
+    "dedup_key": "intern|invenergy|data engineer intern operations engineering",
+    "company": "Invenergy",
+    "title": "Data Engineer Intern, Operations Engineering",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "url": "https://go.vansh.nyc/1Zy",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797206400,
+    "date_found": 1797244853,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "8cb5d0ee96cf1ed2",
+    "dedup_key": "intern|motorola solutions|data scientist intern",
+    "company": "Motorola Solutions",
+    "title": "Data Scientist Intern",
+    "locations": [
+      "Schaumburg, IL"
+    ],
+    "url": "https://go.vansh.nyc/1Zz",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "ml_data",
+    "sponsorship": "Other",
+    "date_posted": 1797206400,
+    "date_found": 1797244853,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
   },
   {
     "id": "063c6554a7f86ef5",

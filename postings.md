@@ -1,9 +1,14 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-13 23:06 UTC · 6571 live & eligible postings (showing 400); 174 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-14 10:41 UTC · 6576 live & eligible postings (showing 400); 174 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-14 | 2026-12-12 | Passive Logic | Embedded System Engineer Intern, Wireless Product | Holladay, UT | Summer | swe | ok | [apply](https://go.vansh.nyc/1Zs) |
+| 2026-12-14 | 2026-12-12 | Vizo Financial Corporate Credit Union | Software Development Intern | Middletown, PA, Remote, United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Zt) |
+| 2026-12-14 | 2026-12-14 | Bloomberg Industry Group | Engineering Intern, News Automation | Arlington, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Zw) |
+| 2026-12-14 | 2026-12-14 | Invenergy | Data Engineer Intern, Operations Engineering | Chicago, IL | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Zy) |
+| 2026-12-14 | 2026-12-14 | Motorola Solutions | Data Scientist Intern | Schaumburg, IL | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/1Zz) |
 | 2026-12-13 | 2026-12-13 | CarMax | Technology Intern, Auto Finance Credit | Richmond, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Z1) |
 | 2026-12-13 | 2026-12-10 | Paccar | Vehicle Software and Diagnostics Engineer Intern | Mount Vernon, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Z3) |
 | 2026-12-13 | 2026-12-10 | Hyundai Motor Company | ADAS Perception & ML Engineering Intern | Superior Charter Township, MI | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Z4) |
@@ -399,8 +404,3 @@ _Last updated: 2026-12-13 23:06 UTC · 6571 live & eligible postings (showing 40
 | 2026-12-05 | 2026-12-05 | Keysight Technologies | R&D Software Engineer | Calabasas, CA | — | swe | unknown | [apply](https://careers-keysight.icims.com/jobs/60963/job) |
 | 2026-12-05 | 2026-12-05 | OmegaHires | IT Site Reliability Engineer - Operations and Automation | Palo Alto, CA | — | swe | unknown | [apply](https://omegahires.applytojob.com/apply/RZb3ZgtKYq/IT-Site-Reliability-Engineer-Operations-And-Automation) |
 | 2026-12-05 | 2026-12-05 | Trace3 | Cloud Engineer I | Denver, CO | — | swe | ok | [apply](https://job-boards.greenhouse.io/trace3/jobs/8444460?gh_jid=8444460) |
-| 2026-12-05 | 2026-12-05 | Upwind | Backend Engineer | Remote - USA | — | swe | ok | [apply](https://www.upwind.io/careers/co/us-remote/11.677/backend-engineer/all) |
-| 2026-12-05 | 2026-12-04 | AeroVironment | Junior Software Quality Engineer | San Diego, CA | — | swe | unknown | [apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/San-Diego-CA/Junior-Software-Quality-Engineer_9522) |
-| 2026-12-05 | 2026-12-04 | Coinbase | Software Engineer | Remote - USA | — | swe | unknown | [apply](https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792) |
-| 2026-12-05 | 2026-12-04 | Reyes Beverage Group | Developer - IBM iSeries - RPG | Rosemont, IL | — | swe | unknown | [apply](https://careers-reyesbeveragegroup.icims.com/jobs/42741/job) |
-| 2026-12-05 | 2026-12-03 | Home Depot | Software Engineer II - Tiny Homes Platform Engineering - Remote | Remote - Georgia, USA | — | swe | unknown | [apply](https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer-II---Tiny-Homes-Platform-Engineering--Remote-_Req200274) |

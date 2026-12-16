@@ -1,9 +1,40 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-16 03:41 UTC · 6689 live & eligible postings (showing 400); 175 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-16 14:52 UTC · 6720 live & eligible postings (showing 400); 176 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-16 | 2026-12-16 | Intuitive | Manufacturing Software Engineering Intern | Sunnyvale, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/22h) |
+| 2026-12-16 | 2026-12-15 | CohnReznick | Back-End Developer Intern | Boca Raton, FL, Jupiter, FL, Miami, FL, Sunrise, FL | Summer | swe | ok | [apply](https://go.vansh.nyc/22o) |
+| 2026-12-16 | 2026-12-15 | CohnReznick | Front-End Developer Intern | Austin, TX, Dallas, TX | Summer | swe | ok | [apply](https://go.vansh.nyc/22p) |
+| 2026-12-16 | 2026-12-16 | HUD | Research Engineer Intern | San Francisco, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/22y) |
+| 2026-12-16 | 2026-12-15 | SEACORP | Software Engineer - Data Platforms | Manassas, VA | — | swe | unknown | [apply](https://go.vansh.nyc/22q) |
+| 2026-12-16 | 2026-12-15 | Boise Cascade | Infrastructure Engineer I | Boise, ID | — | swe | unknown | [apply](https://go.vansh.nyc/22r) |
+| 2026-12-16 | 2026-12-14 | Keenfinity | Associate Firmware Engineer | Fairport, NY | — | swe | unknown | [apply](https://go.vansh.nyc/22t) |
+| 2026-12-16 | 2026-12-16 | GitHub | Software Engineer I - Managed Identity | Remote - USA | — | swe | unknown | [apply](https://www.github.careers/careers-home/jobs/9615) |
+| 2026-12-16 | 2026-12-16 | Roblox | 2027 Engine Software Engineer - Early Career | San Mateo, CA | — | swe | unknown | [apply](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) |
+| 2026-12-16 | 2026-12-16 | Roblox | 2027 Frontend Software Engineer - Early Career | San Mateo, CA | — | swe | unknown | [apply](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) |
+| 2026-12-16 | 2026-12-16 | Roblox | 2027 Security Software Engineer - Early Career | San Mateo, CA | — | swe | unknown | [apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) |
+| 2026-12-16 | 2026-12-15 | Amazon | Software Dev Engineer II - AMZ10617562 | Atlanta, GA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10629473/apply) |
+| 2026-12-16 | 2026-12-15 | Amazon | Software Dev Engineer II - AMZ10593773 | Boston, MA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10629477/apply) |
+| 2026-12-16 | 2026-12-15 | Amazon | Software Dev Engineer II - AMZ10563933 | Seattle, WA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10628822/apply) |
+| 2026-12-16 | 2026-12-15 | Amazon | Software Dev Engineer II - AMZ10563993 | Seattle, WA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10628823/apply) |
+| 2026-12-16 | 2026-12-15 | Amazon | Software Dev Engineer II - AMZ005918 | Austin, TX | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10629324/apply) |
+| 2026-12-16 | 2026-12-11 | Amazon | Software Dev Engineer II - AMZ27369.1 | Westborough, MA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10626360/apply) |
+| 2026-12-16 | 2026-12-16 | Dr. Squatch | Fragrance Product Developer | Marina del Rey, CA | — | swe | ok | [apply](https://job-boards.greenhouse.io/drsquatch/jobs/6294059004) |
+| 2026-12-16 | 2026-12-16 | Forj Medical | Software Engineer II | Saint Paul, MN | — | swe | unknown | [apply](https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1031) |
+| 2026-12-16 | 2026-12-16 | MongoDB | Software Engineer 2 - Atlas Growth Partner Integrations | New York City, NY | — | swe | unknown | [apply](https://www.mongodb.com/careers/job/?gh_jid=8383896) |
+| 2026-12-16 | 2026-12-16 | Versar | Junior Software Developer | Washington, DC | — | swe | unknown | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77f1c5f3-df61-4649-affe-4ca5f56a0b5b&jobId=626221) |
+| 2026-12-16 | 2026-12-15 | AspenTech | Software Quality Engineer I | Medina, MN | — | swe | unknown | [apply](https://aspentech.wd5.myworkdayjobs.com/en-US/aspentech/job/Medina-Minnesota/Software-Quality-Engineer-I_R9719) |
+| 2026-12-16 | 2026-12-15 | Canon | Technical Support Engineer - Software - Application Support | San Jose, CA | — | swe | unknown | [apply](https://external-canoncareers.icims.com/jobs/37963/technical-support-engineer---software%2c-application-support/job) |
+| 2026-12-16 | 2026-12-15 | Draper | Hardware Embedded Software Engineer | Cambridge, MA | — | swe | unknown | [apply](https://draper.wd5.myworkdayjobs.com/en-US/draper_careers/job/Cambridge-MA/Hardware-Embedded-Software-Engineer_JR003251) |
+| 2026-12-16 | 2026-12-15 | Ford Motor Company | DAT2.X AEB Software Integration Engineer | Dearborn, MI | — | swe | unknown | [apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73257) |
+| 2026-12-16 | 2026-12-15 | Holman | Developer I | Remote - New Jersey, USA | — | swe | unknown | [apply](https://holmanautogroup.wd1.myworkdayjobs.com/en-US/holmanenterprisescareers/job/Remote-NJ-US/Developer-I_R0057860) |
+| 2026-12-16 | 2026-12-15 | KLA | Full Stack Software Engineer | Ann Arbor, MI | — | swe | unknown | [apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Ann-Arbor-MI/Full-Stack-Software-Engineer_2644649) |
+| 2026-12-16 | 2026-12-15 | MiniMed | Software Engineer I - Mobile Apps | San Diego, CA | — | swe | unknown | [apply](https://mdtkangaroo.wd108.myworkdayjobs.com/en-US/minimedcareers/job/San-Diego-California-United-States-of-America/Software-Engineer-I---Mobile-Apps_R-802737) |
+| 2026-12-16 | 2026-12-15 | Nordson | Software Engineer I | California, USA | — | swe | unknown | [apply](https://nordsonhcm.wd501.myworkdayjobs.com/en-US/nordsoncareers/job/USA---California---Carlsbad/Software-Engineer-I_REQ54101) |
+| 2026-12-16 | 2026-12-14 | KeyBank | Sailpoint IIQ Developer | Brooklyn, OH | — | swe | unknown | [apply](https://keybank.wd5.myworkdayjobs.com/en-US/external_career_site/job/Brooklyn-OH/Sailpoint-IIQ-Developer_R-43738) |
+| 2026-12-16 | 2026-10-12 | Raydar | Full Stack Software Engineer | New York City, NY | — | swe | unknown | [apply](https://apply.workable.com/raydar/j/42B1BE506E/) |
 | 2026-12-16 | 2026-12-15 | CarMax | Software Engineering Intern, HR Platform | Richmond, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/21b) |
 | 2026-12-16 | 2026-12-15 | CarMax | Software Engineering & AI Intern | Richmond, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/21c) |
 | 2026-12-16 | 2026-12-14 | Innovative Defense Technologies | IT Security Engineer Intern | San Diego, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/21i) |
@@ -373,34 +404,3 @@ _Last updated: 2026-12-16 03:41 UTC · 6689 live & eligible postings (showing 40
 | 2026-12-09 | 2026-12-08 | Hewlett Packard Enterprise | Cloud Engineer Graduate | Sunnyvale, CA | — | swe | unknown | [apply](https://hpe.wd5.myworkdayjobs.com/en-US/wfmathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Engineer-Graduate_1218395-1) |
 | 2026-12-09 | 2026-12-08 | Hewlett Packard Enterprise | Cloud Engineer Graduate | Sunnyvale, CA | — | swe | unknown | [apply](https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Sunnyvale-California-United-States-of-America/Cloud-Engineer-Graduate_1218395) |
 | 2026-12-09 | 2026-12-08 | Hewlett Packard Enterprise | Cloud Engineer Graduate | Sunnyvale, CA | — | swe | unknown | [apply](https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Engineer-Graduate_1218395-2) |
-| 2026-12-09 | 2026-12-08 | Machina Cognita Technologies | Junior Software Engineer | Lafayette, IN | — | swe | unknown | [apply](https://jobs.ashbyhq.com/machinacognita/cc6c1d20-11a1-4142-b8c2-1b513b7119e6) |
-| 2026-12-09 | 2026-12-08 | Machina Cognita Technologies | Junior Software Engineer | Virginia, MN | — | swe | unknown | [apply](https://jobs.ashbyhq.com/machinacognita/b4cce243-31a6-425e-9bda-abe650630e24) |
-| 2026-12-09 | 2026-12-08 | Machina Cognita Technologies | Junior Software Engineer | Carlsbad, CA | — | swe | unknown | [apply](https://jobs.ashbyhq.com/machinacognita/f34f48b7-9890-4426-878f-5ee92e8dc119) |
-| 2026-12-09 | 2026-12-08 | Nebo Agency | Entry-Level Full Stack Engineering - or Externship | Atlanta, GA | — | swe | unknown | [apply](https://neboagency.applytojob.com/apply/oQXkB2Hsrw/EntryLevel-Full-Stack-Engineering-or-Externship) |
-| 2026-12-09 | 2026-12-07 | Lockheed Martin | Software Engineer II - TS/SCI | Sunnyvale, CA | — | swe | unknown | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478337196) |
-| 2026-12-09 | 2026-12-07 | Lockheed Martin | Software Engineer II - TS/SCI | Sunnyvale, CA | — | swe | unknown | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478337549) |
-| 2026-12-09 | 2026-12-06 | Lockheed Martin | Software Engineer - E2 | Palmdale, CA | — | swe | unknown | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478336271) |
-| 2026-12-09 | 2026-12-02 | Inductive Automation | Software Support Supervisor - Hybrid - Folsom - CA | Folsom, CA | — | swe | unknown | [apply](https://jobs.ashbyhq.com/inductive-automation-llc/74117d1a-6c34-42d0-a5ef-0147aa9c39fc) |
-| 2026-12-09 | 2026-11-24 | Inductive Automation | Software Solutions Engineer I - Hybrid - Folsom - CA | Folsom, CA | — | swe | unknown | [apply](https://jobs.ashbyhq.com/inductive-automation-llc/1942308d-84ac-4feb-83f0-5d16a1f2c0bf) |
-| 2026-12-09 | 2026-11-21 | Qualcomm | #Engineer - Full-Stack Platform Development | San Diego, CA | — | swe | unknown | [apply](https://careers.qualcomm.com/careers/job/446722333246) |
-| 2026-12-09 | 2026-10-31 | Inductive Automation | Software Solutions Engineer I - Onsite - Columbia - MD | Columbia, MD | — | swe | unknown | [apply](https://jobs.ashbyhq.com/inductive-automation-llc/30720689-1747-4983-a482-7e19a5d4d151) |
-| 2026-12-08 | 2026-12-07 | Smartsheet Job Ads | Software Engineer Intern, Find Team | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1UE) |
-| 2026-12-08 | 2026-12-08 | Smartsheet Job Ads | Software Engineering Intern, Vsactual | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1UF) |
-| 2026-12-08 | 2026-12-08 | ViaSat | Cybersecurity Software Engineer Intern | Carlsbad, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1UL) |
-| 2026-12-08 | 2026-12-07 | Ally Financial | Technology Intern, Software Engineering | Detroit, MI, Charlotte, NC | Summer | swe | unknown | [apply](https://go.vansh.nyc/1UN) |
-| 2026-12-08 | 2026-12-08 | Samsung Semiconductor | Generative AI Software Engineer Intern | San Jose, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/1UO) |
-| 2026-12-08 | 2026-12-07 | Takeda | Process Data Engineer Intern | Lexington, MA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1UP) |
-| 2026-12-08 | 2026-12-08 | ConocoPhillips | Information Technology Intern | Bartlesville, OK, Houston, TX, Anchorage, AK | Summer | swe | unknown | [apply](https://go.vansh.nyc/1UQ) |
-| 2026-12-08 | 2026-12-08 | Dell Technologies | New Grad 2027: ISG Software Engineer 1 | Hopkinton, MA | — | swe | unknown | [apply](https://go.vansh.nyc/1UM) |
-| 2026-12-08 | 2026-12-08 | Hpe Simplivity | Cloud Engineer | Sunnyvale, CA | — | swe | unknown | [apply](https://go.vansh.nyc/1US) |
-| 2026-12-08 | 2026-12-07 | Shure | Artificial Intelligence (AI) Engineering Intern | Niles, IL | Summer | swe | unknown | [apply](https://go.vansh.nyc/1TX) |
-| 2026-12-08 | 2026-12-07 | KLA | AI and Machine Learning Engineering Intern, Multiple Teams | Milpitas, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1U0) |
-| 2026-12-08 | 2026-12-07 | Textron | Software Engineer 1 Intern | Hunt Valley, MD, Cockeysville, MD | Summer | swe | unknown | [apply](https://go.vansh.nyc/1U1) |
-| 2026-12-08 | 2026-12-07 | iCapital Network | Data Governance, Engineering and Analytics Intern | New York, NY | Summer | swe | ok | [apply](https://go.vansh.nyc/1U3) |
-| 2026-12-08 | 2026-12-07 | OCLC | Software Engineer Intern | Dublin, OH | Summer | swe | unknown | [apply](https://go.vansh.nyc/1U5) |
-| 2026-12-08 | 2026-12-07 | Pinterest | Software Engineer Intern, AI Enablement | San Francisco, CA, Seattle, WA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1U7) |
-| 2026-12-08 | 2026-12-07 | Firefly Aerospace | Software Engineering Intern | Cedar Park, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1U8) |
-| 2026-12-08 | 2026-12-07 | Smartsheet Job Ads | Software Engineering Intern, Table Team | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Ue) |
-| 2026-12-08 | 2026-12-07 | Nebo | Full Stack Engineering Intern | Atlanta, GA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Uf) |
-| 2026-12-08 | 2026-12-07 | Austin Sensing Company | Software Test Engineer Intern | Austin, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Ug) |
-| 2026-12-08 | 2026-12-07 | Smartsheet | Software Engineering Intern, Subscriptions Team | Bellevue, WA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Uj) |

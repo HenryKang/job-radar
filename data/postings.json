@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1797321444,
+    "date_found": 1797392486,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1797321444,
+    "date_found": 1797392486,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -53,8 +53,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793865392,
-    "date_found": 1797321444,
+    "date_posted": 1793850045,
+    "date_found": 1797392486,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -73,8 +73,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793865392,
-    "date_found": 1797321444,
+    "date_posted": 1793850045,
+    "date_found": 1797392486,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -93,8 +93,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1791532592,
-    "date_found": 1797321444,
+    "date_posted": 1791517245,
+    "date_found": 1797392486,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -113,8 +113,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1790409392,
-    "date_found": 1797321444,
+    "date_posted": 1790394045,
+    "date_found": 1797392486,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -134,7 +134,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1797321444,
+    "date_found": 1797392486,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -153,8 +153,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1795766192,
-    "date_found": 1797321444,
+    "date_posted": 1795750845,
+    "date_found": 1797392486,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -174,10 +174,1195 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1797321444,
+    "date_found": 1797392486,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "0f6f7af29019468a",
+    "dedup_key": "intern|carmax|software engineering intern hr platform",
+    "company": "CarMax",
+    "title": "Software Engineering Intern, HR Platform",
+    "locations": [
+      "Richmond, VA"
+    ],
+    "url": "https://go.vansh.nyc/21b",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797292800,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "30d81366b9e51edb",
+    "dedup_key": "intern|carmax|software engineering ai intern",
+    "company": "CarMax",
+    "title": "Software Engineering & AI Intern",
+    "locations": [
+      "Richmond, VA"
+    ],
+    "url": "https://go.vansh.nyc/21c",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797292800,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "205cae3280737186",
+    "dedup_key": "intern|innovative defense technologies|it security engineer intern",
+    "company": "Innovative Defense Technologies",
+    "title": "IT Security Engineer Intern",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "url": "https://go.vansh.nyc/21i",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797216005,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "6624608126d3f0b9",
+    "dedup_key": "intern|whisker|machine learning engineer intern",
+    "company": "Whisker",
+    "title": "Machine Learning Engineer Intern",
+    "locations": [
+      "Auburn Hills, MI"
+    ],
+    "url": "https://go.vansh.nyc/21j",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797347689,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "223b76e9cc7e5e41",
+    "dedup_key": "intern|sephora|ecommerce engineering intern",
+    "company": "Sephora",
+    "title": "eCommerce Engineering Intern",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://go.vansh.nyc/21k",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797268665,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "8438d6fe2d76b15a",
+    "dedup_key": "intern|quest analytics|data engineer intern",
+    "company": "Quest Analytics",
+    "title": "Data Engineer Intern",
+    "locations": [
+      "Overland Park, KS"
+    ],
+    "url": "https://go.vansh.nyc/21o",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Does Not Offer Sponsorship",
+    "date_posted": 1792532885,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "61277b6a590f83f4",
+    "dedup_key": "intern|savannah river national laboratory|undergraduate software developer intern aspire",
+    "company": "Savannah River National Laboratory",
+    "title": "Undergraduate Software Developer Intern, ASPIRE",
+    "locations": [
+      "Aiken, SC"
+    ],
+    "url": "https://go.vansh.nyc/21q",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "U.S. Citizenship is Required",
+    "date_posted": 1797292800,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "403a7bd7d7e1d4bc",
+    "dedup_key": "intern|general dynamics mission systems inc|software engineer intern",
+    "company": "General Dynamics Mission Systems, Inc.",
+    "title": "Software Engineer Intern",
+    "locations": [
+      "Dedham, MA"
+    ],
+    "url": "https://go.vansh.nyc/21r",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "U.S. Citizenship is Required",
+    "date_posted": 1797354400,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "dd23a1828e5e3272",
+    "dedup_key": "intern|woven by toyota|machine learning platform engineer intern",
+    "company": "Woven by Toyota",
+    "title": "Machine Learning Platform Engineer Intern",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "url": "https://go.vansh.nyc/21t",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797354542,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "de1cf763e4b3eff9",
+    "dedup_key": "intern|rave aerospace|manufacturing software engineering intern",
+    "company": "RAVE Aerospace",
+    "title": "Manufacturing Software Engineering Intern",
+    "locations": [
+      "Brea, CA"
+    ],
+    "url": "https://go.vansh.nyc/21v",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797292800,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "0664632366e65111",
+    "dedup_key": "intern|silna health|applied ai engineer intern",
+    "company": "Silna Health",
+    "title": "Applied AI Engineer Intern",
+    "locations": [
+      "New York, NY"
+    ],
+    "url": "https://go.vansh.nyc/21x",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797292800,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "d9db9791810d1908",
+    "dedup_key": "intern|air space intelligence|software engineer intern",
+    "company": "Air Space Intelligence",
+    "title": "Software Engineer Intern",
+    "locations": [
+      "Boston, MA"
+    ],
+    "url": "https://go.vansh.nyc/21y",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797292800,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "ea0688fd8d540aa9",
+    "dedup_key": "intern|businessolver|software engineer intern",
+    "company": "Businessolver",
+    "title": "Software Engineer Intern",
+    "locations": [
+      "Remote",
+      "United States"
+    ],
+    "url": "https://go.vansh.nyc/21z",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797352600,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "15c610dbc56fb4b8",
+    "dedup_key": "intern|corcept therapeutics|data science engineering intern market planning operations",
+    "company": "Corcept Therapeutics",
+    "title": "Data Science & Engineering Intern, Market Planning & Operations",
+    "locations": [
+      "Redwood City, CA"
+    ],
+    "url": "https://go.vansh.nyc/21A",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797355329,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "fb0c48ba2a0a778a",
+    "dedup_key": "intern|shield|software engineer co op hardware test",
+    "company": "Shield",
+    "title": "Software Engineer Co-op, Hardware Test",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://go.vansh.nyc/21D",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797354782,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "0df3825298c1b439",
+    "dedup_key": "intern|keysight technologies|software verification engineering intern",
+    "company": "Keysight Technologies",
+    "title": "Software Verification Engineering Intern",
+    "locations": [
+      "Santa Rosa, CA"
+    ],
+    "url": "https://go.vansh.nyc/21G",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797368820,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "2802763bc47ec6a5",
+    "dedup_key": "intern|cobot|swe intern platform",
+    "company": "CoBot",
+    "title": "SWE Intern, Platform",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "url": "https://go.vansh.nyc/21H",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797371471,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "3481efe0cf3f0a74",
+    "dedup_key": "intern|w r berkley|software developer intern java",
+    "company": "W.R. Berkley",
+    "title": "Software Developer Intern, Java",
+    "locations": [
+      "Urbandale, IA"
+    ],
+    "url": "https://go.vansh.nyc/21I",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797377866,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "9cf8e45132b7db9a",
+    "dedup_key": "intern|motorola solutions|software developer intern",
+    "company": "Motorola Solutions",
+    "title": "Software Developer Intern",
+    "locations": [
+      "United States"
+    ],
+    "url": "https://go.vansh.nyc/21Y",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797292800,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "8f4cb4ca3cbd25db",
+    "dedup_key": "intern|caci|application developer intern",
+    "company": "CACI",
+    "title": "Application Developer Intern",
+    "locations": [
+      "King George, VA"
+    ],
+    "url": "https://go.vansh.nyc/21Z",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797292800,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "9cbc8725cc925050",
+    "dedup_key": "intern|baxter international|data science intern",
+    "company": "Baxter International",
+    "title": "Data Science Intern",
+    "locations": [
+      "Round Lake, IL"
+    ],
+    "url": "https://go.vansh.nyc/221",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "ml_data",
+    "sponsorship": "Other",
+    "date_posted": 1796688000,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "f3a08d73c2c0b03b",
+    "dedup_key": "intern|geico|software and ai intern",
+    "company": "GEICO",
+    "title": "Software and AI Intern",
+    "locations": [
+      "Palo Alto, CA",
+      "New York, NY",
+      "Bethesda, MD"
+    ],
+    "url": "https://go.vansh.nyc/222",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796688000,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "425351a789155d8b",
+    "dedup_key": "intern|viking forest products|business analytics intern trading operations",
+    "company": "Viking Forest Products",
+    "title": "Business Analytics Intern, Trading Operations",
+    "locations": [
+      "Eden Prairie, MN"
+    ],
+    "url": "https://go.vansh.nyc/223",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "quant",
+    "sponsorship": "Other",
+    "date_posted": 1796773146,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "775ba00dd983c0cb",
+    "dedup_key": "intern|cobot|swe intern autonomy",
+    "company": "CoBot",
+    "title": "SWE Intern, Autonomy",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "url": "https://go.vansh.nyc/228",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797381507,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "34637224d4fc892e",
+    "dedup_key": "intern|cobot|ai research engineer intern",
+    "company": "CoBot",
+    "title": "AI Research Engineer Intern",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "url": "https://go.vansh.nyc/229",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797382167,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "c5c55a304d602e63",
+    "dedup_key": "intern|lucid motors|it applications engineering intern",
+    "company": "Lucid Motors",
+    "title": "IT Applications Engineering Intern",
+    "locations": [
+      "Newark, CA"
+    ],
+    "url": "https://go.vansh.nyc/22a",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797383409,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "83eab6ccf140cd69",
+    "dedup_key": "intern|mouser|software development engineer intern",
+    "company": "Mouser",
+    "title": "Software Development Engineer Intern",
+    "locations": [
+      "Mansfield, TX"
+    ],
+    "url": "https://go.vansh.nyc/22c",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797292800,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "3cdce17251a529a5",
+    "dedup_key": "intern|mouser|systems engineer intern",
+    "company": "Mouser",
+    "title": "Systems Engineer Intern",
+    "locations": [
+      "Mansfield, TX"
+    ],
+    "url": "https://go.vansh.nyc/22d",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797292800,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "240c0d694f125801",
+    "dedup_key": "intern|mouser|artificial intelligence development intern",
+    "company": "Mouser",
+    "title": "Artificial Intelligence Development Intern",
+    "locations": [
+      "Mansfield, TX"
+    ],
+    "url": "https://go.vansh.nyc/22e",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "ml_data",
+    "sponsorship": "Other",
+    "date_posted": 1797292800,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "fbe811a5e5423d5b",
+    "dedup_key": "new grad|zaimler|software engineer query engine",
+    "company": "Zaimler",
+    "title": "Software Engineer, Query Engine",
+    "locations": [
+      "San Mateo, CA"
+    ],
+    "url": "https://go.vansh.nyc/21f",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797238369,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "2cee53b998d6d542",
+    "dedup_key": "new grad|zaimler|infrastructure software engineer cloud deployments",
+    "company": "Zaimler",
+    "title": "Infrastructure Software Engineer, Cloud Deployments",
+    "locations": [
+      "San Mateo, CA"
+    ],
+    "url": "https://go.vansh.nyc/21g",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797238006,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "6ea036dbdcba1b54",
+    "dedup_key": "new grad|clera|automation engineer dealership integrations",
+    "company": "Clera",
+    "title": "Automation Engineer, Dealership Integrations",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://go.vansh.nyc/21h",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797181611,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "424bca22c10ff6f5",
+    "dedup_key": "new grad|peraton|physical scientist software developer",
+    "company": "Peraton",
+    "title": "Physical Scientist/Software Developer",
+    "locations": [
+      "John C. Stennis Space Center, MS"
+    ],
+    "url": "https://go.vansh.nyc/21l",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "U.S. Citizenship is Required",
+    "date_posted": 1797343740,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "1eb1f41fbfe2be90",
+    "dedup_key": "new grad|minimed|software engineer 1 mobile apps",
+    "company": "MiniMed",
+    "title": "Software Engineer 1, Mobile Apps",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "url": "https://go.vansh.nyc/21n",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797292800,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "4dc385dfecc92948",
+    "dedup_key": "new grad|l3harris technologies|new grad associate software engineer",
+    "company": "L3Harris Technologies",
+    "title": "New Grad: Associate Software Engineer",
+    "locations": [
+      "Salt Lake City, UT"
+    ],
+    "url": "https://go.vansh.nyc/21w",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797361789,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "cec515a381f72a45",
+    "dedup_key": "new grad|roblox|machine learning engineer",
+    "company": "Roblox",
+    "title": "Machine Learning Engineer",
+    "locations": [
+      "San Mateo, CA"
+    ],
+    "url": "https://go.vansh.nyc/21K",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797376728,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "fetch failed: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "id": "bcdde64d8f6634c9",
+    "dedup_key": "new grad|roblox|software engineer",
+    "company": "Roblox",
+    "title": "Software Engineer",
+    "locations": [
+      "San Mateo, CA"
+    ],
+    "url": "https://go.vansh.nyc/21M",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797376780,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "fetch failed: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "id": "27bd56895d8a59e8",
+    "dedup_key": "new grad|roblox|new grad 2027 security software engineer",
+    "company": "Roblox",
+    "title": "New Grad 2027: Security Software Engineer",
+    "locations": [
+      "San Mateo, CA"
+    ],
+    "url": "https://go.vansh.nyc/21N",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797376791,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "fetch failed: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "id": "132b8560a6d78694",
+    "dedup_key": "new grad|impiricus|software engineer",
+    "company": "Impiricus",
+    "title": "Software Engineer",
+    "locations": [
+      "Remote",
+      "New York, NY",
+      "Atlanta, GA"
+    ],
+    "url": "https://go.vansh.nyc/21U",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797371063,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "b8bea8508441bdd2",
+    "dedup_key": "new grad|apple|embedded systems engineer",
+    "company": "Apple",
+    "title": "Embedded Systems Engineer",
+    "locations": [
+      "Austin, TX"
+    ],
+    "url": "https://jobs.apple.com/en-us/details/200698884-0157",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797392445,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "31292bb0febeb275",
+    "dedup_key": "new grad|amazon|software dev engineer ii amz27376 1",
+    "company": "Amazon",
+    "title": "Software Dev Engineer II - AMZ27376.1",
+    "locations": [
+      "Tempe, AZ"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10626358/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797046845,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "03263930f22e7235",
+    "dedup_key": "new grad|appian|software engineer ii cloud operations",
+    "company": "Appian",
+    "title": "Software Engineer II - Cloud Operations",
+    "locations": [
+      "McLean, VA"
+    ],
+    "url": "https://job-boards.greenhouse.io/appian/jobs/8476867",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797392445,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "greenhouse api: undergrad markers"
+  },
+  {
+    "id": "d747dd60d5c6675b",
+    "dedup_key": "new grad|coats|embedded software engineer i",
+    "company": "Coats",
+    "title": "Embedded Software Engineer I",
+    "locations": [
+      "La Vergne, TN"
+    ],
+    "url": "https://coatscompany.applytojob.com/apply/xmIXUT9gOS/Embedded-Software-Engineer-I",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797392445,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "3647dc8419a39546",
+    "dedup_key": "new grad|engrain|junior software engineer",
+    "company": "Engrain",
+    "title": "Junior Software Engineer",
+    "locations": [
+      "Greenwood Village, CO"
+    ],
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4733474",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797392445,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "ea32cc3f65c01077",
+    "dedup_key": "new grad|lazarus|forward deployed software engineer",
+    "company": "Lazarus",
+    "title": "Forward Deployed Software Engineer",
+    "locations": [
+      "USA"
+    ],
+    "url": "https://job-boards.greenhouse.io/lazarusenterprises/jobs/5325992007",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797392445,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "greenhouse api: undergrad markers"
+  },
+  {
+    "id": "9b48799195436c5a",
+    "dedup_key": "new grad|omegahires|azure cloud security engineer",
+    "company": "OmegaHires",
+    "title": "Azure Cloud Security Engineer",
+    "locations": [
+      "New York City, NY"
+    ],
+    "url": "https://omegahires.applytojob.com/apply/hTaXTmzU26/Azure-Cloud-Security-Engineer",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797392445,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "f25897a3d5716855",
+    "dedup_key": "new grad|robinhood|android engineer crypto core trading",
+    "company": "Robinhood",
+    "title": "Android Engineer - Crypto Core Trading",
+    "locations": [
+      "Menlo Park, CA"
+    ],
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&gh_jid=8477674",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797392445,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "greenhouse api: no clear disqualifier"
+  },
+  {
+    "id": "7cbf1b5fc85ae429",
+    "dedup_key": "new grad|versar|software developer full stack",
+    "company": "Versar",
+    "title": "Software Developer - Full Stack",
+    "locations": [
+      "Washington, DC"
+    ],
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77f1c5f3-df61-4649-affe-4ca5f56a0b5b&jobId=626221",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797392445,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "6b55e7e86281f16e",
+    "dedup_key": "new grad|intel|firmware development undergraduate engineer",
+    "company": "Intel",
+    "title": "Firmware Development Undergraduate Engineer",
+    "locations": [
+      "Santa Clara, CA +2"
+    ],
+    "url": "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-California-Santa-Clara/Firmware-Development-Undergraduate-Engineer_JR0290066",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797306045,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "df64ee52cd890788",
+    "dedup_key": "new grad|intel|software engineer",
+    "company": "Intel",
+    "title": "Software Engineer",
+    "locations": [
+      "Phoenix, AZ +1"
+    ],
+    "url": "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Arizona-Phoenix/Software-Engineer_JR0285009",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797306045,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "5261e752e623cf2d",
+    "dedup_key": "new grad|lamb weston|associate developer",
+    "company": "Lamb Weston",
+    "title": "Associate Developer",
+    "locations": [
+      "Remote - Eagle, ID +1"
+    ],
+    "url": "https://lambweston.wd1.myworkdayjobs.com/en-US/lamb_external/job/Eagle-ID-USA-Global-Headquarters/Associate-Developer_Req-272429",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797306045,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "5c93c761d65b497f",
+    "dedup_key": "new grad|leidos|software developer",
+    "company": "Leidos",
+    "title": "Software Developer",
+    "locations": [
+      "Eagan, MN"
+    ],
+    "url": "https://leidos.wd5.myworkdayjobs.com/en-US/external/job/Eagan-MN/Software-Developer_R-00199173",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797306045,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "9757afb27b0c62fd",
+    "dedup_key": "new grad|morningstar|associate software engineer",
+    "company": "Morningstar",
+    "title": "Associate Software Engineer",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "url": "https://morningstar.wd5.myworkdayjobs.com/en-US/confidential/job/Chicago/Associate-Software-Engineer_AP-25460954-2",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797306045,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "1495ffe5416ae7f2",
+    "dedup_key": "new grad|northrop grumman|2027 associate software systems engineer engineering knowledge systems linthicum md",
+    "company": "Northrop Grumman",
+    "title": "2027 Associate Software Systems Engineer - Engineering Knowledge Systems - Linthicum MD",
+    "locations": [
+      "Linthicum, MD"
+    ],
+    "url": "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Associate-Software-Systems-Engineer---Engineering-Knowledge-Systems---Linthicum-MD_R10264117",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797306045,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "474a12f1cca6f5c1",
+    "dedup_key": "new grad|peraton|junior software engineer java space missions",
+    "company": "Peraton",
+    "title": "Junior Software Engineer - Java - Space Missions",
+    "locations": [
+      "Herndon, VA"
+    ],
+    "url": "https://careers-peraton.icims.com/jobs/183654/junior-software-engineer---java---space-missions/job",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797306045,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "f71b0a63530cbb28",
+    "dedup_key": "new grad|peraton|software engineer",
+    "company": "Peraton",
+    "title": "Software Engineer",
+    "locations": [
+      "Scott AFB, IL"
+    ],
+    "url": "https://careers-peraton.icims.com/jobs/184207/software-engineer/job",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797306045,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "93f00b29162c8845",
+    "dedup_key": "new grad|procore|software engineer",
+    "company": "Procore",
+    "title": "Software Engineer",
+    "locations": [
+      "Austin, TX"
+    ],
+    "url": "https://procore.wd12.myworkdayjobs.com/en-US/procore_external_careers/job/US---Texas---Austin/Software-Engineer_R0019205",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797306045,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "9b4789c9f82a38ca",
+    "dedup_key": "new grad|qualcomm|software engineer modem",
+    "company": "Qualcomm",
+    "title": "#Software Engineer - Modem",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "url": "https://careers.qualcomm.com/careers/job/446722548751",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796269245,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "e6fcf4c3eb21ac86",
+    "dedup_key": "intern|amazon|2027 mba business developer summer intern corporate business development corpbd",
+    "company": "Amazon",
+    "title": "2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD)",
+    "locations": [
+      "US, WA, Seattle"
+    ],
+    "url": "https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd",
+    "season": "",
+    "source": "ats:amazon:intern",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797379200,
+    "date_found": 1797392486,
+    "alive": true,
+    "eligibility": "grad_only",
+    "elig_reason": "grad-level title"
   },
   {
     "id": "7a87735047daf680",

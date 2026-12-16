@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1797432753,
+    "date_found": 1797460662,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1797432753,
+    "date_found": 1797460662,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -53,8 +53,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793803911,
-    "date_found": 1797432753,
+    "date_posted": 1793745424,
+    "date_found": 1797460662,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -73,8 +73,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793803911,
-    "date_found": 1797432753,
+    "date_posted": 1793745424,
+    "date_found": 1797460662,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -93,11 +93,516 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1791471111,
-    "date_found": 1797432753,
+    "date_posted": 1791499024,
+    "date_found": 1797460662,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
+  },
+  {
+    "id": "0e94de8b813a32c5",
+    "dedup_key": "intern|mitre|cyber operations engineer intern",
+    "company": "MITRE",
+    "title": "Cyber Operations Engineer Intern",
+    "locations": [
+      "McLean, VA"
+    ],
+    "url": "https://go.vansh.nyc/1HS",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1795410616,
+    "date_found": 1797460662,
+    "alive": false,
+    "eligibility": "na",
+    "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "57c92915e0677b60",
+    "dedup_key": "new grad|arcfield|software engineer i",
+    "company": "Arcfield",
+    "title": "Software Engineer I",
+    "locations": [
+      "Rome, NY"
+    ],
+    "url": "https://careers-arcfield1.icims.com/jobs/8780/job",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1795646224,
+    "date_found": 1797460662,
+    "alive": false,
+    "eligibility": "na",
+    "elig_reason": "js-rendered 404 (no title)"
+  },
+  {
+    "id": "c46947ac1865252b",
+    "dedup_key": "intern|national grid|data analytics technology intern",
+    "company": "National Grid",
+    "title": "Data, Analytics & Technology Intern",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "url": "https://go.vansh.nyc/1Qu",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1794245027,
+    "date_found": 1797460662,
+    "alive": false,
+    "eligibility": "na",
+    "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "360273c23094a662",
+    "dedup_key": "intern|mouser|erp software engineer intern",
+    "company": "Mouser",
+    "title": "ERP Software Engineer Intern",
+    "locations": [
+      "Mansfield, TX"
+    ],
+    "url": "https://go.vansh.nyc/22A",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797379200,
+    "date_found": 1797460662,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "5e4c9e37f84698e6",
+    "dedup_key": "intern|lockheed martin|data engineer intern",
+    "company": "Lockheed Martin",
+    "title": "Data Engineer Intern",
+    "locations": [
+      "Colorado Springs, CO"
+    ],
+    "url": "https://go.vansh.nyc/22C",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797345732,
+    "date_found": 1797460662,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "821bc49747b03934",
+    "dedup_key": "intern|arthrex|3d application developer intern",
+    "company": "Arthrex",
+    "title": "3D Application Developer Intern",
+    "locations": [
+      "Naples, FL"
+    ],
+    "url": "https://go.vansh.nyc/22D",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797437253,
+    "date_found": 1797460662,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "bdbd9b35f83315eb",
+    "dedup_key": "intern|b braun group|software engineering intern active devices pump",
+    "company": "B. Braun Group",
+    "title": "Software Engineering Intern, Active Devices Pump",
+    "locations": [
+      "Allentown, PA"
+    ],
+    "url": "https://go.vansh.nyc/22E",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797402597,
+    "date_found": 1797460662,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "fe28377154bbfe19",
+    "dedup_key": "intern|tiktok|software engineer intern video on demand algorithm",
+    "company": "TikTok",
+    "title": "Software Engineer Intern, Video-on-Demand Algorithm",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "url": "https://go.vansh.nyc/22F",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797439049,
+    "date_found": 1797460662,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "d9ea01171139aa3d",
+    "dedup_key": "intern|general dynamics mission systems|enterprise software asset management data quality intern",
+    "company": "General Dynamics Mission Systems",
+    "title": "Enterprise Software Asset Management Data Quality Intern",
+    "locations": [
+      "McLeansville, NC",
+      "Chantilly, VA",
+      "Pittsfield, MA",
+      "Scottsdale, AZ"
+    ],
+    "url": "https://go.vansh.nyc/22G",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796169600,
+    "date_found": 1797460662,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "51749be96bd45bc3",
+    "dedup_key": "intern|nightwing|software developer co op",
+    "company": "Nightwing",
+    "title": "Software Developer Co-op",
+    "locations": [
+      "Huntsville, AL"
+    ],
+    "url": "https://go.vansh.nyc/22H",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "U.S. Citizenship is Required",
+    "date_posted": 1797440640,
+    "date_found": 1797460662,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "7129dc7d1ac03f4b",
+    "dedup_key": "intern|lockheed martin|data engineer intern",
+    "company": "Lockheed Martin",
+    "title": "Data Engineer Intern",
+    "locations": [
+      "Remote",
+      "United States"
+    ],
+    "url": "https://go.vansh.nyc/22J",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797345977,
+    "date_found": 1797460662,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "0b300c500c556ce7",
+    "dedup_key": "intern|superhuman|machine learning research intern",
+    "company": "Superhuman",
+    "title": "Machine Learning Research Intern",
+    "locations": [
+      "Toronto, Canada",
+      "New York, NY"
+    ],
+    "url": "https://go.vansh.nyc/22L",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "ml_data",
+    "sponsorship": "Other",
+    "date_posted": 1797379200,
+    "date_found": 1797460662,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "c0199a276a7d7181",
+    "dedup_key": "intern|amtrak|system engineer intern",
+    "company": "Amtrak",
+    "title": "System Engineer Intern",
+    "locations": [
+      "Wilmington, DE"
+    ],
+    "url": "https://go.vansh.nyc/22M",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797448444,
+    "date_found": 1797460662,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "8d701bc08f4d016c",
+    "dedup_key": "intern|the church of jesus christ of latter day saints|data scientist intern",
+    "company": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "Data Scientist Intern",
+    "locations": [
+      "Salt Lake City, UT"
+    ],
+    "url": "https://go.vansh.nyc/22N",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "ml_data",
+    "sponsorship": "Other",
+    "date_posted": 1797379200,
+    "date_found": 1797460662,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "7602c4920ca83961",
+    "dedup_key": "intern|barracuda networks|data engineer intern",
+    "company": "Barracuda Networks",
+    "title": "Data Engineer Intern",
+    "locations": [
+      "Campbell, CA"
+    ],
+    "url": "https://go.vansh.nyc/22P",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797449877,
+    "date_found": 1797460662,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "4d92588e97d40d00",
+    "dedup_key": "intern|amazon|nlp engineer intern artificial general intelligence",
+    "company": "Amazon",
+    "title": "NLP Engineer Intern, Artificial General Intelligence",
+    "locations": [
+      "Boston, MA"
+    ],
+    "url": "https://go.vansh.nyc/22V",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797379200,
+    "date_found": 1797460662,
+    "alive": true,
+    "eligibility": "phd_only",
+    "elig_reason": "phd signal (phd student)"
+  },
+  {
+    "id": "bfb964404142fc38",
+    "dedup_key": "intern|terrapower|ai developer intern",
+    "company": "TerraPower",
+    "title": "AI Developer Intern",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "url": "https://go.vansh.nyc/22Y",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797453405,
+    "date_found": 1797460662,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "905d591afe198b76",
+    "dedup_key": "intern|anduril|software engineer intern connected warfare",
+    "company": "Anduril",
+    "title": "Software Engineer Intern, Connected Warfare",
+    "locations": [
+      "Washington, DC"
+    ],
+    "url": "https://go.vansh.nyc/22Z",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797455904,
+    "date_found": 1797460662,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "9e2211e113a29e4b",
+    "dedup_key": "intern|general dynamics mission systems inc|cybersecurity intern engineer",
+    "company": "General Dynamics Mission Systems, Inc.",
+    "title": "Cybersecurity Intern Engineer",
+    "locations": [
+      "Huntsville, AL"
+    ],
+    "url": "https://go.vansh.nyc/233",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "U.S. Citizenship is Required",
+    "date_posted": 1797458866,
+    "date_found": 1797460662,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "615827b822416048",
+    "dedup_key": "new grad|neurohire ai|ai ml engineer master s",
+    "company": "neurohire.ai",
+    "title": "AI & ML Engineer (Master's)",
+    "locations": [
+      "Remote"
+    ],
+    "url": "https://go.vansh.nyc/22R",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797448451,
+    "date_found": 1797460662,
+    "alive": true,
+    "eligibility": "grad_only",
+    "elig_reason": "grad-level title"
+  },
+  {
+    "id": "3ba60375c785ef14",
+    "dedup_key": "new grad|saic|software engineer master s",
+    "company": "SAIC",
+    "title": "Software Engineer (Master's)",
+    "locations": [
+      "Chantilly, VA"
+    ],
+    "url": "https://go.vansh.nyc/22W",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797377708,
+    "date_found": 1797460662,
+    "alive": true,
+    "eligibility": "grad_only",
+    "elig_reason": "grad-level title"
+  },
+  {
+    "id": "29a7abb1c153475e",
+    "dedup_key": "new grad|accelya|cloud engineer ndc mar aws platform operations",
+    "company": "Accelya",
+    "title": "Cloud Engineer - NDC-MAR AWS Platform Operations",
+    "locations": [
+      "Remote - Hawaii, USA"
+    ],
+    "url": "https://accelya.wd103.myworkdayjobs.com/en-US/careers/job/USA-Hawaii---Remote/Cloud-Engineer---NDC-MAR-AWS-Platform-Operations_JR102708",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797460624,
+    "date_found": 1797460662,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "d83635eaa6a633ae",
+    "dedup_key": "new grad|booz allen|full stack developer",
+    "company": "Booz Allen",
+    "title": "Full Stack Developer",
+    "locations": [
+      "McLean, VA"
+    ],
+    "url": "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/Full-Stack-Developer_R0255411",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797460624,
+    "date_found": 1797460662,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "c4c1e028a11af88b",
+    "dedup_key": "new grad|spacex|software engineer ground network systems starlink",
+    "company": "SpaceX",
+    "title": "Software Engineer - Ground Network Systems - Starlink",
+    "locations": [
+      "Redmond, WA"
+    ],
+    "url": "https://boards.greenhouse.io/spacex/jobs/8985662002?gh_jid=8985662002",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797374224,
+    "date_found": 1797460662,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "greenhouse api: undergrad markers"
+  },
+  {
+    "id": "9c2050f2f42b3124",
+    "dedup_key": "intern|amazon|nlp engineer intern summer 2027 artificial general intelligence",
+    "company": "Amazon",
+    "title": "NLP Engineer Intern - Summer 2027, Artificial General Intelligence",
+    "locations": [
+      "US, MA, Boston"
+    ],
+    "url": "https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence",
+    "season": "Summer 2027",
+    "source": "ats:amazon:intern",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797379200,
+    "date_found": 1797460662,
+    "alive": true,
+    "eligibility": "phd_only",
+    "elig_reason": "phd signal (phd student)"
   },
   {
     "id": "3d0a37c33ddd05a1",
@@ -118,66 +623,6 @@
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
-  },
-  {
-    "id": "0e94de8b813a32c5",
-    "dedup_key": "intern|mitre|cyber operations engineer intern",
-    "company": "MITRE",
-    "title": "Cyber Operations Engineer Intern",
-    "locations": [
-      "McLean, VA"
-    ],
-    "url": "https://go.vansh.nyc/1HS",
-    "season": "Summer",
-    "source": "agg:vanshb03-summer2027",
-    "role_type": "intern",
-    "category": "swe",
-    "sponsorship": "Other",
-    "date_posted": 1795410616,
-    "date_found": 1797432753,
-    "alive": false,
-    "eligibility": "na",
-    "elig_reason": "closed: 'no longer available'"
-  },
-  {
-    "id": "57c92915e0677b60",
-    "dedup_key": "new grad|arcfield|software engineer i",
-    "company": "Arcfield",
-    "title": "Software Engineer I",
-    "locations": [
-      "Rome, NY"
-    ],
-    "url": "https://careers-arcfield1.icims.com/jobs/8780/job",
-    "season": "",
-    "source": "agg:speedyapply-newgrad2027-usa",
-    "role_type": "new_grad",
-    "category": "swe",
-    "sponsorship": "",
-    "date_posted": 1795704711,
-    "date_found": 1797432753,
-    "alive": false,
-    "eligibility": "na",
-    "elig_reason": "js-rendered 404 (no title)"
-  },
-  {
-    "id": "c46947ac1865252b",
-    "dedup_key": "intern|national grid|data analytics technology intern",
-    "company": "National Grid",
-    "title": "Data, Analytics & Technology Intern",
-    "locations": [
-      "Waltham, MA"
-    ],
-    "url": "https://go.vansh.nyc/1Qu",
-    "season": "Summer",
-    "source": "agg:vanshb03-summer2027",
-    "role_type": "intern",
-    "category": "swe",
-    "sponsorship": "Other",
-    "date_posted": 1794245027,
-    "date_found": 1797432753,
-    "alive": false,
-    "eligibility": "na",
-    "elig_reason": "closed: 'no longer available'"
   },
   {
     "id": "b76edba50833d368",

@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1797539532,
+    "date_found": 1797551551,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1797539532,
+    "date_found": 1797551551,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1797539532,
+    "date_found": 1797551551,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -74,10 +74,190 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1797539532,
+    "date_found": 1797551551,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "4b056a8cee1b4359",
+    "dedup_key": "intern|paccar|software development intern",
+    "company": "Paccar",
+    "title": "Software Development Intern",
+    "locations": [
+      "McKinney, TX"
+    ],
+    "url": "https://go.vansh.nyc/23U",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797537445,
+    "date_found": 1797551551,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "93fc5af34b0cb889",
+    "dedup_key": "intern|schonfeld|software engineering intern",
+    "company": "Schonfeld",
+    "title": "Software Engineering Intern",
+    "locations": [
+      "Greenwich, CT"
+    ],
+    "url": "https://go.vansh.nyc/23W",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797540904,
+    "date_found": 1797551551,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "7db8bccb6f83450f",
+    "dedup_key": "intern|schonfeld|quantitative research intern",
+    "company": "Schonfeld",
+    "title": "Quantitative Research Intern",
+    "locations": [
+      "Greenwich, CT"
+    ],
+    "url": "https://go.vansh.nyc/23X",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "quant",
+    "sponsorship": "Other",
+    "date_posted": 1797540904,
+    "date_found": 1797551551,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "ba0fd98c9ed5dabd",
+    "dedup_key": "intern|honeywell|cybersecurity data engineering ai analytics intern",
+    "company": "Honeywell",
+    "title": "Cybersecurity Data Engineering & AI/Analytics Intern",
+    "locations": [
+      "Charlotte, NC"
+    ],
+    "url": "https://go.vansh.nyc/23Z",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "U.S. Citizenship is Required",
+    "date_posted": 1797466054,
+    "date_found": 1797551551,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "655d30b80c009f42",
+    "dedup_key": "intern|koch|data engineering intern",
+    "company": "Koch",
+    "title": "Data Engineering Intern",
+    "locations": [
+      "United States"
+    ],
+    "url": "https://go.vansh.nyc/242",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797446961,
+    "date_found": 1797551551,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "c1522e2d6571f3e9",
+    "dedup_key": "intern|rocket companies|marketing application developer intern",
+    "company": "Rocket Companies",
+    "title": "Marketing Application Developer Intern",
+    "locations": [
+      "Detroit, MI"
+    ],
+    "url": "https://go.vansh.nyc/243",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797465600,
+    "date_found": 1797551551,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "2f5932072a7043b7",
+    "dedup_key": "new grad|ambiq|digital verification engineer",
+    "company": "Ambiq",
+    "title": "Digital Verification Engineer",
+    "locations": [
+      "Austin, TX"
+    ],
+    "url": "https://go.vansh.nyc/23V",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Does Not Offer Sponsorship",
+    "date_posted": 1797521984,
+    "date_found": 1797551551,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "9e532d4cdb932332",
+    "dedup_key": "new grad|nvidia|new grad 2027 software verification engineer",
+    "company": "NVIDIA",
+    "title": "New Grad 2027: Software Verification Engineer",
+    "locations": [
+      "Westford, MA"
+    ],
+    "url": "https://go.vansh.nyc/23Y",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797544023,
+    "date_found": 1797551551,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "d4d5525332117dea",
+    "dedup_key": "new grad|subsense|signal processing engineer",
+    "company": "Subsense",
+    "title": "Signal Processing Engineer",
+    "locations": [
+      "Mountain View, CA"
+    ],
+    "url": "https://go.vansh.nyc/240",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797395756,
+    "date_found": 1797551551,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
   },
   {
     "id": "d4c24ff0be6630cd",

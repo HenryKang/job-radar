@@ -1,9 +1,18 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-17 20:32 UTC · 6790 live & eligible postings (showing 400); 177 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-17 23:52 UTC · 6799 live & eligible postings (showing 400); 177 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 | 2026-12-17 | Paccar | Software Development Intern | McKinney, TX | Summer | swe | ok | [apply](https://go.vansh.nyc/23U) |
+| 2026-12-17 | 2026-12-17 | Schonfeld | Software Engineering Intern | Greenwich, CT | Summer | swe | ok | [apply](https://go.vansh.nyc/23W) |
+| 2026-12-17 | 2026-12-17 | Schonfeld | Quantitative Research Intern | Greenwich, CT | Summer | quant | ok | [apply](https://go.vansh.nyc/23X) |
+| 2026-12-17 | 2026-12-17 | Honeywell | Cybersecurity Data Engineering & AI/Analytics Intern | Charlotte, NC | Summer | swe | unknown | [apply](https://go.vansh.nyc/23Z) |
+| 2026-12-17 | 2026-12-16 | Koch | Data Engineering Intern | United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/242) |
+| 2026-12-17 | 2026-12-17 | Rocket Companies | Marketing Application Developer Intern | Detroit, MI | Summer | swe | unknown | [apply](https://go.vansh.nyc/243) |
+| 2026-12-17 | 2026-12-17 | Ambiq | Digital Verification Engineer | Austin, TX | — | swe | unknown | [apply](https://go.vansh.nyc/23V) |
+| 2026-12-17 | 2026-12-17 | NVIDIA | New Grad 2027: Software Verification Engineer | Westford, MA | — | swe | unknown | [apply](https://go.vansh.nyc/23Y) |
+| 2026-12-17 | 2026-12-16 | Subsense | Signal Processing Engineer | Mountain View, CA | — | swe | ok | [apply](https://go.vansh.nyc/240) |
 | 2026-12-17 | 2026-12-17 | Clear Lakes Dental Franchise | Software Engineer Intern | Little Canada, MN | Summer | swe | ok | [apply](https://go.vansh.nyc/23B) |
 | 2026-12-17 | 2026-12-03 | iCapital Network | Pre-Investments Technology Intern | New York, NY | Summer | swe | ok | [apply](https://go.vansh.nyc/23C) |
 | 2026-12-17 | 2026-12-16 | Antunes | Firmware Engineering Intern | Carol Stream, IL | Summer | swe | unknown | [apply](https://go.vansh.nyc/23K) |
@@ -395,12 +404,3 @@ _Last updated: 2026-12-17 20:32 UTC · 6790 live & eligible postings (showing 40
 | 2026-12-10 | 2026-12-08 | Amazon | Front-End Engineer III - AMZ10587299 | Boston, MA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10623401/apply) |
 | 2026-12-10 | 2026-12-08 | Amazon | Software Dev Engineer II - AMZ10564001 | New York City, NY | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10623412/apply) |
 | 2026-12-10 | 2026-12-08 | Amazon | Forward Deployed Engineer - AWS SDE Early Career - US 2027 | New York City, NY | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10624863/apply) |
-| 2026-12-10 | 2026-12-07 | Amazon | Software Dev Engineer II - AMZ27373.2 | Boston, MA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10621990/apply) |
-| 2026-12-10 | 2026-12-07 | Amazon | Software Dev Engineer II - AMZ27480.2 | Pittsburgh, PA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10621985/apply) |
-| 2026-12-10 | 2026-12-07 | Amazon | Software Dev Engineer II - AMZ26548.3 | Cupertino, CA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10621988/apply) |
-| 2026-12-10 | 2026-12-07 | Amazon | Software Dev Engineer II - AMZ28197.2 | East Palo Alto, CA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10621986/apply) |
-| 2026-12-10 | 2026-12-10 | Barrios | Ground Software Engineer | Houston, TX | — | swe | unknown | [apply](https://careers-barrios.icims.com/jobs/3345/ground-software-engineer/job) |
-| 2026-12-10 | 2026-12-10 | Esri | Software Development Engineer I - AI Assistant - ArcGIS Enterprise | Redlands, CA | — | swe | ok | [apply](https://www.esri.com/careers/5309833007?gh_jid=5309833007) |
-| 2026-12-10 | 2026-12-10 | INDUS Technology | Software Defined Networking Associate Engineer | Newport, RI | — | swe | unknown | [apply](https://careers-industechnology.icims.com/jobs/2542/software-defined-networking-associate-engineer/job) |
-| 2026-12-10 | 2026-12-10 | Lockheed Martin | Software Engineer - Lvl 2 Top Secret | King of Prussia, PA | — | swe | unknown | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478410374) |
-| 2026-12-10 | 2026-12-10 | Lockheed Martin | Software Engineer Associate | Littleton, CO | — | swe | unknown | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478408132) |

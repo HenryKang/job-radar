@@ -1,9 +1,35 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-17 16:03 UTC · 6764 live & eligible postings (showing 400); 176 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-17 20:32 UTC · 6790 live & eligible postings (showing 400); 177 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 | 2026-12-17 | Clear Lakes Dental Franchise | Software Engineer Intern | Little Canada, MN | Summer | swe | ok | [apply](https://go.vansh.nyc/23B) |
+| 2026-12-17 | 2026-12-03 | iCapital Network | Pre-Investments Technology Intern | New York, NY | Summer | swe | ok | [apply](https://go.vansh.nyc/23C) |
+| 2026-12-17 | 2026-12-16 | Antunes | Firmware Engineering Intern | Carol Stream, IL | Summer | swe | unknown | [apply](https://go.vansh.nyc/23K) |
+| 2026-12-17 | 2026-12-16 | Taleo Social Sourcing | Software Development Intern | Omaha, NE | Summer | swe | ok | [apply](https://go.vansh.nyc/23L) |
+| 2026-12-17 | 2026-12-17 | Planet | Radiometry Software Engineering Intern, Calibration & Validation | San Francisco, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/23M) |
+| 2026-12-17 | 2026-12-17 | Monolithic Power Systems, Inc. | iOS / iPadOS Engineering Intern | San Jose, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/23N) |
+| 2026-12-17 | 2026-12-17 | Planet | Geometric Software Engineer Intern | San Francisco, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/23O) |
+| 2026-12-17 | 2026-12-17 | Symbotic | New Grad: Software Engineer, Integrated Testing | Wilmington, MA | — | swe | unknown | [apply](https://go.vansh.nyc/23D) |
+| 2026-12-17 | 2026-12-17 | EXL | Junior Software Developer | Remote | — | swe | unknown | [apply](https://go.vansh.nyc/23Q) |
+| 2026-12-17 | 2026-12-17 | Triumph Labs | Data Engineer | San Francisco, CA | — | swe | unknown | [apply](https://go.vansh.nyc/23R) |
+| 2026-12-17 | 2026-12-16 | Amazon | Software Dev Engineer II - AMZ10563916 | Nashville, TN | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10631062/apply) |
+| 2026-12-17 | 2026-12-15 | Amazon | Software Dev Engineer II - AMZ004768 | Minneapolis, MN | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10630783/apply) |
+| 2026-12-17 | 2026-12-17 | Anrok | Software Engineer | Remote - San Francisco, CA +2 | — | swe | unknown | [apply](https://jobs.ashbyhq.com/anrok/d0087910-ab06-4ee7-a6c4-47ab9283780d) |
+| 2026-12-17 | 2026-12-17 | Northrop Grumman | Associate Simulation Software Engineer / Simulation Software Engineer | Melbourne, FL +1 | — | swe | unknown | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Florida-Melbourne/Associate-Simulation-Software-Engineer---Simulation-Software-Engineer_R10238808) |
+| 2026-12-17 | 2026-12-17 | Red Arch Solutions | Jr. Cloud Software Engineer | Laurel, MD | — | swe | ok | [apply](https://redarchsolutions.applytojob.com/apply/X7PoG03C5V/Jr-Cloud-Software-Engineer) |
+| 2026-12-17 | 2026-12-17 | Wellmark | Software Engineer | Des Moines, IA | — | swe | unknown | [apply](https://jobs.smartrecruiters.com/WellmarkInc/744000167517149-software-engineer?oga=true) |
+| 2026-12-17 | 2026-12-16 | Ace IT Careers | Junior Salesforce Developer | Dallas, TX +4 | — | swe | unknown | [apply](https://apply.workable.com/ace-it-careers-1/j/6BD9358146/) |
+| 2026-12-17 | 2026-12-16 | Medtronic | Software Development Engineer I in Test - SDET- Onsite | Fridley, MN | — | swe | unknown | [apply](https://medtronic.wd1.myworkdayjobs.com/en-US/medtroniccareers/job/Fridley-Minnesota-United-States-of-America/Software-Development-Engineer-I-in-Test--SDET---Onsite_R83967-2) |
+| 2026-12-17 | 2026-12-16 | Medtronic | Software Development Engineer I in Test - SDET- Onsite | Fridley, MN | — | swe | unknown | [apply](https://medtronic.wd1.myworkdayjobs.com/en-US/redeploymentmedtroniccareers/job/Fridley-Minnesota-United-States-of-America/Software-Development-Engineer-I-in-Test--SDET---Onsite_R83967-1) |
+| 2026-12-17 | 2026-12-16 | Republic Services | Full Stack Engineer I | Remote - USA | — | swe | unknown | [apply](https://republic.wd5.myworkdayjobs.com/en-US/republic/job/Remote---USA/Full-Stack-Engineer-I_R-190283) |
+| 2026-12-17 | 2026-12-16 | Wiley | Associate Software Engineer - Build & Release Engineer | Remote - Colorado, USA | — | swe | unknown | [apply](https://wiley.wd1.myworkdayjobs.com/en-US/wiley_careers/job/Remote-CO-USA/Associate-Software-Engineer---Build---Release-Engineer_R2601602) |
+| 2026-12-17 | 2026-12-15 | Robinhood | Software Engineer | Menlo Park, CA | — | swe | ok | [apply](https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132) |
+| 2026-12-17 | 2026-12-11 | Lockheed Martin | Embedded Cyber Software Eng | Grand Prairie, TX | — | swe | unknown | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478460060) |
+| 2026-12-17 | 2026-12-10 | Robinhood | Software Engineer | Bellevue, WA | — | swe | ok | [apply](https://boards.greenhouse.io/robinhood/jobs/8469242?t=gh_src=&gh_jid=8469242) |
+| 2026-12-17 | 2026-12-10 | Robinhood | Software Engineer | Menlo Park, CA | — | swe | unknown | [apply](https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139) |
+| 2026-12-17 | 2026-12-08 | Horace Mann | Software Engineer I | Remote - Springfield, IL | — | swe | unknown | [apply](https://job-boards.greenhouse.io/horacemannservicecorporation/jobs/6278465004) |
 | 2026-12-17 | 2026-11-04 | Medpace | Junior Software Engineer | Cincinnati, OH | — | swe | unknown | [apply](https://uscareers-medpace.icims.com/jobs/12385/job) |
 | 2026-12-17 | 2026-11-04 | Medpace | Software QA Test Engineer/ ETL Tester | Cincinnati, OH | — | swe | unknown | [apply](https://uscareers-medpace.icims.com/jobs/12953/job) |
 | 2026-12-17 | 2026-10-09 | Arrow Child & Family Ministries | Family Home Developer | San Antonio, TX | — | swe | unknown | [apply](https://careers-arrow.icims.com/jobs/3701/job) |
@@ -378,29 +404,3 @@ _Last updated: 2026-12-17 16:03 UTC · 6764 live & eligible postings (showing 40
 | 2026-12-10 | 2026-12-10 | INDUS Technology | Software Defined Networking Associate Engineer | Newport, RI | — | swe | unknown | [apply](https://careers-industechnology.icims.com/jobs/2542/software-defined-networking-associate-engineer/job) |
 | 2026-12-10 | 2026-12-10 | Lockheed Martin | Software Engineer - Lvl 2 Top Secret | King of Prussia, PA | — | swe | unknown | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478410374) |
 | 2026-12-10 | 2026-12-10 | Lockheed Martin | Software Engineer Associate | Littleton, CO | — | swe | unknown | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478408132) |
-| 2026-12-10 | 2026-12-10 | nCino | Associate Software Engineer - AWS Platform | North Carolina, USA | — | swe | ok | [apply](https://job-boards.greenhouse.io/ncinoinc/jobs/4530620009) |
-| 2026-12-10 | 2026-12-10 | SpaceX | AI Software Engineer - Starship Launch Engineering | Starbase, TX | — | swe | ok | [apply](https://boards.greenhouse.io/spacex/jobs/8979474002?gh_jid=8979474002) |
-| 2026-12-10 | 2026-12-10 | Syncreon Consulting | Full Stack Software Engineer - Java / Spring Boot - W2 Position | New York City, NY | — | swe | unknown | [apply](https://jobs.smartrecruiters.com/SyncreonConsulting/744000166315350-full-stack-software-engineer-java-spring-boot-w2-position-?oga=true) |
-| 2026-12-10 | 2026-12-09 | Caterpillar | Physical AI and Construction Autonomy: Robotics - Simulation and Software Engineering | Irving, TX +1 | — | swe | unknown | [apply](https://cat.wd5.myworkdayjobs.com/en-US/caterpillarcareers/job/Irving-Texas/Physical-AI-and-Construction-Autonomy--Robotics--Simulation-and-Software-Engineering_R0000409026) |
-| 2026-12-10 | 2026-12-09 | Charles Schwab | C Sharp / .Net Developer | Southlake, TX | — | swe | unknown | [apply](https://career-schwab.icims.com/jobs/134007/c-sharp---.net-developer/job) |
-| 2026-12-10 | 2026-12-09 | Computer Task Group | Junior Software Developer | Dallas, TX | — | swe | unknown | [apply](https://usjobs-ctg.icims.com/jobs/20643/job) |
-| 2026-12-10 | 2026-12-09 | GRVTY | Junior Software Engineer | Denver, CO +1 | — | swe | ok | [apply](https://job-boards.greenhouse.io/grvty/jobs/4540894009) |
-| 2026-12-10 | 2026-12-09 | GRVTY | Junior Software Engineer | Cambridge, MA | — | swe | ok | [apply](https://job-boards.greenhouse.io/grvty/jobs/4541078009) |
-| 2026-12-10 | 2026-12-09 | Imprivata | Software Engineer IWaltham - Massachusetts | Waltham, MA | — | swe | unknown | [apply](https://jobs.jobvite.com/imprivata/job/orqcBfwo) |
-| 2026-12-10 | 2026-12-09 | Lockheed Martin | Full Stack Engineer | Orlando, FL | — | swe | unknown | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478385241) |
-| 2026-12-10 | 2026-12-09 | MetroStar | Associate Software Engineer - 6932 | Reston, VA | — | swe | unknown | [apply](https://metrostar.com/job-post/?gh_jid=8228702003) |
-| 2026-12-10 | 2026-12-09 | Pathward | Software Engineer I - Req 1330 | Remote - USA | — | swe | ok | [apply](https://job-boards.greenhouse.io/pathward/jobs/6275418004) |
-| 2026-12-10 | 2026-12-09 | Persona AI | Engineer I - DevOps | Houston, TX | — | swe | unknown | [apply](https://jobs.ashbyhq.com/persona.ai/ded9b440-0dbf-4cd8-948c-d85120dea6d0) |
-| 2026-12-10 | 2026-12-09 | Persona AI | Engineer I - Software Infrastructure | Houston, TX | — | swe | unknown | [apply](https://jobs.ashbyhq.com/persona.ai/6dfbf2fb-1154-445b-8fde-258f513be83a) |
-| 2026-12-10 | 2026-12-09 | Quantum Space | Flight Software Engineer I | Rockville, MD +2 | — | swe | unknown | [apply](https://job-boards.greenhouse.io/quantumspacellc/jobs/4538878009) |
-| 2026-12-10 | 2026-12-09 | SpaceX | Software Engineer - Thermal & Fluid Analysis | Starbase, TX | — | swe | ok | [apply](https://boards.greenhouse.io/spacex/jobs/8976476002?gh_jid=8976476002) |
-| 2026-12-10 | 2026-12-08 | Cisco | Software Quality Assurance Engineer I - Full-Time - United States | North Carolina, USA +2 | — | swe | unknown | [apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/RTP-North-Carolina-US/Software-Quality-Assurance-Engineer-I--Full-Time----United-States_2029616) |
-| 2026-12-10 | 2026-12-08 | HireHawk | Junior Backend Software Engineer - Remote - United States | Portland, OR +1 | — | swe | unknown | [apply](https://apply.workable.com/hirehawk/j/75F5135280/) |
-| 2026-12-10 | 2026-12-08 | Intel | Mixed Signal Validation Engineer IOs | Folsom, CA +1 | — | swe | unknown | [apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-California-Folsom/Mixed-Signal-Validation-Engineer-IOs_JR0289831) |
-| 2026-12-10 | 2026-12-08 | Motorola Solutions | Entry level software engineer | Schaumburg, IL +1 | — | swe | unknown | [apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Schaumburg-IL/Entry-level-software-engineer_R70668) |
-| 2026-12-10 | 2026-12-08 | Raytheon | RF Test Systems Engineer I - Test Software | McKinney, TX | — | swe | unknown | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-TX-MCKINNEY-513WZS--2501-W-University-Dr--WZS-BLDG/RF-Test-Systems-Engineer-I---Test-Software_01893399) |
-| 2026-12-10 | 2026-12-08 | Rockwell Automation | Associate Software Engineer - Product Security | Mayfield Heights, OH +1 | — | swe | unknown | [apply](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/Mayfield-Heights-Ohio-United-States/Software-Engineer---Product-Security_R26-6051-1) |
-| 2026-12-10 | 2026-12-08 | University of Nevada, Reno | Student Worker - Junior Web Developer | Reno, NV | — | swe | unknown | [apply](https://nshe.wd1.myworkdayjobs.com/en-US/unr-external/job/University-of-Nevada-Reno---Main-Campus/Student-Worker---Junior-Web-Developer_R0154512) |
-| 2026-12-10 | 2026-11-23 | Qualcomm | #Linux Device Driver Software Engineer | San Diego, CA | — | swe | unknown | [apply](https://careers.qualcomm.com/careers/job/446722445757) |
-| 2026-12-09 | 2026-12-08 | The Aerospace Corporation | Data Engineer Intern | Chantilly, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Vz) |
-| 2026-12-09 | 2026-12-09 | Emerson Electric | Cloud Software Engineer Intern | Austin, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1VG) |

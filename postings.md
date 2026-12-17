@@ -1,9 +1,20 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-16 22:37 UTC · 6738 live & eligible postings (showing 400); 180 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-17 02:48 UTC · 6749 live & eligible postings (showing 400); 180 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 | 2026-12-16 | Schneider Electric | Software Engineer Intern | Irvine, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/234) |
+| 2026-12-17 | 2026-12-16 | Figure AI | Developer Productivity Intern | San Jose, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/235) |
+| 2026-12-17 | 2026-12-16 | Copart | AI Engineer Intern | Dallas, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/237) |
+| 2026-12-17 | 2026-12-02 | Granite Construction | People Analytics Intern, Data Engineering | Watsonville, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/23a) |
+| 2026-12-17 | 2026-12-09 | Baxter International | Digital Applications Software Systems Intern | Raleigh, NC | Summer | swe | unknown | [apply](https://go.vansh.nyc/23c) |
+| 2026-12-17 | 2026-12-09 | International | Engineer Intern | Lisle, IL | Summer | swe | unknown | [apply](https://go.vansh.nyc/23d) |
+| 2026-12-17 | 2026-12-16 | Figure AI | Embedded Software Engineering Intern | San Jose, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/23e) |
+| 2026-12-17 | 2026-12-16 | RLI | Data Scientist Intern | Peoria, IL | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/23j) |
+| 2026-12-17 | 2026-12-17 | University of Phoenix | Data Engineer Intern | Remote, United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/23p) |
+| 2026-12-17 | 2026-12-17 | Handshake | Software Engineer Intern | San Francisco, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/23r) |
+| 2026-12-17 | 2026-12-16 | McDonald's Corporation | Software Engineer 1 | Chicago, IL | — | swe | ok | [apply](https://go.vansh.nyc/238) |
 | 2026-12-16 | 2026-12-16 | Mouser | ERP Software Engineer Intern | Mansfield, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/22A) |
 | 2026-12-16 | 2026-12-15 | Lockheed Martin | Data Engineer Intern | Colorado Springs, CO | Summer | swe | unknown | [apply](https://go.vansh.nyc/22C) |
 | 2026-12-16 | 2026-12-16 | Arthrex | 3D Application Developer Intern | Naples, FL | Summer | swe | unknown | [apply](https://go.vansh.nyc/22D) |
@@ -393,14 +404,3 @@ _Last updated: 2026-12-16 22:37 UTC · 6738 live & eligible postings (showing 40
 | 2026-12-09 | 2026-12-08 | The American Housing Corporation | Software Engineering Intern | Austin, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Va) |
 | 2026-12-09 | 2026-12-08 | Waymo | Machine Learning Engineer Intern | Mountain View, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Vb) |
 | 2026-12-09 | 2026-12-08 | Mercury | Software Engineering Intern | New York, NY, San Francisco, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Vd) |
-| 2026-12-09 | 2026-12-08 | LinkedIn | Information Security Engineering Intern, Detection and Response | Sunnyvale, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Vf) |
-| 2026-12-09 | 2026-12-08 | IDT | AI Software Engineer Intern | Mount Laurel, NJ | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Vg) |
-| 2026-12-09 | 2026-12-08 | Geoprobe Systems | Software Development Intern | Salina, KS | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Vh) |
-| 2026-12-09 | 2026-12-07 | Internships | Software Development Intern | Indianapolis, IN | Summer | swe | ok | [apply](https://go.vansh.nyc/1Vi) |
-| 2026-12-09 | 2026-12-08 | Boston Scientific | Software Engineer Intern | Arden Hills, MN | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Vk) |
-| 2026-12-09 | 2026-12-08 | Proofpoint | AI Platform Engineer Intern, Enterprise AI Enablement | Sunnyvale, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Vq) |
-| 2026-12-09 | 2026-12-08 | Leidos | Site Reliability Engineering Metrics Analyst Intern | United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Vr) |
-| 2026-12-09 | 2026-12-08 | Williams International | Full Stack Developer Intern | Pontiac, MI | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Vs) |
-| 2026-12-09 | 2026-12-08 | Scout AI | Embedded Software Engineer Intern | Sunnyvale, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Vt) |
-| 2026-12-09 | 2026-12-08 | T-Mobile | Software Engineering Intern, AI & Data Intelligence | Bellevue, WA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Vu) |
-| 2026-12-09 | 2026-12-08 | L3Harris Technologies | Software/Cloud Engineer Intern | Melbourne, FL | Summer | swe | ok | [apply](https://go.vansh.nyc/1Vw) |

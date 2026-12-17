@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1797460662,
+    "date_found": 1797475679,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1797460662,
+    "date_found": 1797475679,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -53,8 +53,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793745424,
-    "date_found": 1797460662,
+    "date_posted": 1793760438,
+    "date_found": 1797475679,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -73,8 +73,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793745424,
-    "date_found": 1797460662,
+    "date_posted": 1793760438,
+    "date_found": 1797475679,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -93,8 +93,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1791499024,
-    "date_found": 1797460662,
+    "date_posted": 1791514038,
+    "date_found": 1797475679,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -114,7 +114,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1797460662,
+    "date_found": 1797475679,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -133,8 +133,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1795646224,
-    "date_found": 1797460662,
+    "date_posted": 1795661238,
+    "date_found": 1797475679,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -154,10 +154,231 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1797460662,
+    "date_found": 1797475679,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "015a1b35d322c357",
+    "dedup_key": "intern|schneider electric|software engineer intern",
+    "company": "Schneider Electric",
+    "title": "Software Engineer Intern",
+    "locations": [
+      "Irvine, CA"
+    ],
+    "url": "https://go.vansh.nyc/234",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797456240,
+    "date_found": 1797475679,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "c74cf074d42aaadf",
+    "dedup_key": "intern|figure ai|developer productivity intern",
+    "company": "Figure AI",
+    "title": "Developer Productivity Intern",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "url": "https://go.vansh.nyc/235",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797462547,
+    "date_found": 1797475679,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "c9ddba9d2cb45ca0",
+    "dedup_key": "intern|copart|ai engineer intern",
+    "company": "Copart",
+    "title": "AI Engineer Intern",
+    "locations": [
+      "Dallas, TX"
+    ],
+    "url": "https://go.vansh.nyc/237",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797464248,
+    "date_found": 1797475679,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "6d5567833b74f41f",
+    "dedup_key": "intern|granite construction|people analytics intern data engineering",
+    "company": "Granite Construction",
+    "title": "People Analytics Intern, Data Engineering",
+    "locations": [
+      "Watsonville, CA"
+    ],
+    "url": "https://go.vansh.nyc/23a",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796169600,
+    "date_found": 1797475679,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "b33a29552f91066a",
+    "dedup_key": "intern|baxter international|digital applications software systems intern",
+    "company": "Baxter International",
+    "title": "Digital Applications Software Systems Intern",
+    "locations": [
+      "Raleigh, NC"
+    ],
+    "url": "https://go.vansh.nyc/23c",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796774400,
+    "date_found": 1797475679,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "ae367b915fba5b1c",
+    "dedup_key": "intern|international|engineer intern",
+    "company": "International",
+    "title": "Engineer Intern",
+    "locations": [
+      "Lisle, IL"
+    ],
+    "url": "https://go.vansh.nyc/23d",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796844000,
+    "date_found": 1797475679,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "3dca79e13fa37108",
+    "dedup_key": "intern|figure ai|embedded software engineering intern",
+    "company": "Figure AI",
+    "title": "Embedded Software Engineering Intern",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "url": "https://go.vansh.nyc/23e",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797464742,
+    "date_found": 1797475679,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "bcdbc3c7f82e317e",
+    "dedup_key": "intern|rli|data scientist intern",
+    "company": "RLI",
+    "title": "Data Scientist Intern",
+    "locations": [
+      "Peoria, IL"
+    ],
+    "url": "https://go.vansh.nyc/23j",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "ml_data",
+    "sponsorship": "Other",
+    "date_posted": 1797379200,
+    "date_found": 1797475679,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "ba72864e188b0780",
+    "dedup_key": "intern|university of phoenix|data engineer intern",
+    "company": "University of Phoenix",
+    "title": "Data Engineer Intern",
+    "locations": [
+      "Remote",
+      "United States"
+    ],
+    "url": "https://go.vansh.nyc/23p",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797465825,
+    "date_found": 1797475679,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "28e9ce7127cb611e",
+    "dedup_key": "intern|handshake|software engineer intern",
+    "company": "Handshake",
+    "title": "Software Engineer Intern",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://go.vansh.nyc/23r",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797469625,
+    "date_found": 1797475679,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "4477098c16e82b20",
+    "dedup_key": "new grad|mcdonald s corporation|software engineer 1",
+    "company": "McDonald's Corporation",
+    "title": "Software Engineer 1",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "url": "https://go.vansh.nyc/238",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797462538,
+    "date_found": 1797475679,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
   },
   {
     "id": "360273c23094a662",

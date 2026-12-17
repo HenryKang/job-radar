@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1797475679,
+    "date_found": 1797500453,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1797475679,
+    "date_found": 1797500453,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -53,8 +53,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793760438,
-    "date_found": 1797475679,
+    "date_posted": 1793785210,
+    "date_found": 1797500453,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -73,8 +73,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1793760438,
-    "date_found": 1797475679,
+    "date_posted": 1793785210,
+    "date_found": 1797500453,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -93,8 +93,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1791514038,
-    "date_found": 1797475679,
+    "date_posted": 1791538810,
+    "date_found": 1797500453,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -114,7 +114,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1797475679,
+    "date_found": 1797500453,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -133,8 +133,8 @@
     "role_type": "new_grad",
     "category": "swe",
     "sponsorship": "",
-    "date_posted": 1795661238,
-    "date_found": 1797475679,
+    "date_posted": 1795686010,
+    "date_found": 1797500453,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "js-rendered 404 (no title)"
@@ -154,10 +154,230 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1797475679,
+    "date_found": 1797500453,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "f90f7bc699c683ed",
+    "dedup_key": "intern|smartsheet|software engineering intern table team",
+    "company": "Smartsheet",
+    "title": "Software Engineering Intern, Table Team",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "url": "https://go.vansh.nyc/1Ue",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796601600,
+    "date_found": 1797500453,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "171da8312875cf4e",
+    "dedup_key": "intern|smartsheet|software engineering intern vsactual",
+    "company": "Smartsheet",
+    "title": "Software Engineering Intern, Vsactual",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "url": "https://go.vansh.nyc/1UF",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796688194,
+    "date_found": 1797500453,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "2d9e22c3c6040ee7",
+    "dedup_key": "intern|smartsheet|software engineering intern knowledge graph",
+    "company": "Smartsheet",
+    "title": "Software Engineering Intern, Knowledge Graph",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "url": "https://go.vansh.nyc/1V5",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796757606,
+    "date_found": 1797500453,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "22ed974b682191d4",
+    "dedup_key": "intern|smartsheet|software engineering intern agent engineering",
+    "company": "Smartsheet",
+    "title": "Software Engineering Intern, Agent Engineering",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "url": "https://go.vansh.nyc/1Wc",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796774400,
+    "date_found": 1797500453,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "df94aa124f213b07",
+    "dedup_key": "intern|smartsheet|software engineering intern resource management team",
+    "company": "Smartsheet",
+    "title": "Software Engineering Intern, Resource Management Team",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "url": "https://go.vansh.nyc/1X9",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796860800,
+    "date_found": 1797500453,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "63994f954f780a28",
+    "dedup_key": "intern|smartsheet|software engineering intern ai experience team",
+    "company": "Smartsheet",
+    "title": "Software Engineering Intern, AI Experience Team",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "url": "https://go.vansh.nyc/1Ym",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797016627,
+    "date_found": 1797500453,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "2f9b22d43f63a5e4",
+    "dedup_key": "intern|smartsheet|software engineer intern create onboarding learning team",
+    "company": "Smartsheet",
+    "title": "Software Engineer Intern, Create, Onboarding & Learning Team",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "url": "https://go.vansh.nyc/23s",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797462934,
+    "date_found": 1797500453,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "87b5627bd6a60fe9",
+    "dedup_key": "intern|ptc|onshape security engineering intern",
+    "company": "PTC",
+    "title": "Onshape Security Engineering Intern",
+    "locations": [
+      "Boston, MA"
+    ],
+    "url": "https://go.vansh.nyc/23t",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "U.S. Citizenship is Required",
+    "date_posted": 1797465600,
+    "date_found": 1797500453,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "8dbaa8e50eea08e4",
+    "dedup_key": "intern|nvidia|developer relations intern physical ai",
+    "company": "NVIDIA",
+    "title": "Developer Relations Intern, Physical AI",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "url": "https://go.vansh.nyc/23v",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797292800,
+    "date_found": 1797500453,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "fb455b99e44dc3b2",
+    "dedup_key": "intern|clario|software engineer intern",
+    "company": "Clario",
+    "title": "Software Engineer Intern",
+    "locations": [
+      "Menlo Park, CA"
+    ],
+    "url": "https://go.vansh.nyc/23x",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797494820,
+    "date_found": 1797500453,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "433476e7edd44f63",
+    "dedup_key": "new grad|imanage|new grad 2027 applied ai engineer",
+    "company": "iManage",
+    "title": "New Grad 2027: Applied AI Engineer",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "url": "https://go.vansh.nyc/23u",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797369856,
+    "date_found": 1797500453,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
   },
   {
     "id": "015a1b35d322c357",

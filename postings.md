@@ -1,9 +1,20 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-17 02:48 UTC · 6749 live & eligible postings (showing 400); 180 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-17 09:41 UTC · 6760 live & eligible postings (showing 400); 180 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 | 2026-12-07 | Smartsheet | Software Engineering Intern, Table Team | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Ue) |
+| 2026-12-17 | 2026-12-08 | Smartsheet | Software Engineering Intern, Vsactual | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1UF) |
+| 2026-12-17 | 2026-12-08 | Smartsheet | Software Engineering Intern, Knowledge Graph | Bellevue, WA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1V5) |
+| 2026-12-17 | 2026-12-09 | Smartsheet | Software Engineering Intern, Agent Engineering | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Wc) |
+| 2026-12-17 | 2026-12-10 | Smartsheet | Software Engineering Intern, Resource Management Team | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1X9) |
+| 2026-12-17 | 2026-12-11 | Smartsheet | Software Engineering Intern, AI Experience Team | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Ym) |
+| 2026-12-17 | 2026-12-16 | Smartsheet | Software Engineer Intern, Create, Onboarding & Learning Team | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/23s) |
+| 2026-12-17 | 2026-12-17 | PTC | Onshape Security Engineering Intern | Boston, MA | Summer | swe | unknown | [apply](https://go.vansh.nyc/23t) |
+| 2026-12-17 | 2026-12-15 | NVIDIA | Developer Relations Intern, Physical AI | Santa Clara, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/23v) |
+| 2026-12-17 | 2026-12-17 | Clario | Software Engineer Intern | Menlo Park, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/23x) |
+| 2026-12-17 | 2026-12-15 | iManage | New Grad 2027: Applied AI Engineer | Chicago, IL | — | swe | unknown | [apply](https://go.vansh.nyc/23u) |
 | 2026-12-17 | 2026-12-16 | Schneider Electric | Software Engineer Intern | Irvine, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/234) |
 | 2026-12-17 | 2026-12-16 | Figure AI | Developer Productivity Intern | San Jose, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/235) |
 | 2026-12-17 | 2026-12-16 | Copart | AI Engineer Intern | Dallas, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/237) |
@@ -393,14 +404,3 @@ _Last updated: 2026-12-17 02:48 UTC · 6749 live & eligible postings (showing 40
 | 2026-12-09 | 2026-12-07 | Ericsson | Integration Engineer Intern | Plano, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1VK) |
 | 2026-12-09 | 2026-12-09 | NewsBreak | New Grad: Data Infrastructure Engineer | Mountain View, CA | — | swe | unknown | [apply](https://go.vansh.nyc/1VB) |
 | 2026-12-09 | 2026-12-09 | ByteDance | New Grad 2027: Software Engineer (GPU Resource Efficiency) | San Jose, CA | — | swe | ok | [apply](https://go.vansh.nyc/1VE) |
-| 2026-12-09 | 2026-12-09 | ByteDance | New Grad 2027: Software Engineer (GPU Resource Efficiency) | Seattle, WA | — | swe | ok | [apply](https://go.vansh.nyc/1VF) |
-| 2026-12-09 | 2026-12-07 | Astera Labs | New Grad 2027: Platform Software Diagnostics Engineer | San Jose, CA | — | swe | ok | [apply](https://go.vansh.nyc/1VI) |
-| 2026-12-09 | 2026-12-08 | Medpace | Software Development Co-op | Cincinnati, OH | Summer | swe | unknown | [apply](https://go.vansh.nyc/1UV) |
-| 2026-12-09 | 2026-12-08 | Innovative Defense Technologies | Tactical Software Engineer Intern | Mt Laurel, NJ | Summer | swe | unknown | [apply](https://go.vansh.nyc/1UX) |
-| 2026-12-09 | 2026-12-08 | Innovative Defense Technologies | AI Software Engineer Intern | Mt Laurel, NJ, Arlington, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1UY) |
-| 2026-12-09 | 2026-12-07 | Takeda | R&D Quality Data Science Intern | Lexington, MA | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/1V2) |
-| 2026-12-09 | 2026-12-08 | Lucid Motors | IT AI Engineering Intern | Newark, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/1V4) |
-| 2026-12-09 | 2026-12-08 | Smartsheet Job Ads | Software Engineering Intern, Knowledge Graph | Bellevue, WA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1V5) |
-| 2026-12-09 | 2026-12-08 | The American Housing Corporation | Software Engineering Intern | Austin, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Va) |
-| 2026-12-09 | 2026-12-08 | Waymo | Machine Learning Engineer Intern | Mountain View, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Vb) |
-| 2026-12-09 | 2026-12-08 | Mercury | Software Engineering Intern | New York, NY, San Francisco, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Vd) |

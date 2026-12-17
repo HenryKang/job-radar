@@ -1,9 +1,13 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-17 09:41 UTC · 6760 live & eligible postings (showing 400); 180 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-17 16:03 UTC · 6764 live & eligible postings (showing 400); 176 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 | 2026-11-04 | Medpace | Junior Software Engineer | Cincinnati, OH | — | swe | unknown | [apply](https://uscareers-medpace.icims.com/jobs/12385/job) |
+| 2026-12-17 | 2026-11-04 | Medpace | Software QA Test Engineer/ ETL Tester | Cincinnati, OH | — | swe | unknown | [apply](https://uscareers-medpace.icims.com/jobs/12953/job) |
+| 2026-12-17 | 2026-10-09 | Arrow Child & Family Ministries | Family Home Developer | San Antonio, TX | — | swe | unknown | [apply](https://careers-arrow.icims.com/jobs/3701/job) |
+| 2026-12-17 | 2026-11-26 | Arcfield | Software Engineer I | Rome, NY | — | swe | unknown | [apply](https://careers-arcfield1.icims.com/jobs/8780/job) |
 | 2026-12-17 | 2026-12-07 | Smartsheet | Software Engineering Intern, Table Team | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Ue) |
 | 2026-12-17 | 2026-12-08 | Smartsheet | Software Engineering Intern, Vsactual | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1UF) |
 | 2026-12-17 | 2026-12-08 | Smartsheet | Software Engineering Intern, Knowledge Graph | Bellevue, WA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1V5) |
@@ -400,7 +404,3 @@ _Last updated: 2026-12-17 09:41 UTC · 6760 live & eligible postings (showing 40
 | 2026-12-10 | 2026-11-23 | Qualcomm | #Linux Device Driver Software Engineer | San Diego, CA | — | swe | unknown | [apply](https://careers.qualcomm.com/careers/job/446722445757) |
 | 2026-12-09 | 2026-12-08 | The Aerospace Corporation | Data Engineer Intern | Chantilly, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Vz) |
 | 2026-12-09 | 2026-12-09 | Emerson Electric | Cloud Software Engineer Intern | Austin, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1VG) |
-| 2026-12-09 | 2026-12-09 | Tools for Humanity | Software Engineering Fellow | San Francisco, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1VJ) |
-| 2026-12-09 | 2026-12-07 | Ericsson | Integration Engineer Intern | Plano, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1VK) |
-| 2026-12-09 | 2026-12-09 | NewsBreak | New Grad: Data Infrastructure Engineer | Mountain View, CA | — | swe | unknown | [apply](https://go.vansh.nyc/1VB) |
-| 2026-12-09 | 2026-12-09 | ByteDance | New Grad 2027: Software Engineer (GPU Resource Efficiency) | San Jose, CA | — | swe | ok | [apply](https://go.vansh.nyc/1VE) |

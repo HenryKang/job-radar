@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1797612938,
+    "date_found": 1797628028,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1797612938,
+    "date_found": 1797628028,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1797612938,
+    "date_found": 1797628028,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -74,10 +74,758 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1797612938,
+    "date_found": 1797628028,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "1740791e772d1b2c",
+    "dedup_key": "intern|formlabs|print pipeline software intern",
+    "company": "Formlabs",
+    "title": "Print Pipeline Software Intern",
+    "locations": [
+      "Somerville, MA"
+    ],
+    "url": "https://go.vansh.nyc/24S",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1790615086,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "7e568ac89de318d2",
+    "dedup_key": "intern|lanteris space|electrical hardware engineering intern digital",
+    "company": "Lanteris Space",
+    "title": "Electrical Hardware Engineering Intern, Digital",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "url": "https://go.vansh.nyc/24T",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "U.S. Citizenship is Required",
+    "date_posted": 1797479668,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "b63815a50d0e08fa",
+    "dedup_key": "intern|investure|software engineer intern",
+    "company": "Investure",
+    "title": "Software Engineer Intern",
+    "locations": [
+      "Charlottesville, VA"
+    ],
+    "url": "https://go.vansh.nyc/24V",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797552000,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "21a9202522cb079c",
+    "dedup_key": "intern|disney|ai software engineering intern",
+    "company": "Disney",
+    "title": "AI Software Engineering Intern",
+    "locations": [
+      "Orlando, FL"
+    ],
+    "url": "https://go.vansh.nyc/24Y",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797617219,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "0cd4800eaa2dec30",
+    "dedup_key": "intern|corning|software engineering intern",
+    "company": "Corning",
+    "title": "Software Engineering Intern",
+    "locations": [
+      "Fairport, NY"
+    ],
+    "url": "https://go.vansh.nyc/24Z",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797619013,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "79ef5858c68a6ac3",
+    "dedup_key": "intern|boston dynamics|software intern multiple teams",
+    "company": "Boston Dynamics",
+    "title": "Software Intern, Multiple Teams",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "url": "https://go.vansh.nyc/252",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797552000,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "60347873729dec07",
+    "dedup_key": "intern|kira learning|ai research engineer intern",
+    "company": "Kira Learning",
+    "title": "AI Research Engineer Intern",
+    "locations": [
+      "San Francisco, CA",
+      "New York, NY"
+    ],
+    "url": "https://go.vansh.nyc/256",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797552000,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "918fb16758b763bb",
+    "dedup_key": "new grad|city of new york|it application development research assistant bureau of it application and platform engineering",
+    "company": "City of New York",
+    "title": "IT Application Development Research Assistant, Bureau of IT Application and Platform Engineering",
+    "locations": [
+      "Long Island City, NY"
+    ],
+    "url": "https://go.vansh.nyc/24P",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797507578,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "04a8226215ee0f94",
+    "dedup_key": "new grad|nabors|ace software developer it ai center of excellence",
+    "company": "Nabors",
+    "title": "ACE - Software Developer (IT AI Center of Excellence)",
+    "locations": [
+      "Houston, TX"
+    ],
+    "url": "https://go.vansh.nyc/24Q",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797470342,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "847265dc419a1123",
+    "dedup_key": "new grad|spacex|software engineer human data",
+    "company": "SpaceX",
+    "title": "Software Engineer, Human Data",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "url": "https://go.vansh.nyc/24R",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797555843,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "dabec147651d8505",
+    "dedup_key": "new grad|scotiabank|associate ai engineer",
+    "company": "Scotiabank",
+    "title": "Associate AI Engineer",
+    "locations": [
+      "Dallas, TX"
+    ],
+    "url": "https://go.vansh.nyc/258",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797623670,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "f8482d8f68e72d66",
+    "dedup_key": "new grad|milliman|quantitative analyst",
+    "company": "Milliman",
+    "title": "Quantitative Analyst",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "url": "https://go.vansh.nyc/259",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "quant",
+    "sponsorship": "Other",
+    "date_posted": 1797623465,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "9f55f9b8090b9531",
+    "dedup_key": "new grad|jack henry|software engineer",
+    "company": "Jack Henry",
+    "title": "Software Engineer",
+    "locations": [
+      "Allen, TX",
+      "Louisville, KY",
+      "Birmingham, AL",
+      "Cedar Falls, IA",
+      "Charlotte, NC",
+      "Monett, MO",
+      "Springfield, MO",
+      "Overland Park, KS"
+    ],
+    "url": "https://go.vansh.nyc/25a",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797623465,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "de48f0ab4f5a98aa",
+    "dedup_key": "new grad|twitch|software engineer i creator monetization",
+    "company": "Twitch",
+    "title": "Software Engineer I - Creator Monetization",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://job-boards.greenhouse.io/twitch/jobs/8986120002",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797627989,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "greenhouse api: undergrad markers"
+  },
+  {
+    "id": "94053490a4ea8b91",
+    "dedup_key": "new grad|amazon|software dev engineer ii amz10593786",
+    "company": "Amazon",
+    "title": "Software Dev Engineer II - AMZ10593786",
+    "locations": [
+      "Herndon, VA"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10631410/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797541589,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "511ab7d066896de4",
+    "dedup_key": "new grad|amazon|software dev engineer ii amz10587218",
+    "company": "Amazon",
+    "title": "Software Dev Engineer II - AMZ10587218",
+    "locations": [
+      "Irving, TX"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10631075/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797541589,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "7fc40e89f3e805de",
+    "dedup_key": "new grad|nvidia|software verification engineer new college grad 2027",
+    "company": "NVIDIA",
+    "title": "Software Verification Engineer - New College Grad 2027",
+    "locations": [
+      "Westford, MA"
+    ],
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-MA-Westford/Software-Verification-Engineer---New-College-Grad-2027_JR2031657",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797541589,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "519e9445704f0a7f",
+    "dedup_key": "new grad|amazon|software engineer i creator monetization",
+    "company": "Amazon",
+    "title": "Software Engineer I - Creator Monetization",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10629030/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797368789,
+    "date_found": 1797628028,
+    "alive": false,
+    "eligibility": "na",
+    "elig_reason": "http 404"
+  },
+  {
+    "id": "4eb4bedc57c2c759",
+    "dedup_key": "new grad|client first technologies|full stack developer junior",
+    "company": "Client First Technologies",
+    "title": "Full Stack Developer - Junior",
+    "locations": [
+      "USA"
+    ],
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4743071",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797627989,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "de8dd980d0360d68",
+    "dedup_key": "new grad|etched|accelerator software engineer diagnostics and debug",
+    "company": "Etched",
+    "title": "Accelerator Software Engineer - Diagnostics and Debug",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "url": "https://jobs.ashbyhq.com/Etched/b03b607d-88ef-4871-8496-98cfee9cef4b",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797627989,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "bfd71ad5de6599b5",
+    "dedup_key": "new grad|evio|associate ai software engineer",
+    "company": "Evio",
+    "title": "Associate AI Software Engineer",
+    "locations": [
+      "Remote - USA"
+    ],
+    "url": "https://job-boards.greenhouse.io/evio/jobs/4765515005",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797627989,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "greenhouse api: no clear disqualifier"
+  },
+  {
+    "id": "8789a1d06d37e6e4",
+    "dedup_key": "new grad|raydar|full stack engineer",
+    "company": "Raydar",
+    "title": "Full Stack Engineer",
+    "locations": [
+      "New York City, NY"
+    ],
+    "url": "https://apply.workable.com/raydar/j/A0AFB9A766/",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797627989,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "9a5cafe8b04313b3",
+    "dedup_key": "new grad|spacex|software engineer human data",
+    "company": "SpaceX",
+    "title": "Software Engineer - Human Data",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "url": "https://boards.greenhouse.io/spacex/jobs/8986955002?gh_jid=8986955002",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797627989,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "greenhouse api: undergrad markers"
+  },
+  {
+    "id": "9a515bb28382b0f5",
+    "dedup_key": "new grad|state of north carolina|software engineer ehra",
+    "company": "State of North Carolina",
+    "title": "Software Engineer - EHRA",
+    "locations": [
+      "Wake County, NC"
+    ],
+    "url": "https://nc.wd108.myworkdayjobs.com/en-US/nc_careers/job/Wake-County-NC/Software-Engineer---EHRA_JR-130387",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797627989,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "2d3f01357e2d7933",
+    "dedup_key": "new grad|daimler truck|embedded software developer ii",
+    "company": "Daimler Truck",
+    "title": "Embedded Software Developer II",
+    "locations": [
+      "Portland, OR"
+    ],
+    "url": "https://dtna.wd5.myworkdayjobs.com/en-US/dtna_affiliate/job/Portland-OR-US/Embedded-Software-Developer-II_DT-21094-1",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797541589,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "0083e3906e9f577a",
+    "dedup_key": "new grad|daimler truck|embedded software developer ii",
+    "company": "Daimler Truck",
+    "title": "Embedded Software Developer II",
+    "locations": [
+      "Portland, OR"
+    ],
+    "url": "https://dtna.wd5.myworkdayjobs.com/en-US/dtna_external/job/Portland-OR-US/Embedded-Software-Developer-II_DT-21094",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797541589,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "cea3c39f1270d54a",
+    "dedup_key": "new grad|gauntlet|software engineer early career",
+    "company": "Gauntlet",
+    "title": "Software Engineer - Early Career",
+    "locations": [
+      "Remote - New York City, NY +2"
+    ],
+    "url": "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797541589,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "e7bf95f9996f0400",
+    "dedup_key": "new grad|ge vernova|ge vernova nuclear instrumentation controls embedded software engineer",
+    "company": "GE Vernova",
+    "title": "GE Vernova Nuclear Instrumentation & Controls Embedded Software Engineer",
+    "locations": [
+      "Wilmington, NC"
+    ],
+    "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/only_confidential_executive_recruiting/job/Wilmington-NC-USA/GE-Vernova-Nuclear-Instrumentation---Controls-Embedded-Software-Engineer_R5060989-1",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797541589,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "8e182fc5fb105d2e",
+    "dedup_key": "new grad|ge vernova|ge vernova nuclear instrumentation controls embedded software engineer",
+    "company": "GE Vernova",
+    "title": "GE Vernova Nuclear Instrumentation & Controls Embedded Software Engineer",
+    "locations": [
+      "Wilmington, NC"
+    ],
+    "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Wilmington-NC-USA/GE-Vernova-Nuclear-Instrumentation---Controls-Embedded-Software-Engineer_R5060989-2",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797541589,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "7aa16a1bbf3b9624",
+    "dedup_key": "new grad|hewlett packard enterprise|software engineer 2",
+    "company": "Hewlett Packard Enterprise",
+    "title": "Software Engineer 2",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "url": "https://hpe.wd5.myworkdayjobs.com/en-US/wfmathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-2_1220070-1",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797541589,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "bf13ccd3c551de23",
+    "dedup_key": "new grad|hewlett packard enterprise|software engineer 2",
+    "company": "Hewlett Packard Enterprise",
+    "title": "Software Engineer 2",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "url": "https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-2_1220070",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797541589,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "fe937a46a1197c61",
+    "dedup_key": "new grad|hewlett packard enterprise|software engineer 2",
+    "company": "Hewlett Packard Enterprise",
+    "title": "Software Engineer 2",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-2_1220070-2",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797541589,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "6c2873fae4e69a87",
+    "dedup_key": "new grad|lockheed martin|software engineer associate early career",
+    "company": "Lockheed Martin",
+    "title": "Software Engineer Associate- Early Career",
+    "locations": [
+      "Owego, NY"
+    ],
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478597866",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797541589,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "6292267bc80d80c0",
+    "dedup_key": "new grad|morningstar|ai associate software engineer central tech ai partner link",
+    "company": "Morningstar",
+    "title": "AI Associate Software Engineer - Central Tech AI - Partner Link",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "url": "https://morningstar.wd5.myworkdayjobs.com/en-US/confidential/job/Chicago/Associate-Software-Engineer--Central-Tech-AI----Partner-Link_REQ-059109",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797541589,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "daffff9773154c05",
+    "dedup_key": "new grad|morningstar|morningstar development program mdp associate software engineer central tech ai",
+    "company": "Morningstar",
+    "title": "Morningstar Development Program - MDP: Associate Software Engineer - Central Tech AI",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "url": "https://morningstar.wd5.myworkdayjobs.com/en-US/morningstar/job/Chicago/Associate-Software-Engineer--Central-Tech-AI-_REQ-059108",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797541589,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "308cfc651953faeb",
+    "dedup_key": "new grad|thomson reuters|software engineer i",
+    "company": "Thomson Reuters",
+    "title": "Software Engineer I",
+    "locations": [
+      "Eagan, MN"
+    ],
+    "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/private_external_career_site/job/United-States-of-America-Eagan-Minnesota/Software-Engineer-I_JREQ206679",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797541589,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "45c0ade4141606e9",
+    "dedup_key": "intern|virtu financial|internship site reliability engineer",
+    "company": "Virtu Financial",
+    "title": "Internship – Site Reliability Engineer",
+    "locations": [
+      "New York"
+    ],
+    "url": "https://job-boards.greenhouse.io/virtu/jobs/6440066002",
+    "season": "",
+    "source": "ats:greenhouse:virtu",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797625391,
+    "date_found": 1797628028,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "greenhouse api: no clear disqualifier"
   },
   {
     "id": "71ada0180074b96e",

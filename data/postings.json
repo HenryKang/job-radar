@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1797592494,
+    "date_found": 1797612938,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1797592494,
+    "date_found": 1797612938,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1797592494,
+    "date_found": 1797612938,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -74,10 +74,170 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1797592494,
+    "date_found": 1797612938,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "71ada0180074b96e",
+    "dedup_key": "intern|global partners|data engineer intern",
+    "company": "Global Partners",
+    "title": "Data Engineer Intern",
+    "locations": [
+      "Newton, MA"
+    ],
+    "url": "https://go.vansh.nyc/24A",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797465600,
+    "date_found": 1797612938,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "c7d5e6c598958f08",
+    "dedup_key": "intern|kontoor brands|data science intern demand planning",
+    "company": "Kontoor Brands",
+    "title": "Data Science Intern, Demand Planning",
+    "locations": [
+      "Greensboro, NC"
+    ],
+    "url": "https://go.vansh.nyc/24B",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "ml_data",
+    "sponsorship": "Other",
+    "date_posted": 1797465600,
+    "date_found": 1797612938,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "6a9968f4a1cf6cf1",
+    "dedup_key": "intern|northrop grumman|embedded software engineer intern",
+    "company": "Northrop Grumman",
+    "title": "Embedded Software Engineer Intern",
+    "locations": [
+      "Buffalo, NY"
+    ],
+    "url": "https://go.vansh.nyc/24E",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797552000,
+    "date_found": 1797612938,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "2582699080389817",
+    "dedup_key": "intern|northrop grumman|software digital engineering intern",
+    "company": "Northrop Grumman",
+    "title": "Software Digital Engineering Intern",
+    "locations": [
+      "Buffalo, NY"
+    ],
+    "url": "https://go.vansh.nyc/24F",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797552000,
+    "date_found": 1797612938,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "88a0b6413c760c2b",
+    "dedup_key": "intern|mercedes benz in the uk|software developer intern",
+    "company": "Mercedes-Benz in the UK",
+    "title": "Software Developer Intern",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "url": "https://go.vansh.nyc/24J",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797534255,
+    "date_found": 1797612938,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "a9513682684bc5e2",
+    "dedup_key": "intern|copart|software engineer intern erp",
+    "company": "Copart",
+    "title": "Software Engineer Intern, ERP",
+    "locations": [
+      "Dallas, TX"
+    ],
+    "url": "https://go.vansh.nyc/24L",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797552000,
+    "date_found": 1797612938,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "e9d2efb06b248648",
+    "dedup_key": "intern|gm financial|software engineer intern",
+    "company": "GM Financial",
+    "title": "Software Engineer Intern",
+    "locations": [
+      "Irving, TX"
+    ],
+    "url": "https://go.vansh.nyc/24O",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797609910,
+    "date_found": 1797612938,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "37b8a8268f89070c",
+    "dedup_key": "new grad|marmon holdings|engineering trainee",
+    "company": "Marmon Holdings",
+    "title": "Engineering Trainee",
+    "locations": [
+      "Karnataka, IN"
+    ],
+    "url": "https://go.vansh.nyc/24I",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797505929,
+    "date_found": 1797612938,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
   },
   {
     "id": "6a1b4798da3d9afc",

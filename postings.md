@@ -1,9 +1,17 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-18 11:15 UTC · 6814 live & eligible postings (showing 400); 178 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-18 16:55 UTC · 6822 live & eligible postings (showing 400); 178 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 | 2026-12-17 | Global Partners | Data Engineer Intern | Newton, MA | Summer | swe | unknown | [apply](https://go.vansh.nyc/24A) |
+| 2026-12-18 | 2026-12-17 | Kontoor Brands | Data Science Intern, Demand Planning | Greensboro, NC | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/24B) |
+| 2026-12-18 | 2026-12-18 | Northrop Grumman | Embedded Software Engineer Intern | Buffalo, NY | Summer | swe | unknown | [apply](https://go.vansh.nyc/24E) |
+| 2026-12-18 | 2026-12-18 | Northrop Grumman | Software Digital Engineering Intern | Buffalo, NY | Summer | swe | unknown | [apply](https://go.vansh.nyc/24F) |
+| 2026-12-18 | 2026-12-17 | Mercedes-Benz in the UK | Software Developer Intern | San Jose, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/24J) |
+| 2026-12-18 | 2026-12-18 | Copart | Software Engineer Intern, ERP | Dallas, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/24L) |
+| 2026-12-18 | 2026-12-18 | GM Financial | Software Engineer Intern | Irving, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/24O) |
+| 2026-12-18 | 2026-12-17 | Marmon Holdings | Engineering Trainee | Karnataka, IN | — | swe | unknown | [apply](https://go.vansh.nyc/24I) |
 | 2026-12-18 | 2026-12-17 | Motorola Solutions | Android Platform Software Engineer Intern | Schaumburg, IL, Plantation, FL | Summer | swe | unknown | [apply](https://go.vansh.nyc/24d) |
 | 2026-12-18 | 2026-12-17 | RTX | Networking and Machine Learning Research Intern | Cambridge, MA | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/24e) |
 | 2026-12-18 | 2026-12-17 | Marmon Holdings | Data Science and Business Analytics Intern | Manchester, NH | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/24g) |
@@ -396,11 +404,3 @@ _Last updated: 2026-12-18 11:15 UTC · 6814 live & eligible postings (showing 40
 | 2026-12-10 | 2026-12-09 | Lanteris Space | Flight Software Engineering Intern | Palo Alto, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Wb) |
 | 2026-12-10 | 2026-12-09 | Smartsheet Job Ads | Software Engineering Intern, Agent Engineering | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Wc) |
 | 2026-12-10 | 2026-12-09 | Hypercubic | Founding Software Engineer Intern, Backend | San Francisco, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Wd) |
-| 2026-12-10 | 2026-12-09 | Goaly | Applied AI Engineer Intern | Palo Alto, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1We) |
-| 2026-12-10 | 2026-12-09 | Redapt, Inc. | Artificial Intelligence (AI) Intern | Las Vegas, NV | Summer | ml_data | ok | [apply](https://go.vansh.nyc/1Wh) |
-| 2026-12-10 | 2026-12-09 | Forward Networks | Productivity Engineering Intern | Santa Clara, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Wj) |
-| 2026-12-10 | 2026-12-09 | nLIGHT | Software Engineer Intern | Camas, WA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Wl) |
-| 2026-12-10 | 2026-12-09 | Lucid Motors | IT Salesforce Engineering Intern | Newark, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Wo) |
-| 2026-12-10 | 2026-12-09 | Motorola Solutions | Edge AI Engineer Intern | Plantation, FL | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Wp) |
-| 2026-12-10 | 2026-12-09 | M.C. Dean | Software Engineer Intern | Tysons, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Wr) |
-| 2026-12-10 | 2026-11-24 | Emerson Collective | Technology Intern, Cyber Operations | Washington, DC | Summer | swe | ok | [apply](https://go.vansh.nyc/1Ww) |

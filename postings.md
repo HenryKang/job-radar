@@ -1,9 +1,13 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-17 23:52 UTC · 6799 live & eligible postings (showing 400); 177 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-18 05:10 UTC · 6803 live & eligible postings (showing 400); 177 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 | 2026-12-17 | Prophet | Software Engineer Intern, AI Foundry & Digital Growth | New York, NY | Summer | swe | ok | [apply](https://go.vansh.nyc/244) |
+| 2026-12-18 | 2026-12-17 | Dominion Energy | Data Platform Engineer Intern | Richmond, VA | Summer | swe | ok | [apply](https://go.vansh.nyc/245) |
+| 2026-12-18 | 2026-12-18 | Corsair | Data Scientist Intern | Milpitas, CA | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/24a) |
+| 2026-12-18 | 2026-12-17 | Goaly | New Grad: AI Infra Engineer | Palo Alto, CA | — | swe | unknown | [apply](https://go.vansh.nyc/246) |
 | 2026-12-17 | 2026-12-17 | Paccar | Software Development Intern | McKinney, TX | Summer | swe | ok | [apply](https://go.vansh.nyc/23U) |
 | 2026-12-17 | 2026-12-17 | Schonfeld | Software Engineering Intern | Greenwich, CT | Summer | swe | ok | [apply](https://go.vansh.nyc/23W) |
 | 2026-12-17 | 2026-12-17 | Schonfeld | Quantitative Research Intern | Greenwich, CT | Summer | quant | ok | [apply](https://go.vansh.nyc/23X) |
@@ -400,7 +404,3 @@ _Last updated: 2026-12-17 23:52 UTC · 6799 live & eligible postings (showing 40
 | 2026-12-10 | 2026-12-10 | Parasail | New Grad 2027: Forward Deploy Engineer, Model Inference | San Mateo, CA | — | swe | unknown | [apply](https://go.vansh.nyc/1WE) |
 | 2026-12-10 | 2026-12-09 | Tandem Diabetes Care | Analytics Engineer 1 | Remote | — | swe | unknown | [apply](https://go.vansh.nyc/1WH) |
 | 2026-12-10 | 2026-12-09 | Amazon | Software Dev Engineer II - AMZ27736.1 | Seattle, WA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10623945/apply) |
-| 2026-12-10 | 2026-12-08 | Amazon | Forward Deployed Engineer - AWS SDE Early Career - US Gov Cleared 2027 | Arlington, VA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10624864/apply) |
-| 2026-12-10 | 2026-12-08 | Amazon | Front-End Engineer III - AMZ10587299 | Boston, MA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10623401/apply) |
-| 2026-12-10 | 2026-12-08 | Amazon | Software Dev Engineer II - AMZ10564001 | New York City, NY | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10623412/apply) |
-| 2026-12-10 | 2026-12-08 | Amazon | Forward Deployed Engineer - AWS SDE Early Career - US 2027 | New York City, NY | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10624863/apply) |

@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1797551551,
+    "date_found": 1797570629,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1797551551,
+    "date_found": 1797570629,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1797551551,
+    "date_found": 1797570629,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -74,10 +74,90 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1797551551,
+    "date_found": 1797570629,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "334e523c5065f71d",
+    "dedup_key": "intern|prophet|software engineer intern ai foundry digital growth",
+    "company": "Prophet",
+    "title": "Software Engineer Intern, AI Foundry & Digital Growth",
+    "locations": [
+      "New York, NY"
+    ],
+    "url": "https://go.vansh.nyc/244",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797542682,
+    "date_found": 1797570629,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "08191cfcb28561c5",
+    "dedup_key": "intern|dominion energy|data platform engineer intern",
+    "company": "Dominion Energy",
+    "title": "Data Platform Engineer Intern",
+    "locations": [
+      "Richmond, VA"
+    ],
+    "url": "https://go.vansh.nyc/245",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797550962,
+    "date_found": 1797570629,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "600d1c28cc990625",
+    "dedup_key": "intern|corsair|data scientist intern",
+    "company": "Corsair",
+    "title": "Data Scientist Intern",
+    "locations": [
+      "Milpitas, CA"
+    ],
+    "url": "https://go.vansh.nyc/24a",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "ml_data",
+    "sponsorship": "Other",
+    "date_posted": 1797561767,
+    "date_found": 1797570629,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "d6e816fce0f996c7",
+    "dedup_key": "new grad|goaly|new grad ai infra engineer",
+    "company": "Goaly",
+    "title": "New Grad: AI Infra Engineer",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "url": "https://go.vansh.nyc/246",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797465600,
+    "date_found": 1797570629,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
   },
   {
     "id": "4b056a8cee1b4359",

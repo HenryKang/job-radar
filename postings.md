@@ -1,9 +1,20 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-18 05:10 UTC · 6803 live & eligible postings (showing 400); 177 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-18 11:15 UTC · 6814 live & eligible postings (showing 400); 178 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 | 2026-12-17 | Motorola Solutions | Android Platform Software Engineer Intern | Schaumburg, IL, Plantation, FL | Summer | swe | unknown | [apply](https://go.vansh.nyc/24d) |
+| 2026-12-18 | 2026-12-17 | RTX | Networking and Machine Learning Research Intern | Cambridge, MA | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/24e) |
+| 2026-12-18 | 2026-12-17 | Marmon Holdings | Data Science and Business Analytics Intern | Manchester, NH | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/24g) |
+| 2026-12-18 | 2026-12-17 | Marmon Holdings | Data Scientist Intern | Hartselle, AL | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/24i) |
+| 2026-12-18 | 2026-12-18 | Corsair | Jr. Front-End Developer Intern | Milpitas, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/24p) |
+| 2026-12-18 | 2026-12-18 | Corsair | Site Reliability Engineering Intern | Milpitas, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/24s) |
+| 2026-12-18 | 2026-12-18 | Corsair | Software Engineering Intern, eCommerce Platform | Milpitas, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/24t) |
+| 2026-12-18 | 2026-12-18 | Corsair | Software Engineering Intern, Web Platform | Milpitas, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/24u) |
+| 2026-12-18 | 2026-12-18 | Corsair | Software Engineering Intern | Milpitas, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/24v) |
+| 2026-12-18 | 2026-12-18 | Corsair | Test Automation Engineer Intern | Milpitas, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/24w) |
+| 2026-12-18 | 2026-12-16 | Gorbel | Software Engineer | Victor, NY | — | swe | unknown | [apply](https://go.vansh.nyc/24j) |
 | 2026-12-18 | 2026-12-17 | Prophet | Software Engineer Intern, AI Foundry & Digital Growth | New York, NY | Summer | swe | ok | [apply](https://go.vansh.nyc/244) |
 | 2026-12-18 | 2026-12-17 | Dominion Energy | Data Platform Engineer Intern | Richmond, VA | Summer | swe | ok | [apply](https://go.vansh.nyc/245) |
 | 2026-12-18 | 2026-12-18 | Corsair | Data Scientist Intern | Milpitas, CA | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/24a) |
@@ -393,14 +404,3 @@ _Last updated: 2026-12-18 05:10 UTC · 6803 live & eligible postings (showing 40
 | 2026-12-10 | 2026-12-09 | Motorola Solutions | Edge AI Engineer Intern | Plantation, FL | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Wp) |
 | 2026-12-10 | 2026-12-09 | M.C. Dean | Software Engineer Intern | Tysons, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Wr) |
 | 2026-12-10 | 2026-11-24 | Emerson Collective | Technology Intern, Cyber Operations | Washington, DC | Summer | swe | ok | [apply](https://go.vansh.nyc/1Ww) |
-| 2026-12-10 | 2026-12-09 | SpaceX | Software Engineer, Thermal & Fluid Analysis | Remote | — | swe | ok | [apply](https://go.vansh.nyc/1VM) |
-| 2026-12-10 | 2026-12-09 | HireHawk | Junior Backend Software Engineer | Remote | — | swe | unknown | [apply](https://go.vansh.nyc/1VN) |
-| 2026-12-10 | 2026-12-09 | Amazon | New Grad 2027: Forward Deployed Engineer, AWS SDE | Arlington, VA | — | swe | ok | [apply](https://go.vansh.nyc/1W8) |
-| 2026-12-10 | 2026-12-09 | Amazon | New Grad 2027: Forward Deployed Engineer, AWS SDE | New York, NY | — | swe | ok | [apply](https://go.vansh.nyc/1W9) |
-| 2026-12-10 | 2026-12-09 | Sinclair | Associate Engineer - Software Development | Seattle, WA | — | swe | unknown | [apply](https://go.vansh.nyc/1Wn) |
-| 2026-12-10 | 2026-12-03 | Pelico | Fullstack Software Engineer, ADK | Boston, MA | — | swe | unknown | [apply](https://go.vansh.nyc/1WB) |
-| 2026-12-10 | 2026-12-09 | SpaceX | AI Software Engineer (Starship Launch Engineering) | Starbase, TX | — | swe | ok | [apply](https://go.vansh.nyc/1WC) |
-| 2026-12-10 | 2026-12-08 | United Wheels | Junior Data Engineer | Miamisburg, OH | — | swe | ok | [apply](https://go.vansh.nyc/1WD) |
-| 2026-12-10 | 2026-12-10 | Parasail | New Grad 2027: Forward Deploy Engineer, Model Inference | San Mateo, CA | — | swe | unknown | [apply](https://go.vansh.nyc/1WE) |
-| 2026-12-10 | 2026-12-09 | Tandem Diabetes Care | Analytics Engineer 1 | Remote | — | swe | unknown | [apply](https://go.vansh.nyc/1WH) |
-| 2026-12-10 | 2026-12-09 | Amazon | Software Dev Engineer II - AMZ27736.1 | Seattle, WA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10623945/apply) |

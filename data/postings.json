@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1797570629,
+    "date_found": 1797592494,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1797570629,
+    "date_found": 1797592494,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1797570629,
+    "date_found": 1797592494,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -74,10 +74,256 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1797570629,
+    "date_found": 1797592494,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "6a1b4798da3d9afc",
+    "dedup_key": "intern|motorola solutions|android platform software engineer intern",
+    "company": "Motorola Solutions",
+    "title": "Android Platform Software Engineer Intern",
+    "locations": [
+      "Schaumburg, IL",
+      "Plantation, FL"
+    ],
+    "url": "https://go.vansh.nyc/24d",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797465600,
+    "date_found": 1797592494,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "62475501bc2c29d8",
+    "dedup_key": "intern|rtx|networking and machine learning research intern",
+    "company": "RTX",
+    "title": "Networking and Machine Learning Research Intern",
+    "locations": [
+      "Cambridge, MA"
+    ],
+    "url": "https://go.vansh.nyc/24e",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "ml_data",
+    "sponsorship": "Other",
+    "date_posted": 1797465600,
+    "date_found": 1797592494,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "39f50cdb03580afb",
+    "dedup_key": "intern|marmon holdings|data science and business analytics intern",
+    "company": "Marmon Holdings",
+    "title": "Data Science and Business Analytics Intern",
+    "locations": [
+      "Manchester, NH"
+    ],
+    "url": "https://go.vansh.nyc/24g",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "ml_data",
+    "sponsorship": "Other",
+    "date_posted": 1797469651,
+    "date_found": 1797592494,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "954093b5854587aa",
+    "dedup_key": "intern|marmon holdings|data scientist intern",
+    "company": "Marmon Holdings",
+    "title": "Data Scientist Intern",
+    "locations": [
+      "Hartselle, AL"
+    ],
+    "url": "https://go.vansh.nyc/24i",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "ml_data",
+    "sponsorship": "Other",
+    "date_posted": 1797473241,
+    "date_found": 1797592494,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "4ae2792a40edd819",
+    "dedup_key": "intern|corsair|jr front end developer intern",
+    "company": "Corsair",
+    "title": "Jr. Front-End Developer Intern",
+    "locations": [
+      "Milpitas, CA"
+    ],
+    "url": "https://go.vansh.nyc/24p",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797552000,
+    "date_found": 1797592494,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "2c14486377c844ac",
+    "dedup_key": "intern|corsair|site reliability engineering intern",
+    "company": "Corsair",
+    "title": "Site Reliability Engineering Intern",
+    "locations": [
+      "Milpitas, CA"
+    ],
+    "url": "https://go.vansh.nyc/24s",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797552000,
+    "date_found": 1797592494,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "5dbf408f415930af",
+    "dedup_key": "intern|corsair|software engineering intern ecommerce platform",
+    "company": "Corsair",
+    "title": "Software Engineering Intern, eCommerce Platform",
+    "locations": [
+      "Milpitas, CA"
+    ],
+    "url": "https://go.vansh.nyc/24t",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797552000,
+    "date_found": 1797592494,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "67a8120e1b03cc52",
+    "dedup_key": "intern|corsair|software engineering intern web platform",
+    "company": "Corsair",
+    "title": "Software Engineering Intern, Web Platform",
+    "locations": [
+      "Milpitas, CA"
+    ],
+    "url": "https://go.vansh.nyc/24u",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797552000,
+    "date_found": 1797592494,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "de183c3c3478cd26",
+    "dedup_key": "intern|corsair|software engineering intern",
+    "company": "Corsair",
+    "title": "Software Engineering Intern",
+    "locations": [
+      "Milpitas, CA"
+    ],
+    "url": "https://go.vansh.nyc/24v",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797552000,
+    "date_found": 1797592494,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "df9164c76558fe8f",
+    "dedup_key": "intern|corsair|test automation engineer intern",
+    "company": "Corsair",
+    "title": "Test Automation Engineer Intern",
+    "locations": [
+      "Milpitas, CA"
+    ],
+    "url": "https://go.vansh.nyc/24w",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797552000,
+    "date_found": 1797592494,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "66135fac1e40055f",
+    "dedup_key": "new grad|gorbel|software engineer",
+    "company": "Gorbel",
+    "title": "Software Engineer",
+    "locations": [
+      "Victor, NY"
+    ],
+    "url": "https://go.vansh.nyc/24j",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797409218,
+    "date_found": 1797592494,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "a0cbfc1c66c8190a",
+    "dedup_key": "new grad|nvidia|developer technology engineer ai master s",
+    "company": "NVIDIA",
+    "title": "Developer Technology Engineer, AI (Master's)",
+    "locations": [
+      "Santa Clara, CA",
+      "Austin, TX",
+      "Durham, NC",
+      "Boulder, CO",
+      "Redmond, WA",
+      "Salt Lake City, UT"
+    ],
+    "url": "https://go.vansh.nyc/24k",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797582017,
+    "date_found": 1797592494,
+    "alive": true,
+    "eligibility": "grad_only",
+    "elig_reason": "grad-level title"
   },
   {
     "id": "334e523c5065f71d",

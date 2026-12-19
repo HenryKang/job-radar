@@ -1,9 +1,15 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-19 19:48 UTC · 6911 live & eligible postings (showing 400); 179 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-19 22:59 UTC · 6917 live & eligible postings (showing 400); 179 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-19 | 2026-07-13 | Hudson River Trading | Software Engineer Intern, C++ or Python | Austin, TX, Chicago, IL, New York, NY | Summer | swe | unknown | [apply](https://go.vansh.nyc/25Z) |
+| 2026-12-19 | 2026-08-28 | Skyworks | Data Engineering Co-op | Remote, United States | Summer | swe | ok | [apply](https://go.vansh.nyc/260) |
+| 2026-12-19 | 2026-09-18 | Qualcomm | Government Technologies Engineering Intern, Qgov | Boulder, CO, San Diego, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/264) |
+| 2026-12-19 | 2026-09-18 | Qualcomm | Automotive Engineer Intern | San Diego, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/265) |
+| 2026-12-19 | 2026-10-20 | Propio | AI Engineering Intern | Overland Park, KS | Summer | swe | unknown | [apply](https://go.vansh.nyc/268) |
+| 2026-12-19 | 2026-12-19 | Setpoint Medical Corporation | Software/Firmware Engineering Co-op | Valencia, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/26b) |
 | 2026-12-19 | 2026-12-18 | Applied Visions & Software Design Solutions | Embedded Systems Engineering Intern | Pittsburgh, PA | Summer | swe | ok | [apply](https://go.vansh.nyc/25U) |
 | 2026-12-19 | 2026-12-18 | Teleflex | Software Engineering Intern | Morrisville, NC | Summer | swe | ok | [apply](https://go.vansh.nyc/25V) |
 | 2026-12-19 | 2026-12-19 | Amazon | Jr. Software Development Engineer - San Diego - CA - Jr. Developer Program | San Diego, CA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10633694/apply) |
@@ -398,9 +404,3 @@ _Last updated: 2026-12-19 19:48 UTC · 6911 live & eligible postings (showing 40
 | 2026-12-12 | 2026-12-11 | Passive Logic | Embedded Systems Engineer Intern, Wireless Product | Holladay, UT | Summer | swe | ok | [apply](https://go.vansh.nyc/1Yc) |
 | 2026-12-12 | 2026-12-11 | FormFactor | Automation Software Engineer Intern | Livermore, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Ye) |
 | 2026-12-12 | 2026-12-11 | Rocket Lab | Flight Software Intern | Long Beach, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Yi) |
-| 2026-12-12 | 2026-12-11 | The Clearing House | Technology DevOps Intern | New York, NY, Winston-Salem, NC | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Yj) |
-| 2026-12-12 | 2026-12-11 | Smartsheet Job Ads | Software Engineering Intern, AI Experience Team | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Ym) |
-| 2026-12-12 | 2026-12-11 | VT Industries | Software QA Intern | Holstein, IA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Yo) |
-| 2026-12-12 | 2026-12-11 | Rescale | Software Engineer Intern, Agent Platform | Remote, United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Yq) |
-| 2026-12-12 | 2026-12-11 | Johns Hopkins Applied Physics Laboratory | Software Development Intern, Multi-Mission Planning Development | Laurel, MD | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Yr) |
-| 2026-12-12 | 2026-12-11 | Space Kinetic | Software Engineering Development Program Intern, Path to Hire | El Segundo, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Yx) |

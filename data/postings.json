@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1797709661,
+    "date_found": 1797721138,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1797709661,
+    "date_found": 1797721138,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1797709661,
+    "date_found": 1797721138,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -74,10 +74,134 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1797709661,
+    "date_found": 1797721138,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "1b1941eeb4e443c6",
+    "dedup_key": "intern|hudson river trading|software engineer intern c or python",
+    "company": "Hudson River Trading",
+    "title": "Software Engineer Intern, C++ or Python",
+    "locations": [
+      "Austin, TX",
+      "Chicago, IL",
+      "New York, NY"
+    ],
+    "url": "https://go.vansh.nyc/25Z",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1783900800,
+    "date_found": 1797721138,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "e30678b69f8a8ee8",
+    "dedup_key": "intern|skyworks|data engineering co op",
+    "company": "Skyworks",
+    "title": "Data Engineering Co-op",
+    "locations": [
+      "Remote",
+      "United States"
+    ],
+    "url": "https://go.vansh.nyc/260",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1787875200,
+    "date_found": 1797721138,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "508ebaf60ae78c1e",
+    "dedup_key": "intern|qualcomm|government technologies engineering intern qgov",
+    "company": "Qualcomm",
+    "title": "Government Technologies Engineering Intern, Qgov",
+    "locations": [
+      "Boulder, CO",
+      "San Diego, CA"
+    ],
+    "url": "https://go.vansh.nyc/264",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "U.S. Citizenship is Required",
+    "date_posted": 1789689600,
+    "date_found": 1797721138,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "92f41e4720e23b40",
+    "dedup_key": "intern|qualcomm|automotive engineer intern",
+    "company": "Qualcomm",
+    "title": "Automotive Engineer Intern",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "url": "https://go.vansh.nyc/265",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1789689600,
+    "date_found": 1797721138,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "ca79240b0cd18b6a",
+    "dedup_key": "intern|propio|ai engineering intern",
+    "company": "Propio",
+    "title": "AI Engineering Intern",
+    "locations": [
+      "Overland Park, KS"
+    ],
+    "url": "https://go.vansh.nyc/268",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1792454400,
+    "date_found": 1797721138,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "4a4804237a0ff53b",
+    "dedup_key": "intern|setpoint medical corporation|software firmware engineering co op",
+    "company": "Setpoint Medical Corporation",
+    "title": "Software/Firmware Engineering Co-op",
+    "locations": [
+      "Valencia, CA"
+    ],
+    "url": "https://go.vansh.nyc/26b",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797638400,
+    "date_found": 1797721138,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
   },
   {
     "id": "0e46dcaacc38a2c2",

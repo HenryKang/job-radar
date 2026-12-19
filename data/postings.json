@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1797695553,
+    "date_found": 1797709661,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1797695553,
+    "date_found": 1797709661,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1797695553,
+    "date_found": 1797709661,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -74,10 +74,530 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1797695553,
+    "date_found": 1797709661,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "0e46dcaacc38a2c2",
+    "dedup_key": "intern|applied visions software design solutions|embedded systems engineering intern",
+    "company": "Applied Visions & Software Design Solutions",
+    "title": "Embedded Systems Engineering Intern",
+    "locations": [
+      "Pittsburgh, PA"
+    ],
+    "url": "https://go.vansh.nyc/25U",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "U.S. Citizenship is Required",
+    "date_posted": 1797559100,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "0b87a743f8cd5357",
+    "dedup_key": "intern|teleflex|software engineering intern",
+    "company": "Teleflex",
+    "title": "Software Engineering Intern",
+    "locations": [
+      "Morrisville, NC"
+    ],
+    "url": "https://go.vansh.nyc/25V",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797585181,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "fe6d950045127af5",
+    "dedup_key": "new grad|amazon|jr software development engineer san diego ca jr developer program",
+    "company": "Amazon",
+    "title": "Jr. Software Development Engineer - San Diego - CA - Jr. Developer Program",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10633694/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797709621,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "b0c19fd278fe27ef",
+    "dedup_key": "new grad|amazon|software engineer i product engineering discovery recommendations",
+    "company": "Amazon",
+    "title": "Software Engineer I - Product Engineering - Discovery & Recommendations",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10633738/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797709621,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "7ecd09277e028152",
+    "dedup_key": "new grad|roblox|software engineer continuous integration",
+    "company": "Roblox",
+    "title": "Software Engineer - Continuous Integration",
+    "locations": [
+      "San Mateo, CA"
+    ],
+    "url": "https://careers.roblox.com/jobs/8448356?gh_jid=8448356",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797709621,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "fetch failed: HTTPSConnectionPool(host='careers.roblox.com', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "id": "d8b43704a53739cc",
+    "dedup_key": "new grad|twitch|software engineer i product engineering discovery recommendations",
+    "company": "Twitch",
+    "title": "Software Engineer I - Product Engineering - Discovery & Recommendations",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://job-boards.greenhouse.io/twitch/jobs/8993679002",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797709621,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "greenhouse api: no clear disqualifier"
+  },
+  {
+    "id": "eca3707e889c4576",
+    "dedup_key": "new grad|amazon|front end engineer ii amz26802 2",
+    "company": "Amazon",
+    "title": "Front-End Engineer II - AMZ26802.2",
+    "locations": [
+      "New York City, NY"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10630337/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797450421,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "d64d0f6ecae6ab2a",
+    "dedup_key": "new grad|amazon|front end engineer ii amz28573 1",
+    "company": "Amazon",
+    "title": "Front-End Engineer II - AMZ28573.1",
+    "locations": [
+      "New York City, NY"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10630338/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797450421,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "378d23aebc35ac43",
+    "dedup_key": "new grad|amazon|jr software development engineer arlington herndon va jr developer program",
+    "company": "Amazon",
+    "title": "Jr. Software Development Engineer - Arlington/Herndon - VA - Jr. Developer Program",
+    "locations": [
+      "Arlington, VA"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10629606/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797364021,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "54fce0e33987b641",
+    "dedup_key": "new grad|amazon|jr software development engineer sunnyvale ca jr developer program",
+    "company": "Amazon",
+    "title": "Jr. Software Development Engineer - Sunnyvale - CA - Jr. Developer Program",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10629594/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797364021,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "6ab5581dd7a32c5a",
+    "dedup_key": "new grad|amazon|jr software development engineer seattle bellevue wa jr developer program",
+    "company": "Amazon",
+    "title": "Jr. Software Development Engineer - Seattle/Bellevue - WA - Jr. Developer Program",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10629546/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797364021,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "ec83573a222beea6",
+    "dedup_key": "new grad|amazon|jr software development engineer san luis obispo ca jr developer program",
+    "company": "Amazon",
+    "title": "Jr. Software Development Engineer - San Luis Obispo - CA - Jr. Developer Program",
+    "locations": [
+      "San Luis Obispo, CA"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10628427/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797364021,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "86190fe6e038cbcc",
+    "dedup_key": "new grad|amazon|jr software development engineer tempe az jr developer program",
+    "company": "Amazon",
+    "title": "Jr. Software Development Engineer - Tempe - AZ - Jr. Developer Program",
+    "locations": [
+      "Tempe, AZ"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10628392/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797364021,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "358f7376b7c730e3",
+    "dedup_key": "new grad|amazon|jr software development engineer portland or jr developer program",
+    "company": "Amazon",
+    "title": "Jr. Software Development Engineer - Portland - OR - Jr. Developer Program",
+    "locations": [
+      "Portland, OR"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10633691/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797364021,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "282820f94cd789cb",
+    "dedup_key": "new grad|amazon|jr software development engineer santa cruz ca jr developer program",
+    "company": "Amazon",
+    "title": "Jr. Software Development Engineer - Santa Cruz - CA - Jr. Developer Program",
+    "locations": [
+      "Santa Cruz, CA"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10628342/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797277621,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "e211a3f1d799892e",
+    "dedup_key": "new grad|amazon|jr software development engineer austin tx jr developer program",
+    "company": "Amazon",
+    "title": "Jr. Software Development Engineer - Austin - TX - Jr. Developer Program",
+    "locations": [
+      "Austin, TX"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10628277/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797277621,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "a71cd585e92baae8",
+    "dedup_key": "new grad|amazon|jr software development engineer new york ny jr developer program",
+    "company": "Amazon",
+    "title": "Jr. Software Development Engineer - New York - NY - Jr. Developer Program",
+    "locations": [
+      "New York City, NY"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10628296/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797277621,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "7eb341da473dc618",
+    "dedup_key": "new grad|amazon|front end engineer measurement ad tech and data science reporting experience",
+    "company": "Amazon",
+    "title": "Front-End Engineer - Measurement - Ad Tech - and Data Science - Reporting Experience",
+    "locations": [
+      "Austin, TX"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10633605/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796759221,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "39957348d2c4fc90",
+    "dedup_key": "new grad|benchling|software engineer data platform",
+    "company": "Benchling",
+    "title": "Software Engineer - Data Platform",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://jobs.ashbyhq.com/benchling/d82e6d15-38c5-401c-b5fb-62eee2567005",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797709621,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "0548bd04876c9e8e",
+    "dedup_key": "new grad|vast data|software engineer vforce control platform rtp",
+    "company": "VAST Data",
+    "title": "Software Engineer - vForce - Control & Platform - RTP",
+    "locations": [
+      "North Carolina, USA"
+    ],
+    "url": "https://www.comeet.com/jobs/vastdata/43.001/software-engineer---vforce-control--platform-rtp/C1.77E",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797709621,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "d01973b631b3c82e",
+    "dedup_key": "new grad|vast data|software engineer vforce vms",
+    "company": "VAST Data",
+    "title": "Software Engineer - vForce VMS",
+    "locations": [
+      "North Carolina, USA"
+    ],
+    "url": "https://www.comeet.com/jobs/vastdata/43.001/software-engineer---vforce-vms/C1.77F",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797709621,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "108a94378450a09b",
+    "dedup_key": "new grad|assetmark|junior calculations software engineer",
+    "company": "AssetMark",
+    "title": "Junior Calculations Software Engineer",
+    "locations": [
+      "Austin, TX"
+    ],
+    "url": "https://assetmark.wd5.myworkdayjobs.com/en-US/assetmark_careers/job/Austin-TX/Junior-Calculations-Software-Engineer_Req-004115",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797623221,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "bb4d7cd90636a2f0",
+    "dedup_key": "new grad|catholic charities brooklyn and queens|community hab skill developer per diem 3161 523 h",
+    "company": "Catholic Charities Brooklyn and Queens",
+    "title": "Community Hab Skill Developer - Per-diem; 3161-523-H",
+    "locations": [
+      "Jamaica, NY"
+    ],
+    "url": "https://jobs.dayforcehcm.com/en-US/ccbq/candidateportal/jobs/31711",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797623221,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "ea138dbb481454b4",
+    "dedup_key": "new grad|daimler truck|junior full stack developer bsa chec",
+    "company": "Daimler Truck",
+    "title": "Junior Full Stack Developer / BSA - CHEC",
+    "locations": [
+      "Fort Mill, SC"
+    ],
+    "url": "https://dtna.wd5.myworkdayjobs.com/en-US/dtna_affiliate/job/Fort-Mill-SC-US/Junior-Full-Stack-Developer---BSA---CHEC_DT-21129-1",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797623221,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "d462a2b4989a240a",
+    "dedup_key": "new grad|daimler truck|junior full stack developer bsa chec",
+    "company": "Daimler Truck",
+    "title": "Junior Full Stack Developer / BSA - CHEC",
+    "locations": [
+      "Fort Mill, SC"
+    ],
+    "url": "https://dtna.wd5.myworkdayjobs.com/en-US/dtna_external/job/Fort-Mill-SC-US/Junior-Full-Stack-Developer---BSA---CHEC_DT-21129",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797623221,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "a9fd1fc38c8ce9ae",
+    "dedup_key": "new grad|farmers mutual hail insurance company|database developer",
+    "company": "Farmers Mutual Hail Insurance Company",
+    "title": "Database Developer",
+    "locations": [
+      "West Des Moines, IA"
+    ],
+    "url": "https://job-boards.greenhouse.io/farmersmutualhailinsurancecompany/jobs/4559854009",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797623221,
+    "date_found": 1797709661,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "greenhouse api: undergrad markers"
   },
   {
     "id": "519e9445704f0a7f",

@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1797628028,
+    "date_found": 1797639883,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1797628028,
+    "date_found": 1797639883,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1797628028,
+    "date_found": 1797639883,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -74,10 +74,472 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1797628028,
+    "date_found": 1797639883,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "519e9445704f0a7f",
+    "dedup_key": "new grad|amazon|software engineer i creator monetization",
+    "company": "Amazon",
+    "title": "Software Engineer I - Creator Monetization",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10629030/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797380644,
+    "date_found": 1797639883,
+    "alive": false,
+    "eligibility": "na",
+    "elig_reason": "http 404"
+  },
+  {
+    "id": "c348e4b6d0c0dfbe",
+    "dedup_key": "intern|ambiq|mcu software security intern",
+    "company": "Ambiq",
+    "title": "MCU Software Security Intern",
+    "locations": [
+      "Austin, TX"
+    ],
+    "url": "https://go.vansh.nyc/25b",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Does Not Offer Sponsorship",
+    "date_posted": 1797552000,
+    "date_found": 1797639883,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "435103c89199219c",
+    "dedup_key": "intern|rubrik job board|software engineering intern",
+    "company": "Rubrik Job Board",
+    "title": "Software Engineering Intern",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "url": "https://go.vansh.nyc/25c",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797552000,
+    "date_found": 1797639883,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "148ef96f0c39ce87",
+    "dedup_key": "intern|moog|design engineer intern embedded systems",
+    "company": "Moog",
+    "title": "Design Engineer Intern, Embedded Systems",
+    "locations": [
+      "Blacksburg, VA"
+    ],
+    "url": "https://go.vansh.nyc/25h",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797552000,
+    "date_found": 1797639883,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "6ca68ba04e622451",
+    "dedup_key": "intern|tokio marine north america services|software engineer intern application development",
+    "company": "Tokio Marine North America Services",
+    "title": "Software Engineer Intern, Application Development",
+    "locations": [
+      "Bala Cynwyd, PA"
+    ],
+    "url": "https://go.vansh.nyc/25i",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797552000,
+    "date_found": 1797639883,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "956b39c8243f2657",
+    "dedup_key": "intern|lockheed martin|software engineer intern cyber",
+    "company": "Lockheed Martin",
+    "title": "Software Engineer Intern, Cyber",
+    "locations": [
+      "Hanover, MD"
+    ],
+    "url": "https://go.vansh.nyc/25k",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "U.S. Citizenship is Required",
+    "date_posted": 1797533416,
+    "date_found": 1797639883,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "7575ec87620c096b",
+    "dedup_key": "intern|element biosciences|software automation test intern",
+    "company": "Element Biosciences",
+    "title": "Software Automation Test Intern",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "url": "https://go.vansh.nyc/25l",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797552000,
+    "date_found": 1797639883,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "348e1de40b5f7eb0",
+    "dedup_key": "intern|evolv technologies|front end software engineering intern",
+    "company": "Evolv Technologies",
+    "title": "Front-End Software Engineering Intern",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "url": "https://go.vansh.nyc/25n",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797552000,
+    "date_found": 1797639883,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "731475b847238eb8",
+    "dedup_key": "intern|apex technology inc|software engineering intern fpga",
+    "company": "Apex Technology, Inc.",
+    "title": "Software Engineering Intern, FPGA",
+    "locations": [
+      "Los Angeles, CA"
+    ],
+    "url": "https://go.vansh.nyc/25o",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797626559,
+    "date_found": 1797639883,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "201290ebca83facc",
+    "dedup_key": "intern|virtu financial|site reliability engineer intern",
+    "company": "Virtu Financial",
+    "title": "Site Reliability Engineer Intern",
+    "locations": [
+      "New York, NY"
+    ],
+    "url": "https://go.vansh.nyc/25r",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797552000,
+    "date_found": 1797639883,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "0e1b6159f2d051f5",
+    "dedup_key": "intern|apex clean energy|performance engineering associate intern",
+    "company": "Apex Clean Energy",
+    "title": "Performance Engineering Associate Intern",
+    "locations": [
+      "Charlottesville, VA"
+    ],
+    "url": "https://go.vansh.nyc/25s",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797628068,
+    "date_found": 1797639883,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "73f1fc8358e8352e",
+    "dedup_key": "intern|amazon|junior software development engineer intern",
+    "company": "Amazon",
+    "title": "Junior Software Development Engineer Intern",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "url": "https://go.vansh.nyc/25v",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797637978,
+    "date_found": 1797639883,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "386267165eae3dee",
+    "dedup_key": "intern|amazon|junior software development engineer intern junior developer program",
+    "company": "Amazon",
+    "title": "Junior Software Development Engineer Intern, Junior Developer Program",
+    "locations": [
+      "Detroit, MI"
+    ],
+    "url": "https://go.vansh.nyc/25x",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797637978,
+    "date_found": 1797639883,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "5386fa69a53a1fba",
+    "dedup_key": "intern|amazon|junior software development engineer intern junior developer program",
+    "company": "Amazon",
+    "title": "Junior Software Development Engineer Intern, Junior Developer Program",
+    "locations": [
+      "Portland, OR"
+    ],
+    "url": "https://go.vansh.nyc/25y",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797637978,
+    "date_found": 1797639883,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "5cc83335831d5127",
+    "dedup_key": "intern|amazon|junior software development engineer intern junior developer program",
+    "company": "Amazon",
+    "title": "Junior Software Development Engineer Intern, Junior Developer Program",
+    "locations": [
+      "Arlington, VA",
+      "Herndon, VA"
+    ],
+    "url": "https://go.vansh.nyc/25z",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797638177,
+    "date_found": 1797639883,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "dd18908809b2a18d",
+    "dedup_key": "intern|amazon|junior software development engineer intern junior developer program",
+    "company": "Amazon",
+    "title": "Junior Software Development Engineer Intern, Junior Developer Program",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "url": "https://go.vansh.nyc/25A",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797638178,
+    "date_found": 1797639883,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "46d677839ae496b7",
+    "dedup_key": "intern|amazon|junior software development engineer intern junior developer program",
+    "company": "Amazon",
+    "title": "Junior Software Development Engineer Intern, Junior Developer Program",
+    "locations": [
+      "Seattle, WA",
+      "Bellevue, WA"
+    ],
+    "url": "https://go.vansh.nyc/25B",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797638178,
+    "date_found": 1797639883,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "416cba05c1e8e076",
+    "dedup_key": "intern|amazon|junior software development engineer intern",
+    "company": "Amazon",
+    "title": "Junior Software Development Engineer Intern",
+    "locations": [
+      "Tempe, AZ"
+    ],
+    "url": "https://go.vansh.nyc/25C",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797638221,
+    "date_found": 1797639883,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "86e91c63685a11a2",
+    "dedup_key": "intern|amazon|junior software development engineer intern junior developer program",
+    "company": "Amazon",
+    "title": "Junior Software Development Engineer Intern, Junior Developer Program",
+    "locations": [
+      "Austin, TX"
+    ],
+    "url": "https://go.vansh.nyc/25D",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797638221,
+    "date_found": 1797639883,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "6f6f8a74cac91c56",
+    "dedup_key": "intern|amazon|junior software development engineer intern",
+    "company": "Amazon",
+    "title": "Junior Software Development Engineer Intern",
+    "locations": [
+      "San Luis Obispo, CA"
+    ],
+    "url": "https://go.vansh.nyc/25E",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797638221,
+    "date_found": 1797639883,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "984b871a556781d2",
+    "dedup_key": "intern|amazon|junior software development engineer intern junior developer program",
+    "company": "Amazon",
+    "title": "Junior Software Development Engineer Intern, Junior Developer Program",
+    "locations": [
+      "New York, NY"
+    ],
+    "url": "https://go.vansh.nyc/25F",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797638221,
+    "date_found": 1797639883,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "38198c83f7cc4692",
+    "dedup_key": "intern|amazon|junior software development engineer intern junior developer program",
+    "company": "Amazon",
+    "title": "Junior Software Development Engineer Intern, Junior Developer Program",
+    "locations": [
+      "Santa Cruz, CA"
+    ],
+    "url": "https://go.vansh.nyc/25G",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797638221,
+    "date_found": 1797639883,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "1cf248e182c0ae4e",
+    "dedup_key": "new grad|micron technology|ai engineer",
+    "company": "Micron Technology",
+    "title": "AI Engineer",
+    "locations": [
+      "Boise, ID"
+    ],
+    "url": "https://go.vansh.nyc/25e",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797465600,
+    "date_found": 1797639883,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
   },
   {
     "id": "1740791e772d1b2c",
@@ -426,26 +888,6 @@
     "alive": true,
     "eligibility": "unknown",
     "elig_reason": "no clear disqualifier"
-  },
-  {
-    "id": "519e9445704f0a7f",
-    "dedup_key": "new grad|amazon|software engineer i creator monetization",
-    "company": "Amazon",
-    "title": "Software Engineer I - Creator Monetization",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "url": "https://www.amazon.jobs/jobs/10629030/apply",
-    "season": "",
-    "source": "agg:speedyapply-newgrad2027-usa",
-    "role_type": "new_grad",
-    "category": "swe",
-    "sponsorship": "",
-    "date_posted": 1797368789,
-    "date_found": 1797628028,
-    "alive": false,
-    "eligibility": "na",
-    "elig_reason": "http 404"
   },
   {
     "id": "4eb4bedc57c2c759",

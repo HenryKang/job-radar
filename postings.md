@@ -1,9 +1,31 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-18 21:07 UTC · 6858 live & eligible postings (showing 400); 179 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-19 00:24 UTC · 6880 live & eligible postings (showing 400); 179 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-19 | 2026-12-18 | Ambiq | MCU Software Security Intern | Austin, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/25b) |
+| 2026-12-19 | 2026-12-18 | Rubrik Job Board | Software Engineering Intern | Palo Alto, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/25c) |
+| 2026-12-19 | 2026-12-18 | Moog | Design Engineer Intern, Embedded Systems | Blacksburg, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/25h) |
+| 2026-12-19 | 2026-12-18 | Tokio Marine North America Services | Software Engineer Intern, Application Development | Bala Cynwyd, PA | Summer | swe | unknown | [apply](https://go.vansh.nyc/25i) |
+| 2026-12-19 | 2026-12-17 | Lockheed Martin | Software Engineer Intern, Cyber | Hanover, MD | Summer | swe | unknown | [apply](https://go.vansh.nyc/25k) |
+| 2026-12-19 | 2026-12-18 | Element Biosciences | Software Automation Test Intern | San Diego, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/25l) |
+| 2026-12-19 | 2026-12-18 | Evolv Technologies | Front-End Software Engineering Intern | Waltham, MA | Summer | swe | unknown | [apply](https://go.vansh.nyc/25n) |
+| 2026-12-19 | 2026-12-18 | Apex Technology, Inc. | Software Engineering Intern, FPGA | Los Angeles, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/25o) |
+| 2026-12-19 | 2026-12-18 | Virtu Financial | Site Reliability Engineer Intern | New York, NY | Summer | swe | unknown | [apply](https://go.vansh.nyc/25r) |
+| 2026-12-19 | 2026-12-18 | Apex Clean Energy | Performance Engineering Associate Intern | Charlottesville, VA | Summer | swe | ok | [apply](https://go.vansh.nyc/25s) |
+| 2026-12-19 | 2026-12-18 | Amazon | Junior Software Development Engineer Intern | San Diego, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/25v) |
+| 2026-12-19 | 2026-12-18 | Amazon | Junior Software Development Engineer Intern, Junior Developer Program | Detroit, MI | Summer | swe | ok | [apply](https://go.vansh.nyc/25x) |
+| 2026-12-19 | 2026-12-18 | Amazon | Junior Software Development Engineer Intern, Junior Developer Program | Portland, OR | Summer | swe | ok | [apply](https://go.vansh.nyc/25y) |
+| 2026-12-19 | 2026-12-18 | Amazon | Junior Software Development Engineer Intern, Junior Developer Program | Arlington, VA, Herndon, VA | Summer | swe | ok | [apply](https://go.vansh.nyc/25z) |
+| 2026-12-19 | 2026-12-18 | Amazon | Junior Software Development Engineer Intern, Junior Developer Program | Sunnyvale, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/25A) |
+| 2026-12-19 | 2026-12-18 | Amazon | Junior Software Development Engineer Intern, Junior Developer Program | Seattle, WA, Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/25B) |
+| 2026-12-19 | 2026-12-18 | Amazon | Junior Software Development Engineer Intern | Tempe, AZ | Summer | swe | ok | [apply](https://go.vansh.nyc/25C) |
+| 2026-12-19 | 2026-12-18 | Amazon | Junior Software Development Engineer Intern, Junior Developer Program | Austin, TX | Summer | swe | ok | [apply](https://go.vansh.nyc/25D) |
+| 2026-12-19 | 2026-12-18 | Amazon | Junior Software Development Engineer Intern | San Luis Obispo, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/25E) |
+| 2026-12-19 | 2026-12-18 | Amazon | Junior Software Development Engineer Intern, Junior Developer Program | New York, NY | Summer | swe | ok | [apply](https://go.vansh.nyc/25F) |
+| 2026-12-19 | 2026-12-18 | Amazon | Junior Software Development Engineer Intern, Junior Developer Program | Santa Cruz, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/25G) |
+| 2026-12-19 | 2026-12-17 | Micron Technology | AI Engineer | Boise, ID | — | swe | unknown | [apply](https://go.vansh.nyc/25e) |
 | 2026-12-18 | 2026-09-28 | Formlabs | Print Pipeline Software Intern | Somerville, MA | Summer | swe | unknown | [apply](https://go.vansh.nyc/24S) |
 | 2026-12-18 | 2026-12-17 | Lanteris Space | Electrical Hardware Engineering Intern, Digital | San Jose, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/24T) |
 | 2026-12-18 | 2026-12-18 | Investure | Software Engineer Intern | Charlottesville, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/24V) |
@@ -382,25 +404,3 @@ _Last updated: 2026-12-18 21:07 UTC · 6858 live & eligible postings (showing 40
 | 2026-12-11 | 2026-12-09 | Aurex | Software Engineer I, Game UI and Backend Development | Huntsville, AL | — | swe | unknown | [apply](https://go.vansh.nyc/1XK) |
 | 2026-12-11 | 2026-12-09 | Spatial Front | Associate Software Developer | Washington, DC | — | swe | ok | [apply](https://go.vansh.nyc/1XL) |
 | 2026-12-11 | 2026-12-10 | NXP Semiconductors | HPC/Linux DevOps Engineer | Austin, TX | — | swe | unknown | [apply](https://go.vansh.nyc/1XN) |
-| 2026-12-11 | 2026-12-11 | BNSF Railway | New Grad 2027: Technology Trainee | Remote | — | swe | ok | [apply](https://go.vansh.nyc/1XV) |
-| 2026-12-11 | 2026-12-11 | Amazon | Software Development Engineer - Robotics Manipulation and Automation - 2027 | North Reading, MA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10625889/apply) |
-| 2026-12-11 | 2026-12-11 | Apple | AR/VR Applications Engineer - visionOS Spatial Media - Vision Products Software | Sunnyvale, CA | — | swe | unknown | [apply](https://jobs.apple.com/en-us/details/200698930-3956) |
-| 2026-12-11 | 2026-12-09 | Amazon | Software Dev Engineer II - AMZ10418069 | Arlington, VA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10624411/apply) |
-| 2026-12-11 | 2026-12-08 | Amazon | Executive Assistant I - Software Device OS | Irvine, CA | — | swe | unknown | [apply](https://www.amazon.jobs/jobs/10623393/apply) |
-| 2026-12-11 | 2026-12-02 | Microsoft | Software Engineer - Engineering Operations | Atlanta, GA | — | swe | unknown | [apply](https://apply.careers.microsoft.com/careers/job/1970393557113270) |
-| 2026-12-11 | 2026-12-11 | Garmin | Software Engineer 2 - Android | Louisville, CO | — | swe | unknown | [apply](https://careers-garmin.icims.com/jobs/23900/job) |
-| 2026-12-11 | 2026-12-11 | Gauntlet | Quant Developer - Early Career | Remote - New York City, NY +2 | — | swe | unknown | [apply](https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344) |
-| 2026-12-11 | 2026-12-11 | REI Systems | Associate Java Developer | Sterling, VA | — | swe | unknown | [apply](https://careers-reisystems.icims.com/jobs/3796/associate-java-developer/job) |
-| 2026-12-11 | 2026-12-11 | SpaceX | Software Engineer - C++ - Top Secret Clearance | Hawthorne, CA | — | swe | ok | [apply](https://boards.greenhouse.io/spacex/jobs/8943827002?gh_jid=8943827002) |
-| 2026-12-11 | 2026-12-11 | Topline Pro | Software Engineer - Associate | Boston, MA | — | swe | unknown | [apply](https://jobs.ashbyhq.com/topline-pro/9a76592e-9e71-40b2-bf8c-54144a07df6b) |
-| 2026-12-11 | 2026-12-11 | Ursa Major | Software Engineer - Additive Manufacturing | Youngstown, OH | — | swe | ok | [apply](https://ursamajor.com/careers/?gh_jid=4762627005) |
-| 2026-12-11 | 2026-12-11 | Zoox | Software Systems Engineer - Software Health and Complexity | Foster City, CA | — | swe | unknown | [apply](https://jobs.lever.co/zoox/a1ae2adb-7f66-44fd-b72a-08ae1fa2cbe3) |
-| 2026-12-11 | 2026-12-10 | Allied Consultants | Junior Developer | Austin, TX | — | swe | unknown | [apply](https://careers-alliedconsultants.icims.com/jobs/9383/junior-developer/job) |
-| 2026-12-11 | 2026-12-10 | Amentum | Software - FSW Requirements Engineer - Early Career ES3 | Huntsville, AL | — | swe | unknown | [apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Software--FSW--Requirements-Engineer--Early-Career--ES3_R0175863) |
-| 2026-12-11 | 2026-12-10 | ASML | Software QA Engineer - Platform | San Jose, CA | — | swe | unknown | [apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Software-QA-Engineer---Platform_J-00360730) |
-| 2026-12-11 | 2026-12-10 | Booz Allen | Software Engineer - Mid | Lexington Park, MD | — | swe | unknown | [apply](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Lexington-Park-MD/Software-Engineer--Mid_R0255127-1) |
-| 2026-12-11 | 2026-12-10 | Entrust | Software Developer I | Shakopee, MN | — | swe | unknown | [apply](https://entrust.wd1.myworkdayjobs.com/en-US/entrustcareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004517) |
-| 2026-12-11 | 2026-12-10 | General Dynamics Mission Systems | Software Engineer - Entry Level for Crypto and Cross Domain Solutions | Scottsdale, AZ | — | swe | unknown | [apply](https://careers-gdms.icims.com/jobs/89328/software-engineer-%e2%80%93-entry-level-for-crypto-and-cross-domain-solutions/job) |
-| 2026-12-11 | 2026-12-10 | Intel | Robotics Software Developer | Phoenix, AZ | — | swe | unknown | [apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Arizona-Phoenix/Robotics-Software-Developer_JR0289935) |
-| 2026-12-11 | 2026-12-10 | NXP Semiconductors | Entry Level HPC/Linux DevOps Engineer | Austin, TX | — | swe | unknown | [apply](https://nxp.wd116.myworkdayjobs.com/en-US/careers/job/Austin-Oakhill-Office/Entry-Level-HPC-Linux-DevOps-Engineer_R-10068433) |
-| 2026-12-11 | 2026-12-10 | Philips | Software Test Engineer | Cambridge, MA | — | swe | unknown | [apply](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Cambridge-US-Massachusetts-United-States/Software-Test-Engineer_592670) |

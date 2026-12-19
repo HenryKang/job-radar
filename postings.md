@@ -1,9 +1,14 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-19 00:24 UTC · 6880 live & eligible postings (showing 400); 179 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-19 05:43 UTC · 6885 live & eligible postings (showing 400); 179 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-19 | 2026-12-18 | Forward Networks | UI Engineer Intern | Santa Clara, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/25K) |
+| 2026-12-19 | 2026-12-19 | Disney | Site Reliability Engineering Intern | Orlando, FL | Summer | swe | ok | [apply](https://go.vansh.nyc/25T) |
+| 2026-12-19 | 2026-12-18 | TriNet | Associate Front-End Developer | Remote, Atlanta, GA | — | swe | unknown | [apply](https://go.vansh.nyc/25I) |
+| 2026-12-19 | 2026-12-18 | Amazon | New Grad: Software Development Engineer, Product Knowledge Store | Seattle, WA | — | swe | ok | [apply](https://go.vansh.nyc/25J) |
+| 2026-12-19 | 2026-12-18 | Hedge Specialty | New Grad: Software Engineer | San Francisco, CA | — | swe | unknown | [apply](https://go.vansh.nyc/25M) |
 | 2026-12-19 | 2026-12-18 | Ambiq | MCU Software Security Intern | Austin, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/25b) |
 | 2026-12-19 | 2026-12-18 | Rubrik Job Board | Software Engineering Intern | Palo Alto, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/25c) |
 | 2026-12-19 | 2026-12-18 | Moog | Design Engineer Intern, Embedded Systems | Blacksburg, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/25h) |
@@ -399,8 +404,3 @@ _Last updated: 2026-12-19 00:24 UTC · 6880 live & eligible postings (showing 40
 | 2026-12-11 | 2026-12-09 | Lucas James Talent Partners | Data Science Intern | Columbia, SC | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/1XP) |
 | 2026-12-11 | 2026-12-11 | Amazon | Application-Specific Integrated Circuit (ASIC) Engineer Intern, Project Leo | Redmond, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1XU) |
 | 2026-12-11 | 2026-12-10 | Susquehanna International Group | New Grad: Associate Linux/Windows Engineer | Remote | — | swe | unknown | [apply](https://go.vansh.nyc/1Xc) |
-| 2026-12-11 | 2026-12-11 | Cybernetic Labs | New Grad 2027: Forward Deployed Engineer | San Francisco, CA | — | swe | unknown | [apply](https://go.vansh.nyc/1XF) |
-| 2026-12-11 | 2026-12-11 | Cybernetic Labs | New Grad: Software Engineer, Product | San Francisco, CA | — | swe | unknown | [apply](https://go.vansh.nyc/1XG) |
-| 2026-12-11 | 2026-12-09 | Aurex | Software Engineer I, Game UI and Backend Development | Huntsville, AL | — | swe | unknown | [apply](https://go.vansh.nyc/1XK) |
-| 2026-12-11 | 2026-12-09 | Spatial Front | Associate Software Developer | Washington, DC | — | swe | ok | [apply](https://go.vansh.nyc/1XL) |
-| 2026-12-11 | 2026-12-10 | NXP Semiconductors | HPC/Linux DevOps Engineer | Austin, TX | — | swe | unknown | [apply](https://go.vansh.nyc/1XN) |

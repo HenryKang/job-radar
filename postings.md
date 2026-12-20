@@ -1,9 +1,12 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-20 14:27 UTC · 6919 live & eligible postings (showing 400); 179 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-20 18:49 UTC · 6922 live & eligible postings (showing 400); 179 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-20 | 2026-12-19 | Teradyne | Software Engineer, Compute Test | Agoura Hills, CA | — | swe | ok | [apply](https://go.vansh.nyc/26q) |
+| 2026-12-20 | 2026-12-20 | GDIT | Software Applications Developer - Palantir | Falls Church, VA | — | swe | unknown | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Falls-Church/Software-Applications-Developer--Palantir-_RQ234253-1) |
+| 2026-12-20 | 2026-12-20 | GDIT | Software Applications Developer - Palantir | Falls Church, VA | — | swe | unknown | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_empl_ref/job/USA-VA-Falls-Church/Software-Applications-Developer--Palantir-_RQ234253) |
 | 2026-12-20 | 2026-12-20 | Smartodds | Quant Developer, Quant Research & Execution | Remote | — | swe | unknown | [apply](https://go.vansh.nyc/26e) |
 | 2026-12-20 | 2026-12-20 | Parambil | Forward Deployed Engineer | New York, NY | — | swe | unknown | [apply](https://go.vansh.nyc/26f) |
 | 2026-12-19 | 2026-07-13 | Hudson River Trading | Software Engineer Intern, C++ or Python | Austin, TX, Chicago, IL, New York, NY | Summer | swe | unknown | [apply](https://go.vansh.nyc/25Z) |
@@ -401,6 +404,3 @@ _Last updated: 2026-12-20 14:27 UTC · 6919 live & eligible postings (showing 40
 | 2026-12-12 | 2026-12-10 | Adobe | Design Engineer Intern | San Francisco, CA, San Jose, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1XW) |
 | 2026-12-12 | 2026-12-11 | Atlas Copco Group | Applications Engineer Intern, AI | Houston, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1XY) |
 | 2026-12-12 | 2026-12-11 | Allianz | Data Science Intern | Richmond, VA | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/1Y7) |
-| 2026-12-12 | 2026-12-11 | American Family Insurance Group | Application Billing Center Developer Intern | Madison, WI | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Y9) |
-| 2026-12-12 | 2026-12-01 | Lockheed Martin | Software Engineer Intern, OOP | Huntsville, AL | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Yb) |
-| 2026-12-12 | 2026-12-11 | Passive Logic | Embedded Systems Engineer Intern, Wireless Product | Holladay, UT | Summer | swe | ok | [apply](https://go.vansh.nyc/1Yc) |

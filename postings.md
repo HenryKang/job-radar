@@ -1,9 +1,11 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-20 01:52 UTC · 6917 live & eligible postings (showing 400); 179 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-20 07:59 UTC · 6919 live & eligible postings (showing 400); 179 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-20 | 2026-12-20 | Smartodds | Quant Developer, Quant Research & Execution | Remote | — | swe | unknown | [apply](https://go.vansh.nyc/26e) |
+| 2026-12-20 | 2026-12-20 | Parambil | Forward Deployed Engineer | New York, NY | — | swe | unknown | [apply](https://go.vansh.nyc/26f) |
 | 2026-12-19 | 2026-07-13 | Hudson River Trading | Software Engineer Intern, C++ or Python | Austin, TX, Chicago, IL, New York, NY | Summer | swe | unknown | [apply](https://go.vansh.nyc/25Z) |
 | 2026-12-19 | 2026-08-28 | Skyworks | Data Engineering Co-op | Remote, United States | Summer | swe | ok | [apply](https://go.vansh.nyc/260) |
 | 2026-12-19 | 2026-09-18 | Qualcomm | Government Technologies Engineering Intern, Qgov | Boulder, CO, San Diego, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/264) |
@@ -402,5 +404,3 @@ _Last updated: 2026-12-20 01:52 UTC · 6917 live & eligible postings (showing 40
 | 2026-12-12 | 2026-12-11 | American Family Insurance Group | Application Billing Center Developer Intern | Madison, WI | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Y9) |
 | 2026-12-12 | 2026-12-01 | Lockheed Martin | Software Engineer Intern, OOP | Huntsville, AL | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Yb) |
 | 2026-12-12 | 2026-12-11 | Passive Logic | Embedded Systems Engineer Intern, Wireless Product | Holladay, UT | Summer | swe | ok | [apply](https://go.vansh.nyc/1Yc) |
-| 2026-12-12 | 2026-12-11 | FormFactor | Automation Software Engineer Intern | Livermore, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Ye) |
-| 2026-12-12 | 2026-12-11 | Rocket Lab | Flight Software Intern | Long Beach, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Yi) |

@@ -1,9 +1,16 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-20 22:19 UTC · 6922 live & eligible postings (showing 400); 179 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-21 01:33 UTC · 6929 live & eligible postings (showing 400); 179 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-21 | 2026-12-20 | AbbVie | Undergraduate Business Technology Solutions Intern, Data & Software Engineering | North Chicago, IL | Summer | swe | ok | [apply](https://go.vansh.nyc/26u) |
+| 2026-12-21 | 2026-12-21 | Siemens Digital Industries Software | Strategic Student Program Software Development Intern | Mason, OH | Summer | swe | unknown | [apply](https://go.vansh.nyc/26v) |
+| 2026-12-21 | 2026-12-21 | Siemens Digital Industries Software | Strategic Student Program Software Engineering Intern | Costa Mesa, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/26w) |
+| 2026-12-21 | 2026-12-21 | Siemens Digital Industries Software | Strategic Student Program AI Software Development Intern | Mason, OH | Summer | swe | unknown | [apply](https://go.vansh.nyc/26x) |
+| 2026-12-21 | 2026-12-21 | Siemens Digital Industries Software | Strategic Student Program Infrastructure Security Software Engineering Intern | Huntsville, AL | Summer | swe | unknown | [apply](https://go.vansh.nyc/26y) |
+| 2026-12-21 | 2026-12-21 | Siemens Digital Industries Software | Strategic Student Program Software Development Intern | Maryland Heights, MO | Summer | swe | unknown | [apply](https://go.vansh.nyc/26z) |
+| 2026-12-21 | 2026-12-20 | Actively AI | New Grad: Applied Research Engineer | New York, NY | — | swe | unknown | [apply](https://go.vansh.nyc/26A) |
 | 2026-12-20 | 2026-12-19 | Teradyne | Software Engineer, Compute Test | Agoura Hills, CA | — | swe | ok | [apply](https://go.vansh.nyc/26q) |
 | 2026-12-20 | 2026-12-20 | GDIT | Software Applications Developer - Palantir | Falls Church, VA | — | swe | unknown | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-VA-Falls-Church/Software-Applications-Developer--Palantir-_RQ234253-1) |
 | 2026-12-20 | 2026-12-20 | GDIT | Software Applications Developer - Palantir | Falls Church, VA | — | swe | unknown | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_empl_ref/job/USA-VA-Falls-Church/Software-Applications-Developer--Palantir-_RQ234253) |
@@ -397,10 +404,3 @@ _Last updated: 2026-12-20 22:19 UTC · 6922 live & eligible postings (showing 40
 | 2026-12-12 | 2026-12-11 | WGU | Software Product Intern | Salt Lake City, UT | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YP) |
 | 2026-12-12 | 2026-12-11 | General Dynamics Information Technology | Artificial Intelligence / Software Developer Intern | Sterling, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YQ) |
 | 2026-12-12 | 2026-12-12 | Hubcareers Docusign | Software Engineer Intern | Chicago, IL | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YR) |
-| 2026-12-12 | 2026-12-12 | World View Enterprises | Software Engineer I | Tucson, AZ | — | swe | unknown | [apply](https://go.vansh.nyc/1YN) |
-| 2026-12-12 | 2026-12-12 | Roblox | Software Engineer - Identity and Access Management | San Mateo, CA | — | swe | unknown | [apply](https://careers.roblox.com/jobs/8402973?gh_jid=8402973) |
-| 2026-12-12 | 2026-12-11 | Netic | Software Engineer - Product - New Grad | San Francisco, CA | — | swe | unknown | [apply](https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf) |
-| 2026-12-12 | 2026-12-10 | Accenture | Application Developer Springboot Java 6616263 | Reston, VA +1 | — | swe | unknown | [apply](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/VA---Reston/Application-Developer-Springboot-Java-6616263_14944850) |
-| 2026-12-12 | 2026-12-10 | Adobe | Design Engineer Intern | San Francisco, CA, San Jose, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1XW) |
-| 2026-12-12 | 2026-12-11 | Atlas Copco Group | Applications Engineer Intern, AI | Houston, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/1XY) |
-| 2026-12-12 | 2026-12-11 | Allianz | Data Science Intern | Richmond, VA | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/1Y7) |

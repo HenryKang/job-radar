@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1797805149,
+    "date_found": 1797816783,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1797805149,
+    "date_found": 1797816783,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1797805149,
+    "date_found": 1797816783,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -74,10 +74,150 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1797805149,
+    "date_found": 1797816783,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "deafaeafe07ff9f6",
+    "dedup_key": "intern|abbvie|undergraduate business technology solutions intern data software engineering",
+    "company": "AbbVie",
+    "title": "Undergraduate Business Technology Solutions Intern, Data & Software Engineering",
+    "locations": [
+      "North Chicago, IL"
+    ],
+    "url": "https://go.vansh.nyc/26u",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797802437,
+    "date_found": 1797816783,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "7dc70627354d74b0",
+    "dedup_key": "intern|siemens digital industries software|strategic student program software development intern",
+    "company": "Siemens Digital Industries Software",
+    "title": "Strategic Student Program Software Development Intern",
+    "locations": [
+      "Mason, OH"
+    ],
+    "url": "https://go.vansh.nyc/26v",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797815333,
+    "date_found": 1797816783,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "992ce0f2aaf073ca",
+    "dedup_key": "intern|siemens digital industries software|strategic student program software engineering intern",
+    "company": "Siemens Digital Industries Software",
+    "title": "Strategic Student Program Software Engineering Intern",
+    "locations": [
+      "Costa Mesa, CA"
+    ],
+    "url": "https://go.vansh.nyc/26w",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797815333,
+    "date_found": 1797816783,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "9eda8b7963e5eb25",
+    "dedup_key": "intern|siemens digital industries software|strategic student program ai software development intern",
+    "company": "Siemens Digital Industries Software",
+    "title": "Strategic Student Program AI Software Development Intern",
+    "locations": [
+      "Mason, OH"
+    ],
+    "url": "https://go.vansh.nyc/26x",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797815333,
+    "date_found": 1797816783,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "8c77ae777366c1ef",
+    "dedup_key": "intern|siemens digital industries software|strategic student program infrastructure security software engineering intern",
+    "company": "Siemens Digital Industries Software",
+    "title": "Strategic Student Program Infrastructure Security Software Engineering Intern",
+    "locations": [
+      "Huntsville, AL"
+    ],
+    "url": "https://go.vansh.nyc/26y",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797815333,
+    "date_found": 1797816783,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "6f7d94120a16d79b",
+    "dedup_key": "intern|siemens digital industries software|strategic student program software development intern",
+    "company": "Siemens Digital Industries Software",
+    "title": "Strategic Student Program Software Development Intern",
+    "locations": [
+      "Maryland Heights, MO"
+    ],
+    "url": "https://go.vansh.nyc/26z",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797815333,
+    "date_found": 1797816783,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "f22fa86f604ae1f0",
+    "dedup_key": "new grad|actively ai|new grad applied research engineer",
+    "company": "Actively AI",
+    "title": "New Grad: Applied Research Engineer",
+    "locations": [
+      "New York, NY"
+    ],
+    "url": "https://go.vansh.nyc/26A",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797797603,
+    "date_found": 1797816783,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
   },
   {
     "id": "8653c497d12c4ecc",

@@ -1,9 +1,12 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-21 07:52 UTC · 6929 live & eligible postings (showing 400); 179 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-21 17:52 UTC · 6932 live & eligible postings (showing 400); 179 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-21 | 2026-12-21 | Applied Research Associates | Data Science Intern | Alexandria, VA | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/26D) |
+| 2026-12-21 | 2026-12-21 | Motional | Engineer Intern, Infrastructure, Data Foundry | Pittsburgh, PA | Summer | swe | unknown | [apply](https://go.vansh.nyc/26E) |
+| 2026-12-21 | 2026-12-21 | Cortex by Palo Alto Networks | DevOps Engineer, Prisma AIRS (NetSec) | Karnataka, IN | — | swe | unknown | [apply](https://go.vansh.nyc/26I) |
 | 2026-12-21 | 2026-12-20 | AbbVie | Undergraduate Business Technology Solutions Intern, Data & Software Engineering | North Chicago, IL | Summer | swe | ok | [apply](https://go.vansh.nyc/26u) |
 | 2026-12-21 | 2026-12-21 | Siemens Digital Industries Software | Strategic Student Program Software Development Intern | Mason, OH | Summer | swe | unknown | [apply](https://go.vansh.nyc/26v) |
 | 2026-12-21 | 2026-12-21 | Siemens Digital Industries Software | Strategic Student Program Software Engineering Intern | Costa Mesa, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/26w) |
@@ -401,6 +404,3 @@ _Last updated: 2026-12-21 07:52 UTC · 6929 live & eligible postings (showing 40
 | 2026-12-12 | 2026-12-11 | Johns Hopkins Applied Physics Laboratory | Electrical & Computer Engineer Intern, Miniature Device Technologies | United States | Summer | swe | ok | [apply](https://go.vansh.nyc/1YK) |
 | 2026-12-12 | 2026-12-03 | Cantor Fitzgerald | FPGA Technology Intern | New York, NY | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YL) |
 | 2026-12-12 | 2026-12-12 | Leidos | Software Engineering Intern | Huntsville, AL | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YO) |
-| 2026-12-12 | 2026-12-11 | WGU | Software Product Intern | Salt Lake City, UT | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YP) |
-| 2026-12-12 | 2026-12-11 | General Dynamics Information Technology | Artificial Intelligence / Software Developer Intern | Sterling, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YQ) |
-| 2026-12-12 | 2026-12-12 | Hubcareers Docusign | Software Engineer Intern | Chicago, IL | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YR) |

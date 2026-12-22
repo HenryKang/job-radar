@@ -1,9 +1,12 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-22 00:27 UTC · 6947 live & eligible postings (showing 400); 180 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-22 07:01 UTC · 6950 live & eligible postings (showing 400); 180 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-22 | 2026-12-21 | Cisco | Site Reliability Engineer I Intern | Research Triangle Park, NC | Summer | swe | unknown | [apply](https://go.vansh.nyc/27g) |
+| 2026-12-22 | 2026-12-22 | Rolls-Royce Motorcars | Software Engineer Co-op, Data/AI | Greenville, SC | Summer | swe | unknown | [apply](https://go.vansh.nyc/27i) |
+| 2026-12-22 | 2026-12-22 | Rolls-Royce Motorcars | Digitalization Software Developer Intern | Woodruff, SC | Summer | swe | unknown | [apply](https://go.vansh.nyc/27j) |
 | 2026-12-22 | 2026-12-21 | Centerfield | Software Engineer Intern | Los Angeles, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/26L) |
 | 2026-12-22 | 2026-12-21 | New Western Acquisitions | Software Development Intern | Irving, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/26M) |
 | 2026-12-22 | 2026-12-21 | PURIS | Software Engineer Intern | Minneapolis, MN | Summer | swe | ok | [apply](https://go.vansh.nyc/26N) |
@@ -401,6 +404,3 @@ _Last updated: 2026-12-22 00:27 UTC · 6947 live & eligible postings (showing 40
 | 2026-12-13 | 2026-12-10 | Amazon | Software Dev Engineer II - AMZ27370.1 | Denver, CO | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10624553/apply) |
 | 2026-12-13 | 2026-12-10 | Amazon | Software Dev Engineer III - AMZ10618419 - API Gateway Workflows Team | Seattle, WA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10624937/apply) |
 | 2026-12-13 | 2026-12-13 | Wellmark | Associate Enterprise Cloud Engineer - Open to hiring at the Enterprise Cloud Engineer 1 level | Des Moines, IA | — | swe | unknown | [apply](https://jobs.smartrecruiters.com/WellmarkInc/744000166789739-associate-enterprise-cloud-engineer-open-to-hiring-at-the-enterprise-cloud-engineer-1-level-?oga=true) |
-| 2026-12-13 | 2026-12-12 | Alarm.com | Software Engineer | Tysons, VA | — | swe | ok | [apply](https://job-boards.greenhouse.io/alarmcom/jobs/8958980002) |
-| 2026-12-13 | 2026-12-12 | Auld & White Constructors | Software Developer | Jacksonville, FL | — | swe | ok | [apply](https://job-boards.greenhouse.io/auldwhiteconstructors/jobs/5508790008) |
-| 2026-12-13 | 2026-12-12 | DigitalOcean | Associate Cloud Support Engineer | Boston, MA | — | swe | unknown | [apply](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351047) |

@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1797899237,
+    "date_found": 1797922876,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1797899237,
+    "date_found": 1797922876,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1797899237,
+    "date_found": 1797922876,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -74,10 +74,70 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1797899237,
+    "date_found": 1797922876,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "8d08838502c0cb4e",
+    "dedup_key": "intern|cisco|site reliability engineer i intern",
+    "company": "Cisco",
+    "title": "Site Reliability Engineer I Intern",
+    "locations": [
+      "Research Triangle Park, NC"
+    ],
+    "url": "https://go.vansh.nyc/27g",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797811200,
+    "date_found": 1797922876,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "e0d6de44d4e84571",
+    "dedup_key": "intern|rolls royce motorcars|software engineer co op data ai",
+    "company": "Rolls-Royce Motorcars",
+    "title": "Software Engineer Co-op, Data/AI",
+    "locations": [
+      "Greenville, SC"
+    ],
+    "url": "https://go.vansh.nyc/27i",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797905704,
+    "date_found": 1797922876,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "05d1e362cbebeb96",
+    "dedup_key": "intern|rolls royce motorcars|digitalization software developer intern",
+    "company": "Rolls-Royce Motorcars",
+    "title": "Digitalization Software Developer Intern",
+    "locations": [
+      "Woodruff, SC"
+    ],
+    "url": "https://go.vansh.nyc/27j",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797905705,
+    "date_found": 1797922876,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
   },
   {
     "id": "6359f5acaae65a3d",

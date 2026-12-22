@@ -1,9 +1,24 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-21 17:52 UTC · 6932 live & eligible postings (showing 400); 179 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-22 00:27 UTC · 6947 live & eligible postings (showing 400); 180 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-22 | 2026-12-21 | Centerfield | Software Engineer Intern | Los Angeles, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/26L) |
+| 2026-12-22 | 2026-12-21 | New Western Acquisitions | Software Development Intern | Irving, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/26M) |
+| 2026-12-22 | 2026-12-21 | PURIS | Software Engineer Intern | Minneapolis, MN | Summer | swe | ok | [apply](https://go.vansh.nyc/26N) |
+| 2026-12-22 | 2026-12-21 | Motional | Engineer Intern, Infrastructure, Onboard Operating System | Boston, MA, Pittsburgh, PA | Summer | swe | unknown | [apply](https://go.vansh.nyc/26O) |
+| 2026-12-22 | 2026-12-21 | Element Biosciences | Software Development Intern | San Diego, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/271) |
+| 2026-12-22 | 2026-12-21 | Callaway Golf | Artificial Intelligence Intern | Carlsbad, CA | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/273) |
+| 2026-12-22 | 2026-12-17 | WEG | Application Engineer Intern | Duluth, GA | Summer | swe | ok | [apply](https://go.vansh.nyc/274) |
+| 2026-12-22 | 2026-12-21 | Baxter International | Embedded Software Intern, R&D | Raleigh, NC | Summer | swe | unknown | [apply](https://go.vansh.nyc/278) |
+| 2026-12-22 | 2026-12-21 | Baxter International | Research and Development Intern, Embedded Software | Round Lake, IL | Summer | swe | unknown | [apply](https://go.vansh.nyc/279) |
+| 2026-12-22 | 2026-12-21 | Echo Neurotechnologies | Machine Learning Intern | San Francisco, CA | Summer | ml_data | ok | [apply](https://go.vansh.nyc/27b) |
+| 2026-12-22 | 2026-12-21 | ManTech | C/C++ Developer Intern | Lexington Park, MD | Summer | swe | unknown | [apply](https://go.vansh.nyc/27c) |
+| 2026-12-22 | 2026-12-21 | tastytrade | Junior Software Engineer | Chicago, IL | — | swe | unknown | [apply](https://go.vansh.nyc/26R) |
+| 2026-12-22 | 2026-12-21 | Tastylive | Junior Software Engineer | Chicago, IL | — | swe | unknown | [apply](https://go.vansh.nyc/26S) |
+| 2026-12-22 | 2026-12-21 | Texas A&M University - College Station | Software Applications Developer 1 | College Station, TX | — | swe | unknown | [apply](https://go.vansh.nyc/270) |
+| 2026-12-22 | 2026-12-21 | CapTech Consulting | New Grad 2027: Data Engineering Associate Consultant | Philadelphia, PA, Richmond, VA, Charlotte, NC, Columbus, OH, Denver, CO, Atlanta, GA | — | swe | ok | [apply](https://go.vansh.nyc/277) |
 | 2026-12-21 | 2026-12-21 | Applied Research Associates | Data Science Intern | Alexandria, VA | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/26D) |
 | 2026-12-21 | 2026-12-21 | Motional | Engineer Intern, Infrastructure, Data Foundry | Pittsburgh, PA | Summer | swe | unknown | [apply](https://go.vansh.nyc/26E) |
 | 2026-12-21 | 2026-12-21 | Cortex by Palo Alto Networks | DevOps Engineer, Prisma AIRS (NetSec) | Karnataka, IN | — | swe | unknown | [apply](https://go.vansh.nyc/26I) |
@@ -389,18 +404,3 @@ _Last updated: 2026-12-21 17:52 UTC · 6932 live & eligible postings (showing 40
 | 2026-12-13 | 2026-12-12 | Alarm.com | Software Engineer | Tysons, VA | — | swe | ok | [apply](https://job-boards.greenhouse.io/alarmcom/jobs/8958980002) |
 | 2026-12-13 | 2026-12-12 | Auld & White Constructors | Software Developer | Jacksonville, FL | — | swe | ok | [apply](https://job-boards.greenhouse.io/auldwhiteconstructors/jobs/5508790008) |
 | 2026-12-13 | 2026-12-12 | DigitalOcean | Associate Cloud Support Engineer | Boston, MA | — | swe | unknown | [apply](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351047) |
-| 2026-12-13 | 2026-12-12 | DigitalOcean | Associate Cloud Support Engineer | Seattle, WA | — | swe | unknown | [apply](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351049) |
-| 2026-12-13 | 2026-12-12 | DigitalOcean | Associate Cloud Support Engineer | Denver, CO | — | swe | unknown | [apply](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351048) |
-| 2026-12-13 | 2026-12-12 | DigitalOcean | Associate Cloud Support Engineer | San Francisco, CA | — | swe | unknown | [apply](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351045) |
-| 2026-12-13 | 2026-12-12 | DigitalOcean | Associate Cloud Support Engineer | Austin, TX | — | swe | unknown | [apply](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351046) |
-| 2026-12-13 | 2026-12-12 | Noblis | Air Force A10 Software Developers/Engineers - APACS - Multiple Levels | Reston, VA | — | swe | unknown | [apply](https://jobs-noblis.icims.com/jobs/30194/job) |
-| 2026-12-13 | 2026-12-12 | SpaceX | New Graduate Software Engineer - Starshield | Hawthorne, CA | — | swe | ok | [apply](https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002) |
-| 2026-12-13 | 2026-12-12 | World View Enterprises | Software Engineer I - Entry Level | Tucson, AZ | — | swe | unknown | [apply](https://jobs.lever.co/world-view-enterprises-inc./1c81d5e6-89e8-4445-b938-c871c37d68d8) |
-| 2026-12-13 | 2026-12-11 | New Jersey Resources | Associate Business Application Developer | Wall Township, NJ | — | swe | unknown | [apply](https://jobs.dayforcehcm.com/en-US/njr/candidateportal/jobs/8703) |
-| 2026-12-13 | 2026-12-11 | PayPal | Backend Engineer - Fraud Protection | San Jose, CA | — | swe | unknown | [apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Backend-Engineer--Fraud-Protection_R0139331) |
-| 2026-12-13 | 2026-12-11 | Qualcomm | CAD Software Engineer | San Diego, CA | — | swe | unknown | [apply](https://careers.qualcomm.com/careers/job/446722648303) |
-| 2026-12-13 | 2026-12-11 | RingCentral | Software Engineer - Full Time; Multiple Openings | Belmont, CA | — | swe | unknown | [apply](https://ringcentral.wd1.myworkdayjobs.com/en-US/ringcentral_careers/job/Belmont-California/Software-Engineer--Full-Time--Multiple-Openings-_R078903) |
-| 2026-12-12 | 2026-12-11 | Philadelphia Gas Works | Data Science Intern, Engineering Services | Philadelphia, PA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YI) |
-| 2026-12-12 | 2026-12-11 | Johns Hopkins Applied Physics Laboratory | Electrical & Computer Engineer Intern, Miniature Device Technologies | United States | Summer | swe | ok | [apply](https://go.vansh.nyc/1YK) |
-| 2026-12-12 | 2026-12-03 | Cantor Fitzgerald | FPGA Technology Intern | New York, NY | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YL) |
-| 2026-12-12 | 2026-12-12 | Leidos | Software Engineering Intern | Huntsville, AL | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YO) |

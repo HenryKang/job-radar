@@ -1,9 +1,11 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-22 07:01 UTC · 6950 live & eligible postings (showing 400); 180 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-22 14:57 UTC · 6952 live & eligible postings (showing 400); 180 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-22 | 2026-12-22 | Kodiak Robotics | Software Intern | Mountain View, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/27p) |
+| 2026-12-22 | 2026-12-22 | NVIDIA | New Grad 2027: System Software Engineer | Santa Clara, CA | — | swe | unknown | [apply](https://go.vansh.nyc/27q) |
 | 2026-12-22 | 2026-12-21 | Cisco | Site Reliability Engineer I Intern | Research Triangle Park, NC | Summer | swe | unknown | [apply](https://go.vansh.nyc/27g) |
 | 2026-12-22 | 2026-12-22 | Rolls-Royce Motorcars | Software Engineer Co-op, Data/AI | Greenville, SC | Summer | swe | unknown | [apply](https://go.vansh.nyc/27i) |
 | 2026-12-22 | 2026-12-22 | Rolls-Royce Motorcars | Digitalization Software Developer Intern | Woodruff, SC | Summer | swe | unknown | [apply](https://go.vansh.nyc/27j) |
@@ -402,5 +404,3 @@ _Last updated: 2026-12-22 07:01 UTC · 6950 live & eligible postings (showing 40
 | 2026-12-13 | 2026-12-11 | Snap | Software Engineer - Augmented Reality - Level 3 | Los Angeles, CA +2 | — | swe | unknown | [apply](https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766) |
 | 2026-12-13 | 2026-12-10 | Amazon | Front-End Engineer II - AMZ10587263 | Seattle, WA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10624933/apply) |
 | 2026-12-13 | 2026-12-10 | Amazon | Software Dev Engineer II - AMZ27370.1 | Denver, CO | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10624553/apply) |
-| 2026-12-13 | 2026-12-10 | Amazon | Software Dev Engineer III - AMZ10618419 - API Gateway Workflows Team | Seattle, WA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10624937/apply) |
-| 2026-12-13 | 2026-12-13 | Wellmark | Associate Enterprise Cloud Engineer - Open to hiring at the Enterprise Cloud Engineer 1 level | Des Moines, IA | — | swe | unknown | [apply](https://jobs.smartrecruiters.com/WellmarkInc/744000166789739-associate-enterprise-cloud-engineer-open-to-hiring-at-the-enterprise-cloud-engineer-1-level-?oga=true) |

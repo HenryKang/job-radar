@@ -1,9 +1,30 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-22 14:57 UTC · 6952 live & eligible postings (showing 400); 180 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-22 20:50 UTC · 6973 live & eligible postings (showing 400); 180 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-22 | 2026-12-22 | PNC Financial Services | Technology Undergraduate Intern | Cleveland, OH, Birmingham, AL, Dallas, TX, Pittsburgh, PA, Phoenix, AZ, Denver, CO | Summer | swe | unknown | [apply](https://go.vansh.nyc/27r) |
+| 2026-12-22 | 2026-12-21 | NVIDIA | Treasury Accounting AI Solution Engineer Intern | Santa Clara, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/27s) |
+| 2026-12-22 | 2026-12-22 | Bosch | Software Engineer Intern, Agentic AI Platform | Sunnyvale, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/27t) |
+| 2026-12-22 | 2026-12-22 | Savannah River National Laboratory | Global Security Software Engineer Undergraduate Intern | Aiken, SC | Summer | swe | unknown | [apply](https://go.vansh.nyc/27v) |
+| 2026-12-22 | 2026-12-22 | Idaho National Laboratory | Embedded Software Engineering Intern | Idaho Falls, ID | Summer | swe | unknown | [apply](https://go.vansh.nyc/27x) |
+| 2026-12-22 | 2026-12-21 | Amazon | Front End Engineer - Amazon Leo - Deployment & Release Engineering | Redmond, WA | — | swe | unknown | [apply](https://www.amazon.jobs/jobs/10634823/apply) |
+| 2026-12-22 | 2026-12-21 | NVIDIA | System Software Engineer - New College Grad 2027 | Santa Clara, CA | — | swe | unknown | [apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573) |
+| 2026-12-22 | 2026-12-22 | IXOPAY | Jr. Software Engineer | USA | — | swe | unknown | [apply](https://app.dover.io/apply/job/7226faa9-d1c6-40c1-962f-dcced66b1f6a/) |
+| 2026-12-22 | 2026-12-22 | January | Software Engineer | New York City, NY | — | swe | unknown | [apply](https://jobs.ashbyhq.com/january/bcd14f2d-c954-48ef-9df8-411a4b794e9f) |
+| 2026-12-22 | 2026-12-22 | Nutrafol | Email Developer - Associate | Remote - USA | — | swe | unknown | [apply](https://job-boards.greenhouse.io/nutrafol/jobs/4765774005) |
+| 2026-12-22 | 2026-12-22 | UMRF Ventures | Associate AI Solutions Developer | Memphis, TN | — | swe | unknown | [apply](https://job-boards.greenhouse.io/umrfventures/jobs/4559317009) |
+| 2026-12-22 | 2026-12-21 | Ally Bank | Cloud Engineer | Detroit, MI +1 | — | swe | unknown | [apply](https://ally.wd1.myworkdayjobs.com/en-US/ally/job/Detroit-MI/Cloud-Engineer_R2601591) |
+| 2026-12-22 | 2026-12-21 | Catholic Charities Brooklyn and Queens | Community Hab Skill Developer - per diem; 3161-504-H | Jamaica, NY | — | swe | unknown | [apply](https://jobs.dayforcehcm.com/en-US/ccbq/candidateportal/jobs/31731) |
+| 2026-12-22 | 2026-12-21 | GDIT | Software Developer - TS/SCI /w poly | USA | — | swe | unknown | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-MD-Annapolis-Junction/Software-Developer---TS-SCI--w-poly_RQ234449-1) |
+| 2026-12-22 | 2026-12-21 | GDIT | Software Engineer-Jr | Tampa, FL | — | swe | unknown | [apply](https://gdit.wd5.myworkdayjobs.com/en-US/gdit_empl_ref/job/USA-FL-Tampa/Software-Engineer-Jr_RQ234379) |
+| 2026-12-22 | 2026-12-21 | Goldman Sachs | Engineering - Cloud Refstack - Software Engineer - Associate - Seattle | Seattle, WA | — | swe | unknown | [apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/191632) |
+| 2026-12-22 | 2026-12-21 | Goldman Sachs | Engineering - Cloud Solutions - Cloud Migration Engineer - Software Engineer - Associate - Seattle | Seattle, WA | — | swe | unknown | [apply](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/191633) |
+| 2026-12-22 | 2026-12-21 | Raytheon | Software Engineer New Grad - Onsite | Annapolis, MD | — | swe | unknown | [apply](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-MD-ANNAPOLIS-906--2551-Riva-Rd--BLDG-906/Software-Engineer-New-Grad--Onsite-_01894343) |
+| 2026-12-22 | 2026-12-21 | SEI | Software Engineer I | Chicago, IL | — | swe | unknown | [apply](https://seic.wd1.myworkdayjobs.com/en-US/sei_global_services/job/USA---Chicago/Software-Engineer-I_R0039079-1) |
+| 2026-12-22 | 2026-12-21 | TAMU - Texas A&M University | Software Applications Developer I | College Station, TX | — | swe | unknown | [apply](https://tamus.wd1.myworkdayjobs.com/en-US/tamu_external/job/College-Station-TX/Software-Applications-Developer-I_R-099752-2) |
+| 2026-12-22 | 2026-12-21 | Trimble | Software Engineer | Westminster, CO | — | swe | unknown | [apply](https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/US---CO-Westminster/Software-Engineer_R57531) |
 | 2026-12-22 | 2026-12-22 | Kodiak Robotics | Software Intern | Mountain View, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/27p) |
 | 2026-12-22 | 2026-12-22 | NVIDIA | New Grad 2027: System Software Engineer | Santa Clara, CA | — | swe | unknown | [apply](https://go.vansh.nyc/27q) |
 | 2026-12-22 | 2026-12-21 | Cisco | Site Reliability Engineer I Intern | Research Triangle Park, NC | Summer | swe | unknown | [apply](https://go.vansh.nyc/27g) |
@@ -383,24 +404,3 @@ _Last updated: 2026-12-22 14:57 UTC · 6952 live & eligible postings (showing 40
 | 2026-12-14 | 2026-12-12 | Passive Logic | Embedded System Engineer Intern, Wireless Product | Holladay, UT | Summer | swe | ok | [apply](https://go.vansh.nyc/1Zs) |
 | 2026-12-14 | 2026-12-12 | Vizo Financial Corporate Credit Union | Software Development Intern | Middletown, PA, Remote, United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Zt) |
 | 2026-12-14 | 2026-12-14 | Bloomberg Industry Group | Engineering Intern, News Automation | Arlington, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Zw) |
-| 2026-12-14 | 2026-12-14 | Invenergy | Data Engineer Intern, Operations Engineering | Chicago, IL | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Zy) |
-| 2026-12-14 | 2026-12-14 | Motorola Solutions | Data Scientist Intern | Schaumburg, IL | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/1Zz) |
-| 2026-12-13 | 2026-12-13 | CarMax | Technology Intern, Auto Finance Credit | Richmond, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Z1) |
-| 2026-12-13 | 2026-12-10 | Paccar | Vehicle Software and Diagnostics Engineer Intern | Mount Vernon, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Z3) |
-| 2026-12-13 | 2026-12-10 | Hyundai Motor Company | ADAS Perception & ML Engineering Intern | Superior Charter Township, MI | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Z4) |
-| 2026-12-13 | 2026-12-10 | B. Braun Group | Software Engineering Intern | Allentown, PA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Z5) |
-| 2026-12-13 | 2026-12-11 | Siemens | Software & Quality Assurance Intern, EBS | Huntsville, AL | Summer | swe | ok | [apply](https://go.vansh.nyc/1Z7) |
-| 2026-12-13 | 2026-12-13 | CarMax | Technology Intern, Auto Finance | Atlanta, GA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Zc) |
-| 2026-12-13 | 2026-12-13 | United Imaging | AI Engineer Intern | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Zg) |
-| 2026-12-13 | 2026-12-13 | Siemens Digital Industries Software | Strategic Student Program Software Development Intern, Eda Hav | Burlington, MA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Zh) |
-| 2026-12-13 | 2026-12-13 | Siemens Digital Industries Software | Strategic Student Program Software Development Intern, Lcs | Troy, MI | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Zi) |
-| 2026-12-13 | 2026-12-13 | Siemens Digital Industries Software | Strategic Student Program Software Development Intern, Lcs | Livonia, MI | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Zj) |
-| 2026-12-13 | 2026-12-13 | Siemens Digital Industries Software | Strategic Student Program Software Development Intern, Eda | Burlington, MA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Zk) |
-| 2026-12-13 | 2026-12-12 | Genuine Parts Company | Technology Intern, Cybersecurity | United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YS) |
-| 2026-12-13 | 2026-12-12 | Terranova | Embedded Systems Engineer Intern | Berkeley, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YW) |
-| 2026-12-13 | 2026-12-11 | Port Authority NY NJ | Engineering Technology Solutions Intern | Jersey City, NJ | Summer | swe | unknown | [apply](https://go.vansh.nyc/1YZ) |
-| 2026-12-13 | 2026-12-12 | Apple | Software Developer - AI Development Workflows | Sunnyvale, CA | — | swe | unknown | [apply](https://jobs.apple.com/en-us/details/200699328-3956) |
-| 2026-12-13 | 2026-12-11 | Snap | Software Engineer - Augmented Reality - Level 3 | Los Angeles, CA +2 | — | swe | unknown | [apply](https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766-1) |
-| 2026-12-13 | 2026-12-11 | Snap | Software Engineer - Augmented Reality - Level 3 | Los Angeles, CA +2 | — | swe | unknown | [apply](https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766) |
-| 2026-12-13 | 2026-12-10 | Amazon | Front-End Engineer II - AMZ10587263 | Seattle, WA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10624933/apply) |
-| 2026-12-13 | 2026-12-10 | Amazon | Software Dev Engineer II - AMZ27370.1 | Denver, CO | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10624553/apply) |

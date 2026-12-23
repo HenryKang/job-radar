@@ -1,9 +1,18 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-22 20:50 UTC · 6973 live & eligible postings (showing 400); 180 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-23 01:18 UTC · 6982 live & eligible postings (showing 400); 180 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 | 2026-12-22 | AeroVironment | Software Engineering Intern, Underwater Robotics | Pottstown, PA | Summer | swe | unknown | [apply](https://go.vansh.nyc/27D) |
+| 2026-12-23 | 2026-12-22 | Amentum | Software Engineer Intern | Huntsville, AL | Summer | swe | unknown | [apply](https://go.vansh.nyc/27E) |
+| 2026-12-23 | 2026-12-22 | T-Mobile | CyberSecurity Engineer Intern | Atlanta, GA | Summer | swe | unknown | [apply](https://go.vansh.nyc/27G) |
+| 2026-12-23 | 2026-12-22 | CYLNDR Studios | Junior Developer Intern | New York, NY | Summer | swe | unknown | [apply](https://go.vansh.nyc/27H) |
+| 2026-12-23 | 2026-12-22 | Illinois Tool Works | Software Development Intern | Remote, United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/27R) |
+| 2026-12-23 | 2026-12-22 | Fortinet | Software Engineer | Sunnyvale, CA | — | swe | unknown | [apply](https://go.vansh.nyc/27z) |
+| 2026-12-23 | 2026-12-22 | Amazon | New Grad 2027: Software Development Engineer, AWS Data Services | Seattle, WA | — | swe | ok | [apply](https://go.vansh.nyc/27F) |
+| 2026-12-23 | 2026-12-22 | Zendrop | AI-First Fullstack Developer | West Palm Beach, FL | — | swe | unknown | [apply](https://go.vansh.nyc/27V) |
+| 2026-12-23 | 2026-12-23 | NVIDIA | New Grad 2027: Software Engineer, Full Stack | Santa Clara, CA | — | swe | unknown | [apply](https://go.vansh.nyc/27W) |
 | 2026-12-22 | 2026-12-22 | PNC Financial Services | Technology Undergraduate Intern | Cleveland, OH, Birmingham, AL, Dallas, TX, Pittsburgh, PA, Phoenix, AZ, Denver, CO | Summer | swe | unknown | [apply](https://go.vansh.nyc/27r) |
 | 2026-12-22 | 2026-12-21 | NVIDIA | Treasury Accounting AI Solution Engineer Intern | Santa Clara, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/27s) |
 | 2026-12-22 | 2026-12-22 | Bosch | Software Engineer Intern, Agentic AI Platform | Sunnyvale, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/27t) |
@@ -395,12 +404,3 @@ _Last updated: 2026-12-22 20:50 UTC · 6973 live & eligible postings (showing 40
 | 2026-12-15 | 2026-12-14 | Google | Research Engineer, Polaris | Mountain View, CA | — | swe | unknown | [apply](https://go.vansh.nyc/20B) |
 | 2026-12-15 | 2026-12-14 | Kafene | Revenue Operations Automation Engineer | Remote | — | swe | unknown | [apply](https://go.vansh.nyc/20C) |
 | 2026-12-15 | 2026-12-15 | Capgemini | Junior AI-Native Software Engineer | New York, NY, Atlanta, GA | — | swe | ok | [apply](https://go.vansh.nyc/20H) |
-| 2026-12-15 | 2026-12-15 | Celestica | New Grad 2027: Engineer, Program/Project Mgmt | San Jose, CA | — | swe | ok | [apply](https://go.vansh.nyc/20X) |
-| 2026-12-15 | 2026-12-15 | Celestica | New Grad 2027: Software Engineer | Austin, TX | — | swe | ok | [apply](https://go.vansh.nyc/20Y) |
-| 2026-12-15 | 2026-12-15 | Super Micro Computer | Software Engineer - Switch Design | San Jose, CA | — | swe | unknown | [apply](https://go.vansh.nyc/20Z) |
-| 2026-12-15 | 2026-12-15 | Robinhood | Software Engineer II, Backend | Menlo Park, CA; New York, NY | — | swe | unknown | [apply](https://boards.greenhouse.io/robinhood/jobs/8477890?t=gh_src=&gh_jid=8477890) |
-| 2026-12-15 | 2026-12-14 | Amazon | Cloud Hardware Development Engineer Intern (Mechanical/Thermal), Annapurna Labs - 2027 | US, TX, Austin | — | swe | ok | [apply](https://www.amazon.jobs/en/jobs/10628679/cloud-hardware-development-engineer-intern-mechanical-thermal-annapurna-labs-2027) |
-| 2026-12-15 | 2026-12-14 | Amazon | Aerospace Manufacturing Engineer Intern - Summer 2027 | US, WA, Kirkland | Summer 2027 | swe | ok | [apply](https://www.amazon.jobs/en/jobs/10628401/aerospace-manufacturing-engineer-intern-summer-2027) |
-| 2026-12-14 | 2026-12-12 | Passive Logic | Embedded System Engineer Intern, Wireless Product | Holladay, UT | Summer | swe | ok | [apply](https://go.vansh.nyc/1Zs) |
-| 2026-12-14 | 2026-12-12 | Vizo Financial Corporate Credit Union | Software Development Intern | Middletown, PA, Remote, United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Zt) |
-| 2026-12-14 | 2026-12-14 | Bloomberg Industry Group | Engineering Intern, News Automation | Arlington, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Zw) |

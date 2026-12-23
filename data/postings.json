@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1797972596,
+    "date_found": 1797988726,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1797972596,
+    "date_found": 1797988726,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1797972596,
+    "date_found": 1797988726,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -74,10 +74,191 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1797972596,
+    "date_found": 1797988726,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "57f2ec4d5658687f",
+    "dedup_key": "intern|aerovironment|software engineering intern underwater robotics",
+    "company": "AeroVironment",
+    "title": "Software Engineering Intern, Underwater Robotics",
+    "locations": [
+      "Pottstown, PA"
+    ],
+    "url": "https://go.vansh.nyc/27D",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "U.S. Citizenship is Required",
+    "date_posted": 1797897600,
+    "date_found": 1797988726,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "0a799f9ec82f033d",
+    "dedup_key": "intern|amentum|software engineer intern",
+    "company": "Amentum",
+    "title": "Software Engineer Intern",
+    "locations": [
+      "Huntsville, AL"
+    ],
+    "url": "https://go.vansh.nyc/27E",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "U.S. Citizenship is Required",
+    "date_posted": 1797897600,
+    "date_found": 1797988726,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "a4d7230340736b7e",
+    "dedup_key": "intern|t mobile|cybersecurity engineer intern",
+    "company": "T-Mobile",
+    "title": "CyberSecurity Engineer Intern",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "url": "https://go.vansh.nyc/27G",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797962934,
+    "date_found": 1797988726,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "301093a42ca1ef75",
+    "dedup_key": "intern|cylndr studios|junior developer intern",
+    "company": "CYLNDR Studios",
+    "title": "Junior Developer Intern",
+    "locations": [
+      "New York, NY"
+    ],
+    "url": "https://go.vansh.nyc/27H",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797976162,
+    "date_found": 1797988726,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "371b1a10c57a0b46",
+    "dedup_key": "intern|illinois tool works|software development intern",
+    "company": "Illinois Tool Works",
+    "title": "Software Development Intern",
+    "locations": [
+      "Remote",
+      "United States"
+    ],
+    "url": "https://go.vansh.nyc/27R",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797897600,
+    "date_found": 1797988726,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "d135d6e544d42d0e",
+    "dedup_key": "new grad|fortinet|software engineer",
+    "company": "Fortinet",
+    "title": "Software Engineer",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "url": "https://go.vansh.nyc/27z",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Does Not Offer Sponsorship",
+    "date_posted": 1797972285,
+    "date_found": 1797988726,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "ee0e5193067d4d63",
+    "dedup_key": "new grad|amazon|new grad 2027 software development engineer aws data services",
+    "company": "Amazon",
+    "title": "New Grad 2027: Software Development Engineer, AWS Data Services",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://go.vansh.nyc/27F",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797977742,
+    "date_found": 1797988726,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "d4a05a3a0af5db3e",
+    "dedup_key": "new grad|zendrop|ai first fullstack developer",
+    "company": "Zendrop",
+    "title": "AI-First Fullstack Developer",
+    "locations": [
+      "West Palm Beach, FL"
+    ],
+    "url": "https://go.vansh.nyc/27V",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Does Not Offer Sponsorship",
+    "date_posted": 1797983988,
+    "date_found": 1797988726,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "c6e303dd76594bb0",
+    "dedup_key": "new grad|nvidia|new grad 2027 software engineer full stack",
+    "company": "NVIDIA",
+    "title": "New Grad 2027: Software Engineer, Full Stack",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "url": "https://go.vansh.nyc/27W",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797986774,
+    "date_found": 1797988726,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
   },
   {
     "id": "a0048ee88e078c22",

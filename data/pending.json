@@ -1,23 +1,5 @@
 [
   {
-    "dedup_key": "new grad|amazon|amazon dedicated cloud engineer ai ml",
-    "id": "069e8f2270f12556",
-    "company": "Amazon",
-    "title": "Amazon Dedicated Cloud Engineer - AI/ML",
-    "url": "https://www.amazon.jobs/jobs/10617048/apply",
-    "role_type": "new_grad",
-    "source": "agg:speedyapply-newgrad2027-usa",
-    "season": "",
-    "category": "swe",
-    "locations": [
-      "Arlington, VA"
-    ],
-    "date_posted": 1796122035,
-    "date_discovered": 1796208483,
-    "last_checked": 1797988726,
-    "fail_reason": "http 404"
-  },
-  {
     "dedup_key": "intern|wing|data scientist intern",
     "id": "dd8dc0e851265b11",
     "company": "Wing",
@@ -32,7 +14,7 @@
     ],
     "date_posted": 1791488345,
     "date_discovered": 1796303934,
-    "last_checked": 1797988726,
+    "last_checked": 1798012188,
     "fail_reason": "http 404"
   },
   {
@@ -50,7 +32,7 @@
     ],
     "date_posted": 1791928801,
     "date_discovered": 1796303934,
-    "last_checked": 1797988726,
+    "last_checked": 1798012188,
     "fail_reason": "http 404"
   },
   {
@@ -68,7 +50,7 @@
     ],
     "date_posted": 1794245027,
     "date_discovered": 1796303934,
-    "last_checked": 1797988726,
+    "last_checked": 1798012188,
     "fail_reason": "closed: 'no longer available'"
   },
   {
@@ -86,7 +68,7 @@
     ],
     "date_posted": 1796429404,
     "date_discovered": 1796429431,
-    "last_checked": 1797988726,
+    "last_checked": 1798012188,
     "fail_reason": "closed: 'no longer accepting'"
   },
   {
@@ -104,7 +86,7 @@
     ],
     "date_posted": 1793322383,
     "date_discovered": 1797043900,
-    "last_checked": 1797988726,
+    "last_checked": 1798012188,
     "fail_reason": "closed: 'no longer available'"
   },
   {
@@ -122,26 +104,8 @@
     ],
     "date_posted": 1795410616,
     "date_discovered": 1797321444,
-    "last_checked": 1797988726,
+    "last_checked": 1798012188,
     "fail_reason": "closed: 'no longer available'"
-  },
-  {
-    "dedup_key": "new grad|amazon|software engineer i creator monetization",
-    "id": "519e9445704f0a7f",
-    "company": "Amazon",
-    "title": "Software Engineer I - Creator Monetization",
-    "url": "https://www.amazon.jobs/jobs/10629030/apply",
-    "role_type": "new_grad",
-    "source": "agg:speedyapply-newgrad2027-usa",
-    "season": "",
-    "category": "swe",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "date_posted": 1797368789,
-    "date_discovered": 1797628028,
-    "last_checked": 1797988726,
-    "fail_reason": "http 404"
   },
   {
     "dedup_key": "intern|mitre|computer science or software engineering intern",
@@ -158,7 +122,7 @@
     ],
     "date_posted": 1793934463,
     "date_discovered": 1797695553,
-    "last_checked": 1797988726,
+    "last_checked": 1798012188,
     "fail_reason": "closed: 'no longer available'"
   }
 ]

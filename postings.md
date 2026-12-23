@@ -1,9 +1,11 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-23 07:49 UTC · 6984 live & eligible postings (showing 400); 180 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-23 15:45 UTC · 6986 live & eligible postings (showing 400); 180 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 | 2026-12-22 | Capstone Research Corporation | Software Engineer Intern | Colorado Springs, CO | Summer | swe | unknown | [apply](https://go.vansh.nyc/283) |
+| 2026-12-23 | 2026-12-22 | Robert Bosch LLC | Software Engineering Intern, Agentic AI Platform | Sunnyvale, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/284) |
 | 2026-12-23 | 2026-12-22 | Northwell Health | Software Engineer Intern, Urology | Lake Success, NY | Summer | swe | unknown | [apply](https://go.vansh.nyc/27X) |
 | 2026-12-23 | 2026-12-22 | Western Digital | Information Technology Intern | San Jose, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/27Y) |
 | 2026-12-23 | 2026-12-22 | AeroVironment | Software Engineering Intern, Underwater Robotics | Pottstown, PA | Summer | swe | unknown | [apply](https://go.vansh.nyc/27D) |
@@ -402,5 +404,3 @@ _Last updated: 2026-12-23 07:49 UTC · 6984 live & eligible postings (showing 40
 | 2026-12-15 | 2026-12-14 | Johns Hopkins Applied Physics Laboratory | New Grad: Quantum Software Engineer | Laurel, MD | — | swe | unknown | [apply](https://go.vansh.nyc/1ZM) |
 | 2026-12-15 | 2026-12-14 | Wolverine Trading | C++ Software Engineer | Chicago, IL | — | swe | unknown | [apply](https://go.vansh.nyc/206) |
 | 2026-12-15 | 2026-12-14 | Procore Technologies | Software Engineer - UIAM Permissions | Austin, TX | — | swe | unknown | [apply](https://go.vansh.nyc/20i) |
-| 2026-12-15 | 2026-12-14 | TXSE | Core Exchange Developer | Dallas, TX | — | swe | ok | [apply](https://go.vansh.nyc/20A) |
-| 2026-12-15 | 2026-12-14 | Google | Research Engineer, Polaris | Mountain View, CA | — | swe | unknown | [apply](https://go.vansh.nyc/20B) |

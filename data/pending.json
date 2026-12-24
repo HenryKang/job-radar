@@ -1,59 +1,5 @@
 [
   {
-    "dedup_key": "intern|wing|data scientist intern",
-    "id": "dd8dc0e851265b11",
-    "company": "Wing",
-    "title": "Data Scientist Intern",
-    "url": "https://go.vansh.nyc/1tB",
-    "role_type": "intern",
-    "source": "agg:vanshb03-summer2027",
-    "season": "Summer",
-    "category": "ml_data",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "date_posted": 1791488345,
-    "date_discovered": 1796303934,
-    "last_checked": 1798101946,
-    "fail_reason": "http 404"
-  },
-  {
-    "dedup_key": "intern|wing|machine learning engineering intern",
-    "id": "9de36fa298f468a8",
-    "company": "Wing",
-    "title": "Machine Learning Engineering Intern",
-    "url": "https://go.vansh.nyc/1tH",
-    "role_type": "intern",
-    "source": "agg:vanshb03-summer2027",
-    "season": "Summer",
-    "category": "swe",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "date_posted": 1791928801,
-    "date_discovered": 1796303934,
-    "last_checked": 1798101946,
-    "fail_reason": "http 404"
-  },
-  {
-    "dedup_key": "intern|national grid|data analytics technology intern",
-    "id": "c46947ac1865252b",
-    "company": "National Grid",
-    "title": "Data, Analytics & Technology Intern",
-    "url": "https://go.vansh.nyc/1Qu",
-    "role_type": "intern",
-    "source": "agg:vanshb03-summer2027",
-    "season": "Summer",
-    "category": "swe",
-    "locations": [
-      "Waltham, MA"
-    ],
-    "date_posted": 1794245027,
-    "date_discovered": 1796303934,
-    "last_checked": 1798101946,
-    "fail_reason": "closed: 'no longer available'"
-  },
-  {
     "dedup_key": "new grad|lucid motors|software support engineer",
     "id": "15f54abb513aaee5",
     "company": "Lucid Motors",
@@ -68,7 +14,7 @@
     ],
     "date_posted": 1796429404,
     "date_discovered": 1796429431,
-    "last_checked": 1798101946,
+    "last_checked": 1798129573,
     "fail_reason": "closed: 'no longer accepting'"
   },
   {
@@ -86,7 +32,7 @@
     ],
     "date_posted": 1793322383,
     "date_discovered": 1797043900,
-    "last_checked": 1798101946,
+    "last_checked": 1798129573,
     "fail_reason": "closed: 'no longer available'"
   },
   {
@@ -104,7 +50,7 @@
     ],
     "date_posted": 1795410616,
     "date_discovered": 1797321444,
-    "last_checked": 1798101946,
+    "last_checked": 1798129573,
     "fail_reason": "closed: 'no longer available'"
   },
   {
@@ -122,7 +68,25 @@
     ],
     "date_posted": 1793934463,
     "date_discovered": 1797695553,
-    "last_checked": 1798101946,
+    "last_checked": 1798129573,
+    "fail_reason": "closed: 'no longer available'"
+  },
+  {
+    "dedup_key": "intern|national grid|data analytics technology intern",
+    "id": "c46947ac1865252b",
+    "company": "National Grid",
+    "title": "Data, Analytics & Technology Intern",
+    "url": "https://go.vansh.nyc/1Qu",
+    "role_type": "intern",
+    "source": "agg:vanshb03-summer2027",
+    "season": "Summer",
+    "category": "swe",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "date_posted": 1794245027,
+    "date_discovered": 1798129573,
+    "last_checked": 1798129573,
     "fail_reason": "closed: 'no longer available'"
   }
 ]

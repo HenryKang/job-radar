@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1798101946,
+    "date_found": 1798129573,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1798101946,
+    "date_found": 1798129573,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1798101946,
+    "date_found": 1798129573,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -74,10 +74,50 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1798101946,
+    "date_found": 1798129573,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "08015e1da9c71455",
+    "dedup_key": "intern|zions bancorporation|software engineer intern",
+    "company": "Zions Bancorporation",
+    "title": "Software Engineer Intern",
+    "locations": [
+      "Midvale, UT"
+    ],
+    "url": "https://go.vansh.nyc/28N",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798061221,
+    "date_found": 1798129573,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "4a2fa02a5fd0ca26",
+    "dedup_key": "intern|summit credit union|software application engineer intern",
+    "company": "Summit Credit Union",
+    "title": "Software/Application Engineer Intern",
+    "locations": [
+      "Cottage Grove, WI"
+    ],
+    "url": "https://go.vansh.nyc/28O",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798125681,
+    "date_found": 1798129573,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
   },
   {
     "id": "50c1b092acf00235",

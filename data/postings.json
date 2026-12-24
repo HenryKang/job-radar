@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1798129573,
+    "date_found": 1798147828,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1798129573,
+    "date_found": 1798147828,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1798129573,
+    "date_found": 1798147828,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -74,10 +74,732 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1798129573,
+    "date_found": 1798147828,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "651f6630f1748f37",
+    "dedup_key": "intern|cummins|information technology intern",
+    "company": "Cummins",
+    "title": "Information Technology Intern",
+    "locations": [
+      "Columbus, IN"
+    ],
+    "url": "https://go.vansh.nyc/28R",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798070400,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "e9532b739666d11d",
+    "dedup_key": "intern|pegasystems|ui engineering intern",
+    "company": "Pegasystems",
+    "title": "UI Engineering Intern",
+    "locations": [
+      "United States"
+    ],
+    "url": "https://go.vansh.nyc/291",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798005600,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "81f28f6d91ec0c99",
+    "dedup_key": "intern|pegasystems|software engineering intern customer service and genai",
+    "company": "Pegasystems",
+    "title": "Software Engineering Intern, Customer Service and GenAI",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "url": "https://go.vansh.nyc/292",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798005600,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "f38eeaeedd0f51a5",
+    "dedup_key": "intern|pegasystems|cloud engineering intern",
+    "company": "Pegasystems",
+    "title": "Cloud Engineering Intern",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "url": "https://go.vansh.nyc/294",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798005600,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "1ae3aacb2916dd88",
+    "dedup_key": "intern|pegasystems|software engineer intern",
+    "company": "Pegasystems",
+    "title": "Software Engineer Intern",
+    "locations": [
+      "Waltham, MA",
+      "Manchester, NH",
+      "United States"
+    ],
+    "url": "https://go.vansh.nyc/295",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798046580,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "08c991fa6bb7db39",
+    "dedup_key": "intern|pegasystems|ux engineering intern",
+    "company": "Pegasystems",
+    "title": "UX Engineering Intern",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "url": "https://go.vansh.nyc/296",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798048080,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "6d79f4d3ad585b81",
+    "dedup_key": "new grad|amazon|new grad 2027 software development engineer machine learning automated reasoning",
+    "company": "Amazon",
+    "title": "New Grad 2027: Software Development Engineer, Machine Learning/Automated Reasoning",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://go.vansh.nyc/28W",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798141404,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "e041edc6cecdc9c0",
+    "dedup_key": "new grad|apple|junior 3d production artist vision products software",
+    "company": "Apple",
+    "title": "Junior 3D Production Artist - Vision Products Software",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "url": "https://jobs.apple.com/en-us/details/200702849-3956",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798147781,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "86292a657d4197af",
+    "dedup_key": "new grad|amazon|software dev engineer ii amz10563863",
+    "company": "Amazon",
+    "title": "Software Dev Engineer II - AMZ10563863",
+    "locations": [
+      "Tempe, AZ"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10637004/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797974981,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "1d56eb4e3d3656c3",
+    "dedup_key": "new grad|amazon|software dev engineer ii amz10564033",
+    "company": "Amazon",
+    "title": "Software Dev Engineer II - AMZ10564033",
+    "locations": [
+      "Denver, CO"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10637002/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797974981,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "d0ee00ea7a5b2961",
+    "dedup_key": "new grad|amazon|software dev engineer ii amz9956913",
+    "company": "Amazon",
+    "title": "Software Dev Engineer II - AMZ9956913",
+    "locations": [
+      "Tempe, AZ"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10637003/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797974981,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "a2de1adfc1d26ab4",
+    "dedup_key": "new grad|amazon|software dev engineer iii amz10564028",
+    "company": "Amazon",
+    "title": "Software Dev Engineer III - AMZ10564028",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10628349/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797024581,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "3eea1b1b1cb54be8",
+    "dedup_key": "new grad|amazon|software dev engineer ii amz10593782",
+    "company": "Amazon",
+    "title": "Software Dev Engineer II - AMZ10593782",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10628275/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797024581,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "e10290a6a98bd0bd",
+    "dedup_key": "new grad|amazon|software dev engineer iii amz10500105",
+    "company": "Amazon",
+    "title": "Software Dev Engineer III - AMZ10500105",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10628279/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797024581,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "aba6a5771743b598",
+    "dedup_key": "new grad|amazon|software dev engineer iii amz10564036",
+    "company": "Amazon",
+    "title": "Software Dev Engineer III - AMZ10564036",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10628295/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797024581,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "d91b918f9cbac5ff",
+    "dedup_key": "new grad|nutanix|software engineer 2 ahv linux kernel",
+    "company": "Nutanix",
+    "title": "Software Engineer 2 - AHV / Linux Kernel",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "url": "https://jobs.jobvite.com/nutanix/job/oKQ3AfwX",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798147781,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "2f0ceb9c08b2d987",
+    "dedup_key": "new grad|planetiq|entry level embedded software engineer",
+    "company": "PlanetiQ",
+    "title": "Entry-Level Embedded Software Engineer",
+    "locations": [
+      "Golden, CO"
+    ],
+    "url": "https://planetiq.breezy.hr/p/b6db8f4ee7dd-entry-level-embedded-software-engineer",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798147781,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "6c0acaede4bdb96f",
+    "dedup_key": "new grad|soleo health|junior software engineer",
+    "company": "Soleo Health",
+    "title": "Junior Software Engineer",
+    "locations": [
+      "Chesterfield, MO"
+    ],
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754796",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798147781,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "8bb9f67bd54c5678",
+    "dedup_key": "new grad|stoke space|vehicle software engineer",
+    "company": "Stoke Space",
+    "title": "Vehicle Software Engineer",
+    "locations": [
+      "Kent, WA"
+    ],
+    "url": "https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6306281004",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798147781,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "greenhouse api: undergrad markers"
+  },
+  {
+    "id": "6d679871e14e4b6c",
+    "dedup_key": "new grad|accenture|epic mychart application developer 6651514",
+    "company": "Accenture",
+    "title": "Epic MyChart Application Developer 6651514",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/GA---Atlanta/XMLNAME--Epic-MyChart-Application-Developer-6651514_15003577",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798061381,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "6fea6faa5703f715",
+    "dedup_key": "new grad|amentum|cloud developer junior team 03",
+    "company": "Amentum",
+    "title": "Cloud Developer - Junior - Team 03",
+    "locations": [
+      "Washington, DC"
+    ],
+    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-DC-Washington/Cloud-Developer---Junior----Team-03-_R0179089",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798061381,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "fa9b61aef2d2d40b",
+    "dedup_key": "new grad|amentum|sw developer junior team 09",
+    "company": "Amentum",
+    "title": "SW Developer - Junior - Team 09",
+    "locations": [
+      "Washington, DC"
+    ],
+    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-DC-Washington/SW-Developer---Junior--Team-09-_R0179086",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798061381,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "454206efe2db810c",
+    "dedup_key": "new grad|amentum|sw developer junior team 09",
+    "company": "Amentum",
+    "title": "SW Developer - Junior - Team 09",
+    "locations": [
+      "Washington, DC"
+    ],
+    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-DC-Washington/SW-Developer---Junior--Team-09-_R0179083",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798061381,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "cde6301ef7f378fe",
+    "dedup_key": "new grad|amentum|cloud developer junior team 03",
+    "company": "Amentum",
+    "title": "Cloud Developer - Junior - Team 03",
+    "locations": [
+      "Washington, DC"
+    ],
+    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-DC-Washington/Cloud-Developer---Junior----Team-03-_R0179088",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798061381,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "22fb49658f6e95b8",
+    "dedup_key": "new grad|broadridge|full stack software engineer hybrid",
+    "company": "Broadridge",
+    "title": "Full Stack Software Engineer - Hybrid",
+    "locations": [
+      "Newark, NJ"
+    ],
+    "url": "https://broadridge.wd5.myworkdayjobs.com/en-US/careers/job/Newark-NJ/Full-Stack-Software-Engineer--Hybrid-_JR1086388",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798061381,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "f6d3c541f38ca031",
+    "dedup_key": "new grad|datalab usa|production programmer entry level sql developer 122326",
+    "company": "DataLab USA",
+    "title": "Production Programmer - Entry Level SQL Developer 122326",
+    "locations": [
+      "Germantown, MD"
+    ],
+    "url": "https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798061381,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "ca9deb783006d42e",
+    "dedup_key": "new grad|frost bank|software engineer i financial crimes",
+    "company": "Frost Bank",
+    "title": "Software Engineer I - Financial Crimes",
+    "locations": [
+      "San Antonio, TX"
+    ],
+    "url": "https://frostbank.wd5.myworkdayjobs.com/en-US/external/job/San-Antonio-TX---One-Frost/Software-Engineer-I---Financial-Crimes_R262568",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798061381,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "aa975c887d809a90",
+    "dedup_key": "new grad|greatamerica financial services|software engineer i",
+    "company": "GreatAmerica Financial Services",
+    "title": "Software Engineer I",
+    "locations": [
+      "Cedar Rapids, IA"
+    ],
+    "url": "https://greatamerica.wd12.myworkdayjobs.com/en-US/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798061381,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "8aec42b3cf9f3415",
+    "dedup_key": "new grad|northwestern mutual|software engineer ii",
+    "company": "Northwestern Mutual",
+    "title": "Software Engineer II",
+    "locations": [
+      "Milwaukee, WI"
+    ],
+    "url": "https://northwesternmutual.wd5.myworkdayjobs.com/en-US/corporate-careers/job/Milwaukee-WI-Corporate/Software-Engineer-II_JR-46382",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798061381,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "21502a19f2fa0248",
+    "dedup_key": "new grad|planetiq|entry level full stack software engineer",
+    "company": "PlanetiQ",
+    "title": "Entry-Level Full-Stack Software Engineer",
+    "locations": [
+      "Golden, CO"
+    ],
+    "url": "https://planetiq.breezy.hr/p/5df2cc644ea5-entry-level-full-stack-software-engineer",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798061381,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "f3ab339db3d365a9",
+    "dedup_key": "new grad|oracle|software developer 3",
+    "company": "Oracle",
+    "title": "Software Developer 3",
+    "locations": [
+      "Austin, TX"
+    ],
+    "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/355173",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797974981,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "b006fc65bb833a82",
+    "dedup_key": "new grad|fbs|developer support analyst",
+    "company": "FBS",
+    "title": "Developer Support Analyst",
+    "locations": [
+      "Fargo, ND"
+    ],
+    "url": "https://fbs-financial-business-systems.breezy.hr/p/2e4722ae6bd5-developer-support-analyst",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797888581,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "7be87678626c1ced",
+    "dedup_key": "new grad|oracle|consulting software developer ccl oracle health",
+    "company": "Oracle",
+    "title": "Consulting Software Developer - CCL - Oracle Health",
+    "locations": [
+      "USA"
+    ],
+    "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/345087",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797888581,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "9b6684b26246bfe7",
+    "dedup_key": "new grad|bny|associate full stack engineer",
+    "company": "BNY",
+    "title": "Associate - Full-Stack Engineer",
+    "locations": [
+      "Jersey City, NJ"
+    ],
+    "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/84367",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797629381,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "f9a01121759097fe",
+    "dedup_key": "new grad|starbucks|full stack engineer i data ai experience engineering seattle wa",
+    "company": "Starbucks",
+    "title": "full stack engineer I - Data & AI Experience Engineering - Seattle - WA",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://apply.starbucks.com/careers/job/481082499488",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797542981,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "7f03e8c909db1623",
+    "dedup_key": "new grad|mrbeast|software engineer data",
+    "company": "MrBeast",
+    "title": "Software Engineer - Data",
+    "locations": [
+      "San Mateo, CA"
+    ],
+    "url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6289421004",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797024581,
+    "date_found": 1798147828,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "greenhouse api: undergrad markers"
   },
   {
     "id": "08015e1da9c71455",

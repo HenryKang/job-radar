@@ -1,9 +1,10 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-24 01:52 UTC · 7029 live & eligible postings (showing 400); 182 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-24 08:45 UTC · 7030 live & eligible postings (showing 400); 182 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 | 2026-12-22 | Faith Technologies | AI Engineer Intern | Menasha, WI | Summer | swe | unknown | [apply](https://go.vansh.nyc/28M) |
 | 2026-12-24 | 2026-12-23 | Weave | Data Engineer Intern | Lehi, UT | Summer | swe | unknown | [apply](https://go.vansh.nyc/28z) |
 | 2026-12-24 | 2026-12-23 | Evolv Technologies | ML Engineer Intern, Edge AI & Model Optimization | Waltham, MA | Summer | swe | unknown | [apply](https://go.vansh.nyc/28B) |
 | 2026-12-24 | 2026-12-23 | Adobe | GTM AI Engineer Intern | San Jose, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/28D) |
@@ -403,4 +404,3 @@ _Last updated: 2026-12-24 01:52 UTC · 7029 live & eligible postings (showing 40
 | 2026-12-16 | 2026-12-15 | Procore | Software Engineer | Austin, TX | — | swe | unknown | [apply](https://procore.wd12.myworkdayjobs.com/en-US/procore_external_careers/job/US---Texas---Austin/Software-Engineer_R0019205) |
 | 2026-12-16 | 2026-12-03 | Qualcomm | #Software Engineer - Modem | San Diego, CA | — | swe | unknown | [apply](https://careers.qualcomm.com/careers/job/446722548751) |
 | 2026-12-15 | 2026-12-14 | Freddie Mac | Software Engineering and Data Intern | McLean, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1ZF) |
-| 2026-12-15 | 2026-12-14 | Baxter International | R&D Software Intern | Raleigh, NC | Summer | swe | unknown | [apply](https://go.vansh.nyc/1ZH) |

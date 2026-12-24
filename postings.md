@@ -1,9 +1,15 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-23 21:17 UTC · 7023 live & eligible postings (showing 400); 182 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-24 01:52 UTC · 7029 live & eligible postings (showing 400); 182 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 | 2026-12-23 | Weave | Data Engineer Intern | Lehi, UT | Summer | swe | unknown | [apply](https://go.vansh.nyc/28z) |
+| 2026-12-24 | 2026-12-23 | Evolv Technologies | ML Engineer Intern, Edge AI & Model Optimization | Waltham, MA | Summer | swe | unknown | [apply](https://go.vansh.nyc/28B) |
+| 2026-12-24 | 2026-12-23 | Adobe | GTM AI Engineer Intern | San Jose, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/28D) |
+| 2026-12-24 | 2026-12-23 | Cincinnati Financial | Data Science Intern | Fairfield, OH | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/28H) |
+| 2026-12-24 | 2026-12-24 | ByteDance | Software Engineer Project Intern, AI Agent Security | San Jose, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/28L) |
+| 2026-12-24 | 2026-12-23 | Intel | GPU Software Development Engineer | Folsom, CA | — | swe | unknown | [apply](https://go.vansh.nyc/28F) |
 | 2026-12-23 | 2026-12-23 | United Educators | Data Engineer Intern | Bethesda, MD | Summer | swe | unknown | [apply](https://go.vansh.nyc/287) |
 | 2026-12-23 | 2026-12-22 | Faith Technologies | Data Engineering Intern | Menasha, WI | Summer | swe | unknown | [apply](https://go.vansh.nyc/288) |
 | 2026-12-23 | 2026-12-23 | QuEra Computing | Applied AI Engineer Intern | Boston, MA | Summer | swe | unknown | [apply](https://go.vansh.nyc/289) |
@@ -398,9 +404,3 @@ _Last updated: 2026-12-23 21:17 UTC · 7023 live & eligible postings (showing 40
 | 2026-12-16 | 2026-12-03 | Qualcomm | #Software Engineer - Modem | San Diego, CA | — | swe | unknown | [apply](https://careers.qualcomm.com/careers/job/446722548751) |
 | 2026-12-15 | 2026-12-14 | Freddie Mac | Software Engineering and Data Intern | McLean, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1ZF) |
 | 2026-12-15 | 2026-12-14 | Baxter International | R&D Software Intern | Raleigh, NC | Summer | swe | unknown | [apply](https://go.vansh.nyc/1ZH) |
-| 2026-12-15 | 2026-12-14 | Medpace | Data Engineer Intern | Cincinnati, OH | Summer | swe | unknown | [apply](https://go.vansh.nyc/1ZI) |
-| 2026-12-15 | 2026-12-14 | BioMarin | AI Data Scientist Intern | Remote, United States | Summer | ml_data | ok | [apply](https://go.vansh.nyc/1ZL) |
-| 2026-12-15 | 2026-12-14 | Ascend Learning | Software Engineer Intern | Leawood, KS | Summer | swe | ok | [apply](https://go.vansh.nyc/1ZS) |
-| 2026-12-15 | 2026-12-03 | Alexander Group | Associate Commercial Data Scientist Intern | New York, NY | Summer | ml_data | ok | [apply](https://go.vansh.nyc/1ZU) |
-| 2026-12-15 | 2026-12-14 | Skydio | Wireless Software Engineer Intern | San Mateo, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1ZW) |
-| 2026-12-15 | 2026-12-14 | NetJets | Software Engineer Intern | Columbus, OH | Summer | swe | ok | [apply](https://go.vansh.nyc/1ZZ) |

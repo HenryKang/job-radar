@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1798060674,
+    "date_found": 1798077174,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1798060674,
+    "date_found": 1798077174,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1798060674,
+    "date_found": 1798077174,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -74,10 +74,130 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1798060674,
+    "date_found": 1798077174,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "5207b35f33185921",
+    "dedup_key": "intern|weave|data engineer intern",
+    "company": "Weave",
+    "title": "Data Engineer Intern",
+    "locations": [
+      "Lehi, UT"
+    ],
+    "url": "https://go.vansh.nyc/28z",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798061873,
+    "date_found": 1798077174,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "ecc0bbb8eec0963b",
+    "dedup_key": "intern|evolv technologies|ml engineer intern edge ai model optimization",
+    "company": "Evolv Technologies",
+    "title": "ML Engineer Intern, Edge AI & Model Optimization",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "url": "https://go.vansh.nyc/28B",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797984000,
+    "date_found": 1798077174,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "e3adecdaad8a9ade",
+    "dedup_key": "intern|adobe|gtm ai engineer intern",
+    "company": "Adobe",
+    "title": "GTM AI Engineer Intern",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "url": "https://go.vansh.nyc/28D",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797984000,
+    "date_found": 1798077174,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "b6f2a9051ec3efec",
+    "dedup_key": "intern|cincinnati financial|data science intern",
+    "company": "Cincinnati Financial",
+    "title": "Data Science Intern",
+    "locations": [
+      "Fairfield, OH"
+    ],
+    "url": "https://go.vansh.nyc/28H",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "ml_data",
+    "sponsorship": "Other",
+    "date_posted": 1798069475,
+    "date_found": 1798077174,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "f13ece62641f0723",
+    "dedup_key": "intern|bytedance|software engineer project intern ai agent security",
+    "company": "ByteDance",
+    "title": "Software Engineer Project Intern, AI Agent Security",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "url": "https://go.vansh.nyc/28L",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798074482,
+    "date_found": 1798077174,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "17e18abed9ccddbf",
+    "dedup_key": "new grad|intel|gpu software development engineer",
+    "company": "Intel",
+    "title": "GPU Software Development Engineer",
+    "locations": [
+      "Folsom, CA"
+    ],
+    "url": "https://go.vansh.nyc/28F",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797984000,
+    "date_found": 1798077174,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
   },
   {
     "id": "209358858d100754",

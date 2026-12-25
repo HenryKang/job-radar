@@ -1,9 +1,10 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-25 01:46 UTC · 7070 live & eligible postings (showing 400); 182 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-25 08:56 UTC · 7071 live & eligible postings (showing 400); 182 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-25 | 2026-12-25 | Airborne Maintenance and Engineering Services | Software Engineer Intern | Wilmington, OH | Summer | swe | unknown | [apply](https://go.vansh.nyc/29c) |
 | 2026-12-25 | 2026-12-23 | Primordiant | Robot Software Intern | Menlo Park, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/299) |
 | 2026-12-25 | 2026-12-10 | General Dynamics Information Technology | Cloud Developer Intern | Falls Church, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/29a) |
 | 2026-12-24 | 2026-12-24 | Cummins | Information Technology Intern | Columbus, IN | Summer | swe | unknown | [apply](https://go.vansh.nyc/28R) |
@@ -403,4 +404,3 @@ _Last updated: 2026-12-25 01:46 UTC · 7070 live & eligible postings (showing 40
 | 2026-12-16 | 2026-12-15 | Keysight Technologies | Software Verification Engineering Intern | Santa Rosa, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/21G) |
 | 2026-12-16 | 2026-12-15 | CoBot | SWE Intern, Platform | Santa Clara, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/21H) |
 | 2026-12-16 | 2026-12-15 | W.R. Berkley | Software Developer Intern, Java | Urbandale, IA | Summer | swe | unknown | [apply](https://go.vansh.nyc/21I) |
-| 2026-12-16 | 2026-12-15 | Motorola Solutions | Software Developer Intern | United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/21Y) |

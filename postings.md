@@ -1,9 +1,17 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-25 08:56 UTC · 7071 live & eligible postings (showing 400); 182 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-25 16:31 UTC · 7079 live & eligible postings (showing 400); 182 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-25 | 2026-12-25 | Southern First Bank | Development/Programming Intern | Greenville, SC | Summer | swe | unknown | [apply](https://go.vansh.nyc/29h) |
+| 2026-12-25 | 2026-12-25 | Siemens | Software Development Intern, LCS | Mason, OH | Summer | swe | ok | [apply](https://go.vansh.nyc/29i) |
+| 2026-12-25 | 2026-12-25 | Siemens | Software Developer Intern, Lifecycle Collaboration Software | Mason, OH | Summer | swe | ok | [apply](https://go.vansh.nyc/29j) |
+| 2026-12-25 | 2026-12-25 | Siemens | Software Engineer Intern, Product Engineering Software | Costa Mesa, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/29k) |
+| 2026-12-25 | 2026-12-25 | Siemens | Software Development Intern, Simulation and Test Solutions | Remote, United States | Summer | swe | ok | [apply](https://go.vansh.nyc/29l) |
+| 2026-12-25 | 2026-12-25 | Siemens | Infrastructure & Security Software Engineer Intern, Electronic Board Systems | Remote, United States | Summer | swe | ok | [apply](https://go.vansh.nyc/29m) |
+| 2026-12-25 | 2026-12-25 | Siemens | Software Development Intern, EDA | Burlington, MA | Summer | swe | ok | [apply](https://go.vansh.nyc/29o) |
+| 2026-12-25 | 2026-12-25 | Siemens | Physical Design & Product Engineering Intern, EDA | Santa Clara, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/29p) |
 | 2026-12-25 | 2026-12-25 | Airborne Maintenance and Engineering Services | Software Engineer Intern | Wilmington, OH | Summer | swe | unknown | [apply](https://go.vansh.nyc/29c) |
 | 2026-12-25 | 2026-12-23 | Primordiant | Robot Software Intern | Menlo Park, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/299) |
 | 2026-12-25 | 2026-12-10 | General Dynamics Information Technology | Cloud Developer Intern | Falls Church, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/29a) |
@@ -396,11 +404,3 @@ _Last updated: 2026-12-25 08:56 UTC · 7071 live & eligible postings (showing 40
 | 2026-12-16 | 2026-12-15 | General Dynamics Mission Systems, Inc. | Software Engineer Intern | Dedham, MA | Summer | swe | unknown | [apply](https://go.vansh.nyc/21r) |
 | 2026-12-16 | 2026-12-15 | Woven by Toyota | Machine Learning Platform Engineer Intern | Palo Alto, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/21t) |
 | 2026-12-16 | 2026-12-15 | RAVE Aerospace | Manufacturing Software Engineering Intern | Brea, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/21v) |
-| 2026-12-16 | 2026-12-15 | Silna Health | Applied AI Engineer Intern | New York, NY | Summer | swe | unknown | [apply](https://go.vansh.nyc/21x) |
-| 2026-12-16 | 2026-12-15 | Air Space Intelligence | Software Engineer Intern | Boston, MA | Summer | swe | unknown | [apply](https://go.vansh.nyc/21y) |
-| 2026-12-16 | 2026-12-15 | Businessolver | Software Engineer Intern | Remote, United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/21z) |
-| 2026-12-16 | 2026-12-15 | Corcept Therapeutics | Data Science & Engineering Intern, Market Planning & Operations | Redwood City, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/21A) |
-| 2026-12-16 | 2026-12-15 | Shield | Software Engineer Co-op, Hardware Test | Seattle, WA | Summer | swe | unknown | [apply](https://go.vansh.nyc/21D) |
-| 2026-12-16 | 2026-12-15 | Keysight Technologies | Software Verification Engineering Intern | Santa Rosa, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/21G) |
-| 2026-12-16 | 2026-12-15 | CoBot | SWE Intern, Platform | Santa Clara, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/21H) |
-| 2026-12-16 | 2026-12-15 | W.R. Berkley | Software Developer Intern, Java | Urbandale, IA | Summer | swe | unknown | [apply](https://go.vansh.nyc/21I) |

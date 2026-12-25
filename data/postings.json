@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1798189003,
+    "date_found": 1798216271,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1798189003,
+    "date_found": 1798216271,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1798189003,
+    "date_found": 1798216271,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -74,10 +74,172 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1798189003,
+    "date_found": 1798216271,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "7121c9cc6521797f",
+    "dedup_key": "intern|southern first bank|development programming intern",
+    "company": "Southern First Bank",
+    "title": "Development/Programming Intern",
+    "locations": [
+      "Greenville, SC"
+    ],
+    "url": "https://go.vansh.nyc/29h",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798212835,
+    "date_found": 1798216271,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "1137f32f92803cde",
+    "dedup_key": "intern|siemens|software development intern lcs",
+    "company": "Siemens",
+    "title": "Software Development Intern, LCS",
+    "locations": [
+      "Mason, OH"
+    ],
+    "url": "https://go.vansh.nyc/29i",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798212994,
+    "date_found": 1798216271,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "11815423b10e0ffb",
+    "dedup_key": "intern|siemens|software developer intern lifecycle collaboration software",
+    "company": "Siemens",
+    "title": "Software Developer Intern, Lifecycle Collaboration Software",
+    "locations": [
+      "Mason, OH"
+    ],
+    "url": "https://go.vansh.nyc/29j",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798212995,
+    "date_found": 1798216271,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "b6f27c1f719c49e1",
+    "dedup_key": "intern|siemens|software engineer intern product engineering software",
+    "company": "Siemens",
+    "title": "Software Engineer Intern, Product Engineering Software",
+    "locations": [
+      "Costa Mesa, CA"
+    ],
+    "url": "https://go.vansh.nyc/29k",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798213620,
+    "date_found": 1798216271,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "95a81f8e4b7d31a3",
+    "dedup_key": "intern|siemens|software development intern simulation and test solutions",
+    "company": "Siemens",
+    "title": "Software Development Intern, Simulation and Test Solutions",
+    "locations": [
+      "Remote",
+      "United States"
+    ],
+    "url": "https://go.vansh.nyc/29l",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798213622,
+    "date_found": 1798216271,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "fce8fdf4111dd85a",
+    "dedup_key": "intern|siemens|infrastructure security software engineer intern electronic board systems",
+    "company": "Siemens",
+    "title": "Infrastructure & Security Software Engineer Intern, Electronic Board Systems",
+    "locations": [
+      "Remote",
+      "United States"
+    ],
+    "url": "https://go.vansh.nyc/29m",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798213757,
+    "date_found": 1798216271,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "832febdc97a45f9d",
+    "dedup_key": "intern|siemens|software development intern eda",
+    "company": "Siemens",
+    "title": "Software Development Intern, EDA",
+    "locations": [
+      "Burlington, MA"
+    ],
+    "url": "https://go.vansh.nyc/29o",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798214124,
+    "date_found": 1798216271,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "1f5fba23b7bd9d0d",
+    "dedup_key": "intern|siemens|physical design product engineering intern eda",
+    "company": "Siemens",
+    "title": "Physical Design & Product Engineering Intern, EDA",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "url": "https://go.vansh.nyc/29p",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798214124,
+    "date_found": 1798216271,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
   },
   {
     "id": "d56e5b987bc0e5c5",

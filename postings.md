@@ -1,9 +1,12 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-25 21:35 UTC · 7128 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-26 01:44 UTC · 7131 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-26 | 2026-12-24 | Guardant Health | Software AI Intern | Palo Alto, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/29Z) |
+| 2026-12-26 | 2026-12-24 | Guardant Health | Software Engineer Intern | Palo Alto, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/2a1) |
+| 2026-12-26 | 2026-12-24 | Guardant Health | AI/Data Science Intern | Palo Alto, CA | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/2a2) |
 | 2026-12-25 | 2026-12-25 | Siemens | AI Software Developer Intern, T&I | Mason, OH | Summer | swe | ok | [apply](https://go.vansh.nyc/29q) |
 | 2026-12-25 | 2026-12-25 | Siemens | Software Development Intern, Lifecycle Collaboration Software | Troy, MI, Livonia, MI | Summer | swe | ok | [apply](https://go.vansh.nyc/29r) |
 | 2026-12-25 | 2026-12-25 | Bloom Energy | System Test Engineering Software Intern | Fremont, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/29t) |
@@ -401,6 +404,3 @@ _Last updated: 2026-12-25 21:35 UTC · 7128 live & eligible postings (showing 40
 | 2026-12-16 | 2026-12-16 | TikTok | Software Engineer Intern, Video-on-Demand Algorithm | San Jose, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/22F) |
 | 2026-12-16 | 2026-12-02 | General Dynamics Mission Systems | Enterprise Software Asset Management Data Quality Intern | McLeansville, NC, Chantilly, VA, Pittsfield, MA, Scottsdale, AZ | Summer | swe | unknown | [apply](https://go.vansh.nyc/22G) |
 | 2026-12-16 | 2026-12-16 | Nightwing | Software Developer Co-op | Huntsville, AL | Summer | swe | unknown | [apply](https://go.vansh.nyc/22H) |
-| 2026-12-16 | 2026-12-15 | Lockheed Martin | Data Engineer Intern | Remote, United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/22J) |
-| 2026-12-16 | 2026-12-16 | Superhuman | Machine Learning Research Intern | Toronto, Canada, New York, NY | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/22L) |
-| 2026-12-16 | 2026-12-16 | Amtrak | System Engineer Intern | Wilmington, DE | Summer | swe | ok | [apply](https://go.vansh.nyc/22M) |

@@ -1,23 +1,5 @@
 [
   {
-    "dedup_key": "new grad|lucid motors|software support engineer",
-    "id": "15f54abb513aaee5",
-    "company": "Lucid Motors",
-    "title": "Software Support Engineer",
-    "url": "https://lucidmotors.com/careers/search/5311682007?gh_jid=5311682007",
-    "role_type": "new_grad",
-    "source": "agg:speedyapply-newgrad2027-usa",
-    "season": "",
-    "category": "swe",
-    "locations": [
-      "Newark, CA"
-    ],
-    "date_posted": 1796429404,
-    "date_discovered": 1796429431,
-    "last_checked": 1798234545,
-    "fail_reason": "closed: 'no longer accepting'"
-  },
-  {
     "dedup_key": "intern|mitre|data science and engineering intern",
     "id": "e5028025c8c996e0",
     "company": "MITRE",
@@ -32,7 +14,7 @@
     ],
     "date_posted": 1793322383,
     "date_discovered": 1797043900,
-    "last_checked": 1798234545,
+    "last_checked": 1798249484,
     "fail_reason": "closed: 'no longer available'"
   },
   {
@@ -50,7 +32,7 @@
     ],
     "date_posted": 1795410616,
     "date_discovered": 1797321444,
-    "last_checked": 1798234545,
+    "last_checked": 1798249484,
     "fail_reason": "closed: 'no longer available'"
   },
   {
@@ -68,7 +50,7 @@
     ],
     "date_posted": 1793934463,
     "date_discovered": 1797695553,
-    "last_checked": 1798234545,
+    "last_checked": 1798249484,
     "fail_reason": "closed: 'no longer available'"
   },
   {
@@ -86,7 +68,7 @@
     ],
     "date_posted": 1794245027,
     "date_discovered": 1798129573,
-    "last_checked": 1798234545,
+    "last_checked": 1798249484,
     "fail_reason": "closed: 'no longer available'"
   }
 ]

@@ -1,9 +1,15 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-26 15:16 UTC · 7145 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-26 19:42 UTC · 7151 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-26 | 2026-12-26 | Design Ready Controls | Software Developer Intern | Brooklyn Park, MN | Summer | swe | unknown | [apply](https://go.vansh.nyc/2aD) |
+| 2026-12-26 | 2026-12-26 | STMicroelectronics | Embedded Software Sensor Algorithm Intern, Algorithm Developer Engineer | Santa Clara, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/2aH) |
+| 2026-12-26 | 2026-12-26 | STMicroelectronics | Embedded Software Development Intern, Audio DSP Platform, Embedded Software Design & Development | Carmel, IN | Summer | swe | unknown | [apply](https://go.vansh.nyc/2aI) |
+| 2026-12-26 | 2026-12-26 | STMicroelectronics | ASIC Design Verification Intern, Mixed Verification Engineering | Coppell, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/2aK) |
+| 2026-12-26 | 2026-12-26 | STMicroelectronics | Embedded Software Sensor Algorithm Intern, Algorithm Dev Engineer | Santa Clara, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/2aL) |
+| 2026-12-26 | 2026-12-26 | Teradyne | New Grad: Hardware Verification Engineer | Agoura Hills, CA | — | swe | ok | [apply](https://go.vansh.nyc/2aN) |
 | 2026-12-26 | 2026-12-26 | SPX Technologies | Embedded Software Engineer Intern | Fremont, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/2a5) |
 | 2026-12-26 | 2026-12-26 | SPX Technologies | Software Engineer Intern, Generative AI | Elk Grove Village, IL | Summer | swe | ok | [apply](https://go.vansh.nyc/2a6) |
 | 2026-12-26 | 2026-12-26 | MIT Lincoln Laboratory | Student Technical Assistant Intern, Computational Scientist/Engineer | Lexington, MA | Summer | swe | ok | [apply](https://go.vansh.nyc/2aa) |
@@ -398,9 +404,3 @@ _Last updated: 2026-12-26 15:16 UTC · 7145 live & eligible postings (showing 40
 | 2026-12-17 | 2026-12-16 | Smartsheet | Software Engineer Intern, Create, Onboarding & Learning Team | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/23s) |
 | 2026-12-17 | 2026-12-17 | PTC | Onshape Security Engineering Intern | Boston, MA | Summer | swe | unknown | [apply](https://go.vansh.nyc/23t) |
 | 2026-12-17 | 2026-12-15 | NVIDIA | Developer Relations Intern, Physical AI | Santa Clara, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/23v) |
-| 2026-12-17 | 2026-12-17 | Clario | Software Engineer Intern | Menlo Park, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/23x) |
-| 2026-12-17 | 2026-12-15 | iManage | New Grad 2027: Applied AI Engineer | Chicago, IL | — | swe | unknown | [apply](https://go.vansh.nyc/23u) |
-| 2026-12-17 | 2026-12-16 | Schneider Electric | Software Engineer Intern | Irvine, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/234) |
-| 2026-12-17 | 2026-12-16 | Figure AI | Developer Productivity Intern | San Jose, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/235) |
-| 2026-12-17 | 2026-12-16 | Copart | AI Engineer Intern | Dallas, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/237) |
-| 2026-12-17 | 2026-12-02 | Granite Construction | People Analytics Intern, Data Engineering | Watsonville, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/23a) |

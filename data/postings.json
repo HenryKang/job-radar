@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1798298157,
+    "date_found": 1798314124,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1798298157,
+    "date_found": 1798314124,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1798298157,
+    "date_found": 1798314124,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -74,10 +74,130 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1798298157,
+    "date_found": 1798314124,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "f884511c987da056",
+    "dedup_key": "intern|design ready controls|software developer intern",
+    "company": "Design Ready Controls",
+    "title": "Software Developer Intern",
+    "locations": [
+      "Brooklyn Park, MN"
+    ],
+    "url": "https://go.vansh.nyc/2aD",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798298919,
+    "date_found": 1798314124,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "c18e01e235579549",
+    "dedup_key": "intern|stmicroelectronics|embedded software sensor algorithm intern algorithm developer engineer",
+    "company": "STMicroelectronics",
+    "title": "Embedded Software Sensor Algorithm Intern, Algorithm Developer Engineer",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "url": "https://go.vansh.nyc/2aH",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798301779,
+    "date_found": 1798314124,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "708f8739f76252d8",
+    "dedup_key": "intern|stmicroelectronics|embedded software development intern audio dsp platform embedded software design development",
+    "company": "STMicroelectronics",
+    "title": "Embedded Software Development Intern, Audio DSP Platform, Embedded Software Design & Development",
+    "locations": [
+      "Carmel, IN"
+    ],
+    "url": "https://go.vansh.nyc/2aI",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798301780,
+    "date_found": 1798314124,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "12b42c39f6dd3084",
+    "dedup_key": "intern|stmicroelectronics|asic design verification intern mixed verification engineering",
+    "company": "STMicroelectronics",
+    "title": "ASIC Design Verification Intern, Mixed Verification Engineering",
+    "locations": [
+      "Coppell, TX"
+    ],
+    "url": "https://go.vansh.nyc/2aK",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798301781,
+    "date_found": 1798314124,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "749006bd5730941d",
+    "dedup_key": "intern|stmicroelectronics|embedded software sensor algorithm intern algorithm dev engineer",
+    "company": "STMicroelectronics",
+    "title": "Embedded Software Sensor Algorithm Intern, Algorithm Dev Engineer",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "url": "https://go.vansh.nyc/2aL",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798301782,
+    "date_found": 1798314124,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "395f6e5785d1a5f2",
+    "dedup_key": "new grad|teradyne|new grad hardware verification engineer",
+    "company": "Teradyne",
+    "title": "New Grad: Hardware Verification Engineer",
+    "locations": [
+      "Agoura Hills, CA"
+    ],
+    "url": "https://go.vansh.nyc/2aN",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798298523,
+    "date_found": 1798314124,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
   },
   {
     "id": "4c7481852f63e026",

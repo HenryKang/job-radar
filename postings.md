@@ -1,9 +1,12 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-26 19:42 UTC · 7151 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-26 23:01 UTC · 7154 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-26 | 2026-12-17 | Selective Insurance | IT Data Engineering Intern | Charlotte, NC | Summer | swe | unknown | [apply](https://go.vansh.nyc/2aR) |
+| 2026-12-26 | 2026-12-18 | Publishers Circulation Fulfillment | Software Development Intern, IT | Remote, United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/2aU) |
+| 2026-12-26 | 2026-12-21 | Sargent & Lundy | Software Engineer Intern | Chicago, IL | Summer | swe | unknown | [apply](https://go.vansh.nyc/2aV) |
 | 2026-12-26 | 2026-12-26 | Design Ready Controls | Software Developer Intern | Brooklyn Park, MN | Summer | swe | unknown | [apply](https://go.vansh.nyc/2aD) |
 | 2026-12-26 | 2026-12-26 | STMicroelectronics | Embedded Software Sensor Algorithm Intern, Algorithm Developer Engineer | Santa Clara, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/2aH) |
 | 2026-12-26 | 2026-12-26 | STMicroelectronics | Embedded Software Development Intern, Audio DSP Platform, Embedded Software Design & Development | Carmel, IN | Summer | swe | unknown | [apply](https://go.vansh.nyc/2aI) |
@@ -401,6 +404,3 @@ _Last updated: 2026-12-26 19:42 UTC · 7151 live & eligible postings (showing 40
 | 2026-12-17 | 2026-12-09 | Smartsheet | Software Engineering Intern, Agent Engineering | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Wc) |
 | 2026-12-17 | 2026-12-10 | Smartsheet | Software Engineering Intern, Resource Management Team | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1X9) |
 | 2026-12-17 | 2026-12-11 | Smartsheet | Software Engineering Intern, AI Experience Team | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Ym) |
-| 2026-12-17 | 2026-12-16 | Smartsheet | Software Engineer Intern, Create, Onboarding & Learning Team | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/23s) |
-| 2026-12-17 | 2026-12-17 | PTC | Onshape Security Engineering Intern | Boston, MA | Summer | swe | unknown | [apply](https://go.vansh.nyc/23t) |
-| 2026-12-17 | 2026-12-15 | NVIDIA | Developer Relations Intern, Physical AI | Santa Clara, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/23v) |

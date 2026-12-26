@@ -1,6 +1,6 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-26 01:44 UTC · 7131 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-26 08:35 UTC · 7131 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

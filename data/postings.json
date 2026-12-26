@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1798274117,
+    "date_found": 1798298157,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1798274117,
+    "date_found": 1798298157,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1798274117,
+    "date_found": 1798298157,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -74,10 +74,290 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1798274117,
+    "date_found": 1798298157,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "4c7481852f63e026",
+    "dedup_key": "intern|spx technologies|embedded software engineer intern",
+    "company": "SPX Technologies",
+    "title": "Embedded Software Engineer Intern",
+    "locations": [
+      "Fremont, CA"
+    ],
+    "url": "https://go.vansh.nyc/2a5",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798279901,
+    "date_found": 1798298157,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "badea7ada3fd2e8b",
+    "dedup_key": "intern|spx technologies|software engineer intern generative ai",
+    "company": "SPX Technologies",
+    "title": "Software Engineer Intern, Generative AI",
+    "locations": [
+      "Elk Grove Village, IL"
+    ],
+    "url": "https://go.vansh.nyc/2a6",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798279904,
+    "date_found": 1798298157,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "81fd56d76cf5e42b",
+    "dedup_key": "intern|mit lincoln laboratory|student technical assistant intern computational scientist engineer",
+    "company": "MIT Lincoln Laboratory",
+    "title": "Student Technical Assistant Intern, Computational Scientist/Engineer",
+    "locations": [
+      "Lexington, MA"
+    ],
+    "url": "https://go.vansh.nyc/2aa",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798280606,
+    "date_found": 1798298157,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "c45a25c54f66f8f8",
+    "dedup_key": "intern|mit lincoln laboratory|research program intern ai machine learning researcher",
+    "company": "MIT Lincoln Laboratory",
+    "title": "Research Program Intern, AI & Machine Learning Researcher",
+    "locations": [
+      "Lexington, MA"
+    ],
+    "url": "https://go.vansh.nyc/2ac",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "quant",
+    "sponsorship": "Other",
+    "date_posted": 1798280607,
+    "date_found": 1798298157,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "800a848382354dc5",
+    "dedup_key": "intern|tgs|data science intern r t",
+    "company": "TGS",
+    "title": "Data Science Intern, R&T",
+    "locations": [
+      "Houston, TX"
+    ],
+    "url": "https://go.vansh.nyc/2ag",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "ml_data",
+    "sponsorship": "Other",
+    "date_posted": 1798281042,
+    "date_found": 1798298157,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "6fc9cc9d3d16b105",
+    "dedup_key": "intern|hubbell|engineering intern ai software",
+    "company": "Hubbell",
+    "title": "Engineering Intern, AI Software",
+    "locations": [
+      "Herndon, VA"
+    ],
+    "url": "https://go.vansh.nyc/2am",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798281759,
+    "date_found": 1798298157,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "6461ede5f08e772a",
+    "dedup_key": "intern|landis gyr|software engineering intern iot device data analytics",
+    "company": "Landis+Gyr",
+    "title": "Software Engineering Intern, IoT & Device Data Analytics",
+    "locations": [
+      "Alpharetta, GA"
+    ],
+    "url": "https://go.vansh.nyc/2an",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798282310,
+    "date_found": 1798298157,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "efef4120b8065491",
+    "dedup_key": "intern|huntington ingalls industries|software engineer intern",
+    "company": "Huntington Ingalls Industries",
+    "title": "Software Engineer Intern",
+    "locations": [
+      "Crane, IN"
+    ],
+    "url": "https://go.vansh.nyc/2aq",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798282967,
+    "date_found": 1798298157,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "6ff83465c1c62e89",
+    "dedup_key": "intern|huntington ingalls industries|software engineer intern",
+    "company": "Huntington Ingalls Industries",
+    "title": "Software Engineer Intern",
+    "locations": [
+      "Columbia, MD"
+    ],
+    "url": "https://go.vansh.nyc/2ar",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798282968,
+    "date_found": 1798298157,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "d153bec4057ab24f",
+    "dedup_key": "intern|new york power authority|ai engineer intern",
+    "company": "New York Power Authority",
+    "title": "AI Engineer Intern",
+    "locations": [
+      "White Plains, NY"
+    ],
+    "url": "https://go.vansh.nyc/2au",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798284873,
+    "date_found": 1798298157,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "2bf0c84e742dd3d1",
+    "dedup_key": "intern|hubbell|engineering intern software",
+    "company": "Hubbell",
+    "title": "Engineering Intern, Software",
+    "locations": [
+      "St. Louis, MO"
+    ],
+    "url": "https://go.vansh.nyc/2aw",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798281760,
+    "date_found": 1798298157,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "c0d1c6dc4a035b8d",
+    "dedup_key": "new grad|mit lincoln laboratory|software engineer",
+    "company": "MIT Lincoln Laboratory",
+    "title": "Software Engineer",
+    "locations": [
+      "Lexington, MA"
+    ],
+    "url": "https://go.vansh.nyc/2az",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "U.S. Citizenship is Required",
+    "date_posted": 1798280609,
+    "date_found": 1798298157,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "122eaa769f3af16b",
+    "dedup_key": "new grad|huntington ingalls industries|software engineer",
+    "company": "Huntington Ingalls Industries",
+    "title": "Software Engineer",
+    "locations": [
+      "Annapolis Junction, MD"
+    ],
+    "url": "https://go.vansh.nyc/2aA",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798282962,
+    "date_found": 1798298157,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "9b74223c2bb702e1",
+    "dedup_key": "new grad|huntington ingalls industries|associate software engineer",
+    "company": "Huntington Ingalls Industries",
+    "title": "Associate Software Engineer",
+    "locations": [
+      "Columbia, MD"
+    ],
+    "url": "https://go.vansh.nyc/2aB",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798282955,
+    "date_found": 1798298157,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
   },
   {
     "id": "0f4efcf0ec597619",

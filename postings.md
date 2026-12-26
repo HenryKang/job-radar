@@ -1,9 +1,23 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-26 08:35 UTC · 7131 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-26 15:16 UTC · 7145 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-26 | 2026-12-26 | SPX Technologies | Embedded Software Engineer Intern | Fremont, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/2a5) |
+| 2026-12-26 | 2026-12-26 | SPX Technologies | Software Engineer Intern, Generative AI | Elk Grove Village, IL | Summer | swe | ok | [apply](https://go.vansh.nyc/2a6) |
+| 2026-12-26 | 2026-12-26 | MIT Lincoln Laboratory | Student Technical Assistant Intern, Computational Scientist/Engineer | Lexington, MA | Summer | swe | ok | [apply](https://go.vansh.nyc/2aa) |
+| 2026-12-26 | 2026-12-26 | MIT Lincoln Laboratory | Research Program Intern, AI & Machine Learning Researcher | Lexington, MA | Summer | quant | ok | [apply](https://go.vansh.nyc/2ac) |
+| 2026-12-26 | 2026-12-26 | TGS | Data Science Intern, R&T | Houston, TX | Summer | ml_data | ok | [apply](https://go.vansh.nyc/2ag) |
+| 2026-12-26 | 2026-12-26 | Hubbell | Engineering Intern, AI Software | Herndon, VA | Summer | swe | ok | [apply](https://go.vansh.nyc/2am) |
+| 2026-12-26 | 2026-12-26 | Landis+Gyr | Software Engineering Intern, IoT & Device Data Analytics | Alpharetta, GA | Summer | swe | ok | [apply](https://go.vansh.nyc/2an) |
+| 2026-12-26 | 2026-12-26 | Huntington Ingalls Industries | Software Engineer Intern | Crane, IN | Summer | swe | ok | [apply](https://go.vansh.nyc/2aq) |
+| 2026-12-26 | 2026-12-26 | Huntington Ingalls Industries | Software Engineer Intern | Columbia, MD | Summer | swe | ok | [apply](https://go.vansh.nyc/2ar) |
+| 2026-12-26 | 2026-12-26 | New York Power Authority | AI Engineer Intern | White Plains, NY | Summer | swe | ok | [apply](https://go.vansh.nyc/2au) |
+| 2026-12-26 | 2026-12-26 | Hubbell | Engineering Intern, Software | St. Louis, MO | Summer | swe | ok | [apply](https://go.vansh.nyc/2aw) |
+| 2026-12-26 | 2026-12-26 | MIT Lincoln Laboratory | Software Engineer | Lexington, MA | — | swe | ok | [apply](https://go.vansh.nyc/2az) |
+| 2026-12-26 | 2026-12-26 | Huntington Ingalls Industries | Software Engineer | Annapolis Junction, MD | — | swe | ok | [apply](https://go.vansh.nyc/2aA) |
+| 2026-12-26 | 2026-12-26 | Huntington Ingalls Industries | Associate Software Engineer | Columbia, MD | — | swe | ok | [apply](https://go.vansh.nyc/2aB) |
 | 2026-12-26 | 2026-12-24 | Guardant Health | Software AI Intern | Palo Alto, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/29Z) |
 | 2026-12-26 | 2026-12-24 | Guardant Health | Software Engineer Intern | Palo Alto, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/2a1) |
 | 2026-12-26 | 2026-12-24 | Guardant Health | AI/Data Science Intern | Palo Alto, CA | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/2a2) |
@@ -390,17 +404,3 @@ _Last updated: 2026-12-26 08:35 UTC · 7131 live & eligible postings (showing 40
 | 2026-12-17 | 2026-12-16 | Figure AI | Developer Productivity Intern | San Jose, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/235) |
 | 2026-12-17 | 2026-12-16 | Copart | AI Engineer Intern | Dallas, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/237) |
 | 2026-12-17 | 2026-12-02 | Granite Construction | People Analytics Intern, Data Engineering | Watsonville, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/23a) |
-| 2026-12-17 | 2026-12-09 | Baxter International | Digital Applications Software Systems Intern | Raleigh, NC | Summer | swe | unknown | [apply](https://go.vansh.nyc/23c) |
-| 2026-12-17 | 2026-12-09 | International | Engineer Intern | Lisle, IL | Summer | swe | unknown | [apply](https://go.vansh.nyc/23d) |
-| 2026-12-17 | 2026-12-16 | Figure AI | Embedded Software Engineering Intern | San Jose, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/23e) |
-| 2026-12-17 | 2026-12-16 | RLI | Data Scientist Intern | Peoria, IL | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/23j) |
-| 2026-12-17 | 2026-12-17 | University of Phoenix | Data Engineer Intern | Remote, United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/23p) |
-| 2026-12-17 | 2026-12-17 | Handshake | Software Engineer Intern | San Francisco, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/23r) |
-| 2026-12-17 | 2026-12-16 | McDonald's Corporation | Software Engineer 1 | Chicago, IL | — | swe | ok | [apply](https://go.vansh.nyc/238) |
-| 2026-12-16 | 2026-12-16 | Mouser | ERP Software Engineer Intern | Mansfield, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/22A) |
-| 2026-12-16 | 2026-12-15 | Lockheed Martin | Data Engineer Intern | Colorado Springs, CO | Summer | swe | unknown | [apply](https://go.vansh.nyc/22C) |
-| 2026-12-16 | 2026-12-16 | Arthrex | 3D Application Developer Intern | Naples, FL | Summer | swe | unknown | [apply](https://go.vansh.nyc/22D) |
-| 2026-12-16 | 2026-12-16 | B. Braun Group | Software Engineering Intern, Active Devices Pump | Allentown, PA | Summer | swe | ok | [apply](https://go.vansh.nyc/22E) |
-| 2026-12-16 | 2026-12-16 | TikTok | Software Engineer Intern, Video-on-Demand Algorithm | San Jose, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/22F) |
-| 2026-12-16 | 2026-12-02 | General Dynamics Mission Systems | Enterprise Software Asset Management Data Quality Intern | McLeansville, NC, Chantilly, VA, Pittsfield, MA, Scottsdale, AZ | Summer | swe | unknown | [apply](https://go.vansh.nyc/22G) |
-| 2026-12-16 | 2026-12-16 | Nightwing | Software Developer Co-op | Huntsville, AL | Summer | swe | unknown | [apply](https://go.vansh.nyc/22H) |

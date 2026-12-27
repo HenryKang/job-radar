@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1798389440,
+    "date_found": 1798405179,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1798389440,
+    "date_found": 1798405179,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1798389440,
+    "date_found": 1798405179,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -74,10 +74,370 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1798389440,
+    "date_found": 1798405179,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "b4a4aca2f38ea09b",
+    "dedup_key": "new grad|huntington ingalls industries|software test engineer associate",
+    "company": "Huntington Ingalls Industries",
+    "title": "Software Test Engineer, Associate",
+    "locations": [
+      "Columbia, MD"
+    ],
+    "url": "https://go.vansh.nyc/2bf",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798272000,
+    "date_found": 1798405179,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "7ec68f8480cbd416",
+    "dedup_key": "new grad|signed talent|founding software engineer",
+    "company": "Signed Talent",
+    "title": "Founding Software Engineer",
+    "locations": [
+      "New York City, NY"
+    ],
+    "url": "https://app.dover.io/apply/job/73903e9a-8eb3-4215-98b0-4a27c92f192c/",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798405146,
+    "date_found": 1798405179,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "7c92b63cda167ba7",
+    "dedup_key": "new grad|tyler technologies|software engineer",
+    "company": "Tyler Technologies",
+    "title": "Software Engineer",
+    "locations": [
+      "Yarmouth, ME"
+    ],
+    "url": "https://jobs.jobvite.com/tylertech/job/owuizfwB",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798405146,
+    "date_found": 1798405179,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "2608e72ef04201ed",
+    "dedup_key": "new grad|spring eq|software engineer i",
+    "company": "Spring EQ",
+    "title": "Software Engineer I",
+    "locations": [
+      "Philadelphia, PA"
+    ],
+    "url": "https://ats.rippling.com/spring-eq/jobs/8163de90-e32b-41e6-932e-7532a429d250",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797973146,
+    "date_found": 1798405179,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "78fcf6fb3fb71057",
+    "dedup_key": "new grad|tangram flex|software engineer 1",
+    "company": "Tangram Flex",
+    "title": "Software Engineer 1",
+    "locations": [
+      "Dayton, OH"
+    ],
+    "url": "https://tangramflex.bamboohr.com/careers/157",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797973146,
+    "date_found": 1798405179,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "a914d2b253594dca",
+    "dedup_key": "new grad|mvp one|cmms eam software training consultant",
+    "company": "MVP One",
+    "title": "CMMS/EAM Software & Training Consultant",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "url": "https://cdg.bamboohr.com/careers/94",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797627546,
+    "date_found": 1798405179,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "ca1c427cd1861f65",
+    "dedup_key": "new grad|world class industries|associate software developer",
+    "company": "World Class Industries",
+    "title": "Associate Software Developer",
+    "locations": [
+      "Hiawatha, IA"
+    ],
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4740646",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797627546,
+    "date_found": 1798405179,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "3d8ba2294d6e32e3",
+    "dedup_key": "new grad|keb america|software design engineer on site shakopee mn",
+    "company": "KEB America",
+    "title": "Software Design Engineer - On-Site Shakopee - MN",
+    "locations": [
+      "Shakopee, MN"
+    ],
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736656",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797454746,
+    "date_found": 1798405179,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "f58464cd1848c1ac",
+    "dedup_key": "new grad|we are 626|full stack developer",
+    "company": "We Are 626",
+    "title": "Full Stack Developer",
+    "locations": [
+      "Boca Raton, FL"
+    ],
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2b2a5668-937b-44ec-a477-89cd0fc7bb42&jobId=530798",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797454746,
+    "date_found": 1798405179,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "67ad8bffa3ec149d",
+    "dedup_key": "new grad|st luke s cataract|software developer",
+    "company": "St. Luke's Cataract",
+    "title": "Software Developer",
+    "locations": [
+      "Tarpon Springs, FL"
+    ],
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4733198",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797368346,
+    "date_found": 1798405179,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "35b42417203b862e",
+    "dedup_key": "new grad|grit marketing|developer",
+    "company": "Grit Marketing",
+    "title": "Developer",
+    "locations": [
+      "Lindon, UT"
+    ],
+    "url": "https://ats.rippling.com/grit-marketing/jobs/884e47ee-aa19-46db-96f6-0e269e23eb73",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1794603546,
+    "date_found": 1798405179,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "4a76f23014c2f875",
+    "dedup_key": "new grad|philadelphia corporation for aging|junior software developer",
+    "company": "Philadelphia Corporation for Aging",
+    "title": "Junior Software Developer",
+    "locations": [
+      "Philadelphia, PA"
+    ],
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4594019",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1792270746,
+    "date_found": 1798405179,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "855a2d4ff5054860",
+    "dedup_key": "new grad|avarint|diads novice software engineer",
+    "company": "Avarint",
+    "title": "DIADS Novice Software Engineer",
+    "locations": [
+      "Buffalo, NY"
+    ],
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3460528",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1790629146,
+    "date_found": 1798405179,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "02583705f23b69c6",
+    "dedup_key": "new grad|midtown home improvements|software engineer i full stack",
+    "company": "Midtown Home Improvements",
+    "title": "Software Engineer I - Full Stack",
+    "locations": [
+      "Wentzville, MO"
+    ],
+    "url": "https://midtown-home-improvements.breezy.hr/p/824adfc228b2-software-engineer-i-full-stack",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1790456346,
+    "date_found": 1798405179,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "b8a38e9d0f550ccd",
+    "dedup_key": "new grad|qumulo|software development engineer new grad entry level",
+    "company": "Qumulo",
+    "title": "Software Development Engineer - New Grad / Entry Level",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://jobs.ashbyhq.com/qumulo/e1cebc33-3bfc-4c86-9581-4d558cd5f8cc",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1790110746,
+    "date_found": 1798405179,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "799ff56c47fdbfed",
+    "dedup_key": "new grad|rtc|applications developer",
+    "company": "RTC",
+    "title": "Applications Developer",
+    "locations": [
+      "Rolling Meadows, IL"
+    ],
+    "url": "https://recruiting2.ultipro.com/rtc1000rtcin/JobBoard/f832a80b-714f-4200-9230-9191dddbfdd6/OpportunityDetail?opportunityId=906f6baa-3eee-44a9-95f6-a8be3a8e5e10",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1789851546,
+    "date_found": 1798405179,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "c9176a5a9540092f",
+    "dedup_key": "new grad|specter aerospace|full stack developer i ii",
+    "company": "Specter Aerospace",
+    "title": "Full Stack Developer I/II",
+    "locations": [
+      "Boston, MA"
+    ],
+    "url": "https://specteraerospace.bamboohr.com/careers/152",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1789765146,
+    "date_found": 1798405179,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "ceea674a4039e600",
+    "dedup_key": "new grad|altamira technologies|junior algorithm developer",
+    "company": "Altamira Technologies",
+    "title": "Junior Algorithm Developer",
+    "locations": [
+      "Warrenton, VA +1"
+    ],
+    "url": "https://jobs.jobvite.com/altamiracorps/job/oOgKAfw8",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1788382746,
+    "date_found": 1798405179,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
   },
   {
     "id": "a1b1edbf659aaf95",

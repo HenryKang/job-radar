@@ -1,9 +1,27 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-27 16:37 UTC · 7161 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-27 20:59 UTC · 7179 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-27 | 2026-12-26 | Huntington Ingalls Industries | Software Test Engineer, Associate | Columbia, MD | — | swe | ok | [apply](https://go.vansh.nyc/2bf) |
+| 2026-12-27 | 2026-12-27 | Signed Talent | Founding Software Engineer | New York City, NY | — | swe | unknown | [apply](https://app.dover.io/apply/job/73903e9a-8eb3-4215-98b0-4a27c92f192c/) |
+| 2026-12-27 | 2026-12-27 | Tyler Technologies | Software Engineer | Yarmouth, ME | — | swe | unknown | [apply](https://jobs.jobvite.com/tylertech/job/owuizfwB) |
+| 2026-12-27 | 2026-12-22 | Spring EQ | Software Engineer I | Philadelphia, PA | — | swe | unknown | [apply](https://ats.rippling.com/spring-eq/jobs/8163de90-e32b-41e6-932e-7532a429d250) |
+| 2026-12-27 | 2026-12-22 | Tangram Flex | Software Engineer 1 | Dayton, OH | — | swe | unknown | [apply](https://tangramflex.bamboohr.com/careers/157) |
+| 2026-12-27 | 2026-12-18 | MVP One | CMMS/EAM Software & Training Consultant | Chicago, IL | — | swe | unknown | [apply](https://cdg.bamboohr.com/careers/94) |
+| 2026-12-27 | 2026-12-18 | World Class Industries | Associate Software Developer | Hiawatha, IA | — | swe | unknown | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4740646) |
+| 2026-12-27 | 2026-12-16 | KEB America | Software Design Engineer - On-Site Shakopee - MN | Shakopee, MN | — | swe | unknown | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736656) |
+| 2026-12-27 | 2026-12-16 | We Are 626 | Full Stack Developer | Boca Raton, FL | — | swe | unknown | [apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2b2a5668-937b-44ec-a477-89cd0fc7bb42&jobId=530798) |
+| 2026-12-27 | 2026-12-15 | St. Luke's Cataract | Software Developer | Tarpon Springs, FL | — | swe | ok | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4733198) |
+| 2026-12-27 | 2026-11-13 | Grit Marketing | Developer | Lindon, UT | — | swe | unknown | [apply](https://ats.rippling.com/grit-marketing/jobs/884e47ee-aa19-46db-96f6-0e269e23eb73) |
+| 2026-12-27 | 2026-10-17 | Philadelphia Corporation for Aging | Junior Software Developer | Philadelphia, PA | — | swe | ok | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4594019) |
+| 2026-12-27 | 2026-09-28 | Avarint | DIADS Novice Software Engineer | Buffalo, NY | — | swe | ok | [apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3460528) |
+| 2026-12-27 | 2026-09-26 | Midtown Home Improvements | Software Engineer I - Full Stack | Wentzville, MO | — | swe | unknown | [apply](https://midtown-home-improvements.breezy.hr/p/824adfc228b2-software-engineer-i-full-stack) |
+| 2026-12-27 | 2026-09-22 | Qumulo | Software Development Engineer - New Grad / Entry Level | Seattle, WA | — | swe | unknown | [apply](https://jobs.ashbyhq.com/qumulo/e1cebc33-3bfc-4c86-9581-4d558cd5f8cc) |
+| 2026-12-27 | 2026-09-19 | RTC | Applications Developer | Rolling Meadows, IL | — | swe | unknown | [apply](https://recruiting2.ultipro.com/rtc1000rtcin/JobBoard/f832a80b-714f-4200-9230-9191dddbfdd6/OpportunityDetail?opportunityId=906f6baa-3eee-44a9-95f6-a8be3a8e5e10) |
+| 2026-12-27 | 2026-09-18 | Specter Aerospace | Full Stack Developer I/II | Boston, MA | — | swe | unknown | [apply](https://specteraerospace.bamboohr.com/careers/152) |
+| 2026-12-27 | 2026-09-02 | Altamira Technologies | Junior Algorithm Developer | Warrenton, VA +1 | — | swe | ok | [apply](https://jobs.jobvite.com/altamiracorps/job/oOgKAfw8) |
 | 2026-12-27 | 2026-12-02 | Spotlight | Software Development Intern | Kansas City, MO | Summer | swe | unknown | [apply](https://go.vansh.nyc/2b6) |
 | 2026-12-27 | 2026-12-17 | Leader Bank | AI & Automation Engineer | Arlington, MA | — | swe | unknown | [apply](https://go.vansh.nyc/2b8) |
 | 2026-12-27 | 2026-12-26 | Fishbeck | Data Science and AI/Machine Learning Intern | Grand Rapids, MI | Summer | ml_data | ok | [apply](https://go.vansh.nyc/2aZ) |
@@ -386,21 +404,3 @@ _Last updated: 2026-12-27 16:37 UTC · 7161 live & eligible postings (showing 40
 | 2026-12-17 | 2026-12-17 | EXL | Junior Software Developer | Remote | — | swe | unknown | [apply](https://go.vansh.nyc/23Q) |
 | 2026-12-17 | 2026-12-17 | Triumph Labs | Data Engineer | San Francisco, CA | — | swe | unknown | [apply](https://go.vansh.nyc/23R) |
 | 2026-12-17 | 2026-12-16 | Amazon | Software Dev Engineer II - AMZ10563916 | Nashville, TN | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10631062/apply) |
-| 2026-12-17 | 2026-12-15 | Amazon | Software Dev Engineer II - AMZ004768 | Minneapolis, MN | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10630783/apply) |
-| 2026-12-17 | 2026-12-17 | Anrok | Software Engineer | Remote - San Francisco, CA +2 | — | swe | unknown | [apply](https://jobs.ashbyhq.com/anrok/d0087910-ab06-4ee7-a6c4-47ab9283780d) |
-| 2026-12-17 | 2026-12-17 | Northrop Grumman | Associate Simulation Software Engineer / Simulation Software Engineer | Melbourne, FL +1 | — | swe | unknown | [apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Florida-Melbourne/Associate-Simulation-Software-Engineer---Simulation-Software-Engineer_R10238808) |
-| 2026-12-17 | 2026-12-17 | Red Arch Solutions | Jr. Cloud Software Engineer | Laurel, MD | — | swe | ok | [apply](https://redarchsolutions.applytojob.com/apply/X7PoG03C5V/Jr-Cloud-Software-Engineer) |
-| 2026-12-17 | 2026-12-17 | Wellmark | Software Engineer | Des Moines, IA | — | swe | unknown | [apply](https://jobs.smartrecruiters.com/WellmarkInc/744000167517149-software-engineer?oga=true) |
-| 2026-12-17 | 2026-12-16 | Ace IT Careers | Junior Salesforce Developer | Dallas, TX +4 | — | swe | unknown | [apply](https://apply.workable.com/ace-it-careers-1/j/6BD9358146/) |
-| 2026-12-17 | 2026-12-16 | Medtronic | Software Development Engineer I in Test - SDET- Onsite | Fridley, MN | — | swe | unknown | [apply](https://medtronic.wd1.myworkdayjobs.com/en-US/medtroniccareers/job/Fridley-Minnesota-United-States-of-America/Software-Development-Engineer-I-in-Test--SDET---Onsite_R83967-2) |
-| 2026-12-17 | 2026-12-16 | Medtronic | Software Development Engineer I in Test - SDET- Onsite | Fridley, MN | — | swe | unknown | [apply](https://medtronic.wd1.myworkdayjobs.com/en-US/redeploymentmedtroniccareers/job/Fridley-Minnesota-United-States-of-America/Software-Development-Engineer-I-in-Test--SDET---Onsite_R83967-1) |
-| 2026-12-17 | 2026-12-16 | Republic Services | Full Stack Engineer I | Remote - USA | — | swe | unknown | [apply](https://republic.wd5.myworkdayjobs.com/en-US/republic/job/Remote---USA/Full-Stack-Engineer-I_R-190283) |
-| 2026-12-17 | 2026-12-16 | Wiley | Associate Software Engineer - Build & Release Engineer | Remote - Colorado, USA | — | swe | unknown | [apply](https://wiley.wd1.myworkdayjobs.com/en-US/wiley_careers/job/Remote-CO-USA/Associate-Software-Engineer---Build---Release-Engineer_R2601602) |
-| 2026-12-17 | 2026-12-15 | Robinhood | Software Engineer | Menlo Park, CA | — | swe | ok | [apply](https://boards.greenhouse.io/robinhood/jobs/8477132?t=gh_src=&gh_jid=8477132) |
-| 2026-12-17 | 2026-12-11 | Lockheed Martin | Embedded Cyber Software Eng | Grand Prairie, TX | — | swe | unknown | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478460060) |
-| 2026-12-17 | 2026-12-10 | Robinhood | Software Engineer | Bellevue, WA | — | swe | ok | [apply](https://boards.greenhouse.io/robinhood/jobs/8469242?t=gh_src=&gh_jid=8469242) |
-| 2026-12-17 | 2026-12-10 | Robinhood | Software Engineer | Menlo Park, CA | — | swe | unknown | [apply](https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139) |
-| 2026-12-17 | 2026-12-08 | Horace Mann | Software Engineer I | Remote - Springfield, IL | — | swe | unknown | [apply](https://job-boards.greenhouse.io/horacemannservicecorporation/jobs/6278465004) |
-| 2026-12-17 | 2026-11-04 | Medpace | Junior Software Engineer | Cincinnati, OH | — | swe | unknown | [apply](https://uscareers-medpace.icims.com/jobs/12385/job) |
-| 2026-12-17 | 2026-11-04 | Medpace | Software QA Test Engineer/ ETL Tester | Cincinnati, OH | — | swe | unknown | [apply](https://uscareers-medpace.icims.com/jobs/12953/job) |
-| 2026-12-17 | 2026-10-09 | Arrow Child & Family Ministries | Family Home Developer | San Antonio, TX | — | swe | unknown | [apply](https://careers-arrow.icims.com/jobs/3701/job) |

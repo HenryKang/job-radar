@@ -1,9 +1,11 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-27 02:31 UTC · 7159 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-27 09:25 UTC · 7161 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-27 | 2026-12-02 | Spotlight | Software Development Intern | Kansas City, MO | Summer | swe | unknown | [apply](https://go.vansh.nyc/2b6) |
+| 2026-12-27 | 2026-12-17 | Leader Bank | AI & Automation Engineer | Arlington, MA | — | swe | unknown | [apply](https://go.vansh.nyc/2b8) |
 | 2026-12-27 | 2026-12-26 | Fishbeck | Data Science and AI/Machine Learning Intern | Grand Rapids, MI | Summer | ml_data | ok | [apply](https://go.vansh.nyc/2aZ) |
 | 2026-12-27 | 2026-12-26 | Advanced Assembly Products | AI & Automation Engineer Intern | Van Buren Twp, MI | Summer | swe | unknown | [apply](https://go.vansh.nyc/2b0) |
 | 2026-12-27 | 2026-12-26 | ACS Technologies | Software Engineer Intern | Florence, SC, Greenville, SC | Summer | swe | unknown | [apply](https://go.vansh.nyc/2b1) |
@@ -402,5 +404,3 @@ _Last updated: 2026-12-27 02:31 UTC · 7159 live & eligible postings (showing 40
 | 2026-12-17 | 2026-11-04 | Medpace | Junior Software Engineer | Cincinnati, OH | — | swe | unknown | [apply](https://uscareers-medpace.icims.com/jobs/12385/job) |
 | 2026-12-17 | 2026-11-04 | Medpace | Software QA Test Engineer/ ETL Tester | Cincinnati, OH | — | swe | unknown | [apply](https://uscareers-medpace.icims.com/jobs/12953/job) |
 | 2026-12-17 | 2026-10-09 | Arrow Child & Family Ministries | Family Home Developer | San Antonio, TX | — | swe | unknown | [apply](https://careers-arrow.icims.com/jobs/3701/job) |
-| 2026-12-17 | 2026-11-26 | Arcfield | Software Engineer I | Rome, NY | — | swe | unknown | [apply](https://careers-arcfield1.icims.com/jobs/8780/job) |
-| 2026-12-17 | 2026-12-07 | Smartsheet | Software Engineering Intern, Table Team | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Ue) |

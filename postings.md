@@ -1,9 +1,14 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-26 23:01 UTC · 7154 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-27 02:31 UTC · 7159 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-27 | 2026-12-26 | Fishbeck | Data Science and AI/Machine Learning Intern | Grand Rapids, MI | Summer | ml_data | ok | [apply](https://go.vansh.nyc/2aZ) |
+| 2026-12-27 | 2026-12-26 | Advanced Assembly Products | AI & Automation Engineer Intern | Van Buren Twp, MI | Summer | swe | unknown | [apply](https://go.vansh.nyc/2b0) |
+| 2026-12-27 | 2026-12-26 | ACS Technologies | Software Engineer Intern | Florence, SC, Greenville, SC | Summer | swe | unknown | [apply](https://go.vansh.nyc/2b1) |
+| 2026-12-27 | 2026-12-25 | Ventrilo.ai | Software Engineer Intern | Palo Alto, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/2b2) |
+| 2026-12-27 | 2026-12-27 | OpenBots | Junior AI Engineer | Sunrise, FL | — | swe | ok | [apply](https://go.vansh.nyc/2b4) |
 | 2026-12-26 | 2026-12-17 | Selective Insurance | IT Data Engineering Intern | Charlotte, NC | Summer | swe | unknown | [apply](https://go.vansh.nyc/2aR) |
 | 2026-12-26 | 2026-12-18 | Publishers Circulation Fulfillment | Software Development Intern, IT | Remote, United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/2aU) |
 | 2026-12-26 | 2026-12-21 | Sargent & Lundy | Software Engineer Intern | Chicago, IL | Summer | swe | unknown | [apply](https://go.vansh.nyc/2aV) |
@@ -399,8 +404,3 @@ _Last updated: 2026-12-26 23:01 UTC · 7154 live & eligible postings (showing 40
 | 2026-12-17 | 2026-10-09 | Arrow Child & Family Ministries | Family Home Developer | San Antonio, TX | — | swe | unknown | [apply](https://careers-arrow.icims.com/jobs/3701/job) |
 | 2026-12-17 | 2026-11-26 | Arcfield | Software Engineer I | Rome, NY | — | swe | unknown | [apply](https://careers-arcfield1.icims.com/jobs/8780/job) |
 | 2026-12-17 | 2026-12-07 | Smartsheet | Software Engineering Intern, Table Team | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Ue) |
-| 2026-12-17 | 2026-12-08 | Smartsheet | Software Engineering Intern, Vsactual | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1UF) |
-| 2026-12-17 | 2026-12-08 | Smartsheet | Software Engineering Intern, Knowledge Graph | Bellevue, WA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1V5) |
-| 2026-12-17 | 2026-12-09 | Smartsheet | Software Engineering Intern, Agent Engineering | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Wc) |
-| 2026-12-17 | 2026-12-10 | Smartsheet | Software Engineering Intern, Resource Management Team | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1X9) |
-| 2026-12-17 | 2026-12-11 | Smartsheet | Software Engineering Intern, AI Experience Team | Bellevue, WA | Summer | swe | ok | [apply](https://go.vansh.nyc/1Ym) |

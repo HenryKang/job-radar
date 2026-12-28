@@ -1,9 +1,13 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-28 00:59 UTC · 7181 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-28 08:00 UTC · 7185 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-28 | 2026-12-26 | MiTek | Software Engineering Intern, Production | Chesterfield, MO | Summer | swe | unknown | [apply](https://go.vansh.nyc/2bj) |
+| 2026-12-28 | 2026-12-26 | Meijer | Data Science Intern | Grand Rapids, MI | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/2bk) |
+| 2026-12-28 | 2026-12-26 | Great American Insurance Group | New Grad 2027: Associate Data Scientist | Richfield, OH | — | ml_data | unknown | [apply](https://go.vansh.nyc/2bl) |
+| 2026-12-28 | 2026-12-24 | Manufacturers and Traders Trust | New Grad 2027: Technology Development Program, Cloud Platform Engineering | Buffalo, NY | — | swe | unknown | [apply](https://go.vansh.nyc/2bm) |
 | 2026-12-28 | 2026-12-26 | MiTek | Data Scientist Intern | Earth City, MO | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/2bg) |
 | 2026-12-28 | 2026-12-26 | MiTek | Software Engineering Intern, Structure | Greenwood Village, CO | Summer | swe | unknown | [apply](https://go.vansh.nyc/2bi) |
 | 2026-12-27 | 2026-12-26 | Huntington Ingalls Industries | Software Test Engineer, Associate | Columbia, MD | — | swe | ok | [apply](https://go.vansh.nyc/2bf) |
@@ -400,7 +404,3 @@ _Last updated: 2026-12-28 00:59 UTC · 7181 live & eligible postings (showing 40
 | 2026-12-17 | 2026-12-16 | Antunes | Firmware Engineering Intern | Carol Stream, IL | Summer | swe | unknown | [apply](https://go.vansh.nyc/23K) |
 | 2026-12-17 | 2026-12-16 | Taleo Social Sourcing | Software Development Intern | Omaha, NE | Summer | swe | ok | [apply](https://go.vansh.nyc/23L) |
 | 2026-12-17 | 2026-12-17 | Planet | Radiometry Software Engineering Intern, Calibration & Validation | San Francisco, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/23M) |
-| 2026-12-17 | 2026-12-17 | Monolithic Power Systems, Inc. | iOS / iPadOS Engineering Intern | San Jose, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/23N) |
-| 2026-12-17 | 2026-12-17 | Planet | Geometric Software Engineer Intern | San Francisco, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/23O) |
-| 2026-12-17 | 2026-12-17 | Symbotic | New Grad: Software Engineer, Integrated Testing | Wilmington, MA | — | swe | unknown | [apply](https://go.vansh.nyc/23D) |
-| 2026-12-17 | 2026-12-17 | EXL | Junior Software Developer | Remote | — | swe | unknown | [apply](https://go.vansh.nyc/23Q) |

@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1798419554,
+    "date_found": 1798444842,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1798419554,
+    "date_found": 1798444842,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1798419554,
+    "date_found": 1798444842,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -74,10 +74,90 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1798419554,
+    "date_found": 1798444842,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "b43eab21e0e768d1",
+    "dedup_key": "intern|mitek|software engineering intern production",
+    "company": "MiTek",
+    "title": "Software Engineering Intern, Production",
+    "locations": [
+      "Chesterfield, MO"
+    ],
+    "url": "https://go.vansh.nyc/2bj",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798304959,
+    "date_found": 1798444842,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "dff2d3b6efd20d7a",
+    "dedup_key": "intern|meijer|data science intern",
+    "company": "Meijer",
+    "title": "Data Science Intern",
+    "locations": [
+      "Grand Rapids, MI"
+    ],
+    "url": "https://go.vansh.nyc/2bk",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "ml_data",
+    "sponsorship": "Other",
+    "date_posted": 1798319468,
+    "date_found": 1798444842,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "bbebc0c5ebfd3409",
+    "dedup_key": "new grad|great american insurance group|new grad 2027 associate data scientist",
+    "company": "Great American Insurance Group",
+    "title": "New Grad 2027: Associate Data Scientist",
+    "locations": [
+      "Richfield, OH"
+    ],
+    "url": "https://go.vansh.nyc/2bl",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "ml_data",
+    "sponsorship": "Does Not Offer Sponsorship",
+    "date_posted": 1798243200,
+    "date_found": 1798444842,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "e59a5bef52a47e69",
+    "dedup_key": "new grad|manufacturers and traders trust|new grad 2027 technology development program cloud platform engineering",
+    "company": "Manufacturers and Traders Trust",
+    "title": "New Grad 2027: Technology Development Program, Cloud Platform Engineering",
+    "locations": [
+      "Buffalo, NY"
+    ],
+    "url": "https://go.vansh.nyc/2bm",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798077658,
+    "date_found": 1798444842,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
   },
   {
     "id": "1a16048eb0cf86b3",

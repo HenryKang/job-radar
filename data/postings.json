@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1798405179,
+    "date_found": 1798419554,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1798405179,
+    "date_found": 1798419554,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1798405179,
+    "date_found": 1798419554,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -74,10 +74,50 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1798405179,
+    "date_found": 1798419554,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "1a16048eb0cf86b3",
+    "dedup_key": "intern|mitek|data scientist intern",
+    "company": "MiTek",
+    "title": "Data Scientist Intern",
+    "locations": [
+      "Earth City, MO"
+    ],
+    "url": "https://go.vansh.nyc/2bg",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "ml_data",
+    "sponsorship": "Other",
+    "date_posted": 1798304959,
+    "date_found": 1798419554,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "072ce6ffeb55c5cd",
+    "dedup_key": "intern|mitek|software engineering intern structure",
+    "company": "MiTek",
+    "title": "Software Engineering Intern, Structure",
+    "locations": [
+      "Greenwood Village, CO"
+    ],
+    "url": "https://go.vansh.nyc/2bi",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798304959,
+    "date_found": 1798419554,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
   },
   {
     "id": "b4a4aca2f38ea09b",

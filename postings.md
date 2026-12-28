@@ -1,9 +1,11 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-27 20:59 UTC · 7179 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-28 00:59 UTC · 7181 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-28 | 2026-12-26 | MiTek | Data Scientist Intern | Earth City, MO | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/2bg) |
+| 2026-12-28 | 2026-12-26 | MiTek | Software Engineering Intern, Structure | Greenwood Village, CO | Summer | swe | unknown | [apply](https://go.vansh.nyc/2bi) |
 | 2026-12-27 | 2026-12-26 | Huntington Ingalls Industries | Software Test Engineer, Associate | Columbia, MD | — | swe | ok | [apply](https://go.vansh.nyc/2bf) |
 | 2026-12-27 | 2026-12-27 | Signed Talent | Founding Software Engineer | New York City, NY | — | swe | unknown | [apply](https://app.dover.io/apply/job/73903e9a-8eb3-4215-98b0-4a27c92f192c/) |
 | 2026-12-27 | 2026-12-27 | Tyler Technologies | Software Engineer | Yarmouth, ME | — | swe | unknown | [apply](https://jobs.jobvite.com/tylertech/job/owuizfwB) |
@@ -402,5 +404,3 @@ _Last updated: 2026-12-27 20:59 UTC · 7179 live & eligible postings (showing 40
 | 2026-12-17 | 2026-12-17 | Planet | Geometric Software Engineer Intern | San Francisco, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/23O) |
 | 2026-12-17 | 2026-12-17 | Symbotic | New Grad: Software Engineer, Integrated Testing | Wilmington, MA | — | swe | unknown | [apply](https://go.vansh.nyc/23D) |
 | 2026-12-17 | 2026-12-17 | EXL | Junior Software Developer | Remote | — | swe | unknown | [apply](https://go.vansh.nyc/23Q) |
-| 2026-12-17 | 2026-12-17 | Triumph Labs | Data Engineer | San Francisco, CA | — | swe | unknown | [apply](https://go.vansh.nyc/23R) |
-| 2026-12-17 | 2026-12-16 | Amazon | Software Dev Engineer II - AMZ10563916 | Nashville, TN | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10631062/apply) |

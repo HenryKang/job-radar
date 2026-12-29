@@ -1,9 +1,10 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-29 02:21 UTC · 7222 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-29 09:59 UTC · 7223 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-29 | 2026-12-29 | Treatspace | Associate Full-Stack Product Engineer | Pittsburgh, PA | — | swe | unknown | [apply](https://go.vansh.nyc/2cl) |
 | 2026-12-29 | 2026-12-28 | RWE | AI Engineer Intern | Austin, TX, Chicago, IL | Summer | swe | ok | [apply](https://go.vansh.nyc/2bw) |
 | 2026-12-29 | 2026-12-28 | MTSI | Software Development Intern | St. Louis, MO | Summer | swe | ok | [apply](https://go.vansh.nyc/2by) |
 | 2026-12-29 | 2026-12-28 | Port Authority NY NJ | Technology & Data Analytics Intern | New York, NY | Summer | swe | unknown | [apply](https://go.vansh.nyc/2bz) |
@@ -403,4 +404,3 @@ _Last updated: 2026-12-29 02:21 UTC · 7222 live & eligible postings (showing 40
 | 2026-12-18 | 2026-12-17 | Morningstar | AI Associate Software Engineer - Central Tech AI - Partner Link | Chicago, IL | — | swe | unknown | [apply](https://morningstar.wd5.myworkdayjobs.com/en-US/confidential/job/Chicago/Associate-Software-Engineer--Central-Tech-AI----Partner-Link_REQ-059109) |
 | 2026-12-18 | 2026-12-17 | Morningstar | Morningstar Development Program - MDP: Associate Software Engineer - Central Tech AI | Chicago, IL | — | swe | unknown | [apply](https://morningstar.wd5.myworkdayjobs.com/en-US/morningstar/job/Chicago/Associate-Software-Engineer--Central-Tech-AI-_REQ-059108) |
 | 2026-12-18 | 2026-12-17 | Thomson Reuters | Software Engineer I | Eagan, MN | — | swe | unknown | [apply](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/private_external_career_site/job/United-States-of-America-Eagan-Minnesota/Software-Engineer-I_JREQ206679) |
-| 2026-12-18 | 2026-12-18 | Virtu Financial | Internship – Site Reliability Engineer | New York | — | swe | unknown | [apply](https://job-boards.greenhouse.io/virtu/jobs/6440066002) |

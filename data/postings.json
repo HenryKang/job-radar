@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1798484236,
+    "date_found": 1798510900,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1798484236,
+    "date_found": 1798510900,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1798484236,
+    "date_found": 1798510900,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -74,10 +74,712 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1798484236,
+    "date_found": 1798510900,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "a08e18359735e704",
+    "dedup_key": "intern|rwe|ai engineer intern",
+    "company": "RWE",
+    "title": "AI Engineer Intern",
+    "locations": [
+      "Austin, TX",
+      "Chicago, IL"
+    ],
+    "url": "https://go.vansh.nyc/2bw",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798484667,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "09dafbe49f5e5d37",
+    "dedup_key": "intern|mtsi|software development intern",
+    "company": "MTSI",
+    "title": "Software Development Intern",
+    "locations": [
+      "St. Louis, MO"
+    ],
+    "url": "https://go.vansh.nyc/2by",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798485042,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "26867226f53402f7",
+    "dedup_key": "intern|port authority ny nj|technology data analytics intern",
+    "company": "Port Authority NY NJ",
+    "title": "Technology & Data Analytics Intern",
+    "locations": [
+      "New York, NY"
+    ],
+    "url": "https://go.vansh.nyc/2bz",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798485639,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "208c78b9548ea86f",
+    "dedup_key": "intern|leonardo drs|embedded software engineer intern",
+    "company": "Leonardo DRS",
+    "title": "Embedded Software Engineer Intern",
+    "locations": [
+      "Goleta, CA"
+    ],
+    "url": "https://go.vansh.nyc/2bA",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798485653,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "b335fe76bd304b5f",
+    "dedup_key": "intern|gallo|geospatial data science intern",
+    "company": "Gallo",
+    "title": "Geospatial Data Science Intern",
+    "locations": [
+      "Modesto, CA"
+    ],
+    "url": "https://go.vansh.nyc/2bE",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "ml_data",
+    "sponsorship": "Other",
+    "date_posted": 1798486420,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "c1f758572be41cf9",
+    "dedup_key": "intern|maximus|software engineer intern digital solutions",
+    "company": "Maximus",
+    "title": "Software Engineer Intern, Digital Solutions",
+    "locations": [
+      "Princeton, NJ"
+    ],
+    "url": "https://go.vansh.nyc/2bK",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798487096,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "d70e01382ab6f971",
+    "dedup_key": "intern|doosan|embedded software engineer intern",
+    "company": "Doosan",
+    "title": "Embedded Software Engineer Intern",
+    "locations": [
+      "Bismarck, ND",
+      "Fargo, ND"
+    ],
+    "url": "https://go.vansh.nyc/2bL",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798487110,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "d0c708aaa78dd5ad",
+    "dedup_key": "intern|miller industries llc|software development intern",
+    "company": "Miller Industries, LLC",
+    "title": "Software Development Intern",
+    "locations": [
+      "Fenton, MI"
+    ],
+    "url": "https://go.vansh.nyc/2bM",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798487178,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "d5a4b6143aeb7823",
+    "dedup_key": "intern|ariensco|data scientist intern",
+    "company": "AriensCo",
+    "title": "Data Scientist Intern",
+    "locations": [
+      "United States"
+    ],
+    "url": "https://go.vansh.nyc/2bR",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "ml_data",
+    "sponsorship": "Other",
+    "date_posted": 1798416000,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "ce731db066e660f8",
+    "dedup_key": "intern|coxhealth|it software engineer intern",
+    "company": "CoxHealth",
+    "title": "IT Software Engineer Intern",
+    "locations": [
+      "Springfield, MO"
+    ],
+    "url": "https://go.vansh.nyc/2bS",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798416000,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "ce4cd35b583e7b72",
+    "dedup_key": "intern|cypherpunk|software engineer intern",
+    "company": "Cypherpunk",
+    "title": "Software Engineer Intern",
+    "locations": [
+      "New York, NY"
+    ],
+    "url": "https://go.vansh.nyc/2bW",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796860800,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "b075a138c2f7bac5",
+    "dedup_key": "intern|lennar|data engineering intern",
+    "company": "Lennar",
+    "title": "Data Engineering Intern",
+    "locations": [
+      "Miami, FL"
+    ],
+    "url": "https://go.vansh.nyc/2c2",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Does Not Offer Sponsorship",
+    "date_posted": 1798304959,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "c7cfb5a463637d35",
+    "dedup_key": "intern|midland scientific|agentic ai developer intern",
+    "company": "Midland Scientific",
+    "title": "Agentic AI Developer Intern",
+    "locations": [
+      "LaVista, NE"
+    ],
+    "url": "https://go.vansh.nyc/2c3",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798416000,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "94c2e8b04f285f97",
+    "dedup_key": "intern|codal|full stack software engineer intern",
+    "company": "Codal",
+    "title": "Full Stack Software Engineer Intern",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "url": "https://go.vansh.nyc/2c4",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798416000,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "3192fb38d4da8eb6",
+    "dedup_key": "intern|lennar|ai engineering intern",
+    "company": "Lennar",
+    "title": "AI Engineering Intern",
+    "locations": [
+      "Irving, TX"
+    ],
+    "url": "https://go.vansh.nyc/2c5",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Does Not Offer Sponsorship",
+    "date_posted": 1798304959,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "1149fd0204e3ca5c",
+    "dedup_key": "intern|lennar|security engineer intern",
+    "company": "Lennar",
+    "title": "Security Engineer Intern",
+    "locations": [
+      "Irving, TX"
+    ],
+    "url": "https://go.vansh.nyc/2c6",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Does Not Offer Sponsorship",
+    "date_posted": 1798304959,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "7876aec8400035ad",
+    "dedup_key": "intern|tyler technologies|devops engineer intern",
+    "company": "Tyler Technologies",
+    "title": "DevOps Engineer Intern",
+    "locations": [
+      "Plano, TX"
+    ],
+    "url": "https://go.vansh.nyc/2c7",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798397418,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "33250f764c02c5a4",
+    "dedup_key": "intern|murata americas|test engineering software development intern",
+    "company": "Murata Americas",
+    "title": "Test Engineering Software Development Intern",
+    "locations": [
+      "Nashua, NH"
+    ],
+    "url": "https://go.vansh.nyc/2cb",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798488938,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "0dd10c94273f02d1",
+    "dedup_key": "intern|bitdeer|research engineer intern model efficiency",
+    "company": "Bitdeer",
+    "title": "Research Engineer Intern, Model Efficiency",
+    "locations": [
+      "Austin, TX"
+    ],
+    "url": "https://go.vansh.nyc/2cd",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798508209,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "bb71fa0a430f966f",
+    "dedup_key": "intern|cologix|software development intern data center ai",
+    "company": "Cologix",
+    "title": "Software Development Intern, Data Center AI",
+    "locations": [
+      "Columbus, OH"
+    ],
+    "url": "https://go.vansh.nyc/2ce",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798508280,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "9cfd0b0e807bff03",
+    "dedup_key": "intern|redwire|software engineer intern",
+    "company": "Redwire",
+    "title": "Software Engineer Intern",
+    "locations": [
+      "Centennial, CO"
+    ],
+    "url": "https://go.vansh.nyc/2ch",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798508764,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "700bfa26a67b6e0e",
+    "dedup_key": "intern|paylocity|implementation software engineer intern",
+    "company": "Paylocity",
+    "title": "Implementation Software Engineer Intern",
+    "locations": [
+      "Pittsford, NY"
+    ],
+    "url": "https://go.vansh.nyc/2ci",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797659851,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "228245b6ebc7448a",
+    "dedup_key": "intern|paylocity|implementation software engineer intern",
+    "company": "Paylocity",
+    "title": "Implementation Software Engineer Intern",
+    "locations": [
+      "Schaumburg, IL"
+    ],
+    "url": "https://go.vansh.nyc/2cj",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1797902474,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "4a007be470a8b3bc",
+    "dedup_key": "intern|oshkosh|digital technology intern application development",
+    "company": "Oshkosh",
+    "title": "Digital Technology Intern, Application Development",
+    "locations": [
+      "Roy, UT"
+    ],
+    "url": "https://go.vansh.nyc/2ck",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798510096,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "b8e446af67262407",
+    "dedup_key": "new grad|infineon technologies|digital design engineer",
+    "company": "Infineon Technologies",
+    "title": "Digital Design Engineer",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "url": "https://go.vansh.nyc/2bP",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798487265,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "8b0072f480f7390e",
+    "dedup_key": "new grad|fiery|software engineer",
+    "company": "Fiery",
+    "title": "Software Engineer",
+    "locations": [
+      "Fremont, CA"
+    ],
+    "url": "https://go.vansh.nyc/2bX",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798488732,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "4fe72bc28eefa8d6",
+    "dedup_key": "new grad|fiery|software engineer color rip imaging",
+    "company": "Fiery",
+    "title": "Software Engineer, Color, RIP & Imaging",
+    "locations": [
+      "Fremont, CA"
+    ],
+    "url": "https://go.vansh.nyc/2bY",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798488732,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "695fac8e1849b7d9",
+    "dedup_key": "new grad|symbotic|new grad software engineer platform",
+    "company": "Symbotic",
+    "title": "New Grad: Software Engineer, Platform",
+    "locations": [
+      "Wilmington, MA"
+    ],
+    "url": "https://go.vansh.nyc/2c1",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798416000,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "c4a02f9b1961a77d",
+    "dedup_key": "new grad|united airlines|junior full stack developer",
+    "company": "United Airlines",
+    "title": "Junior Full Stack Developer",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "url": "https://go.vansh.nyc/2c9",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Does Not Offer Sponsorship",
+    "date_posted": 1798416000,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "a0a4c42eb61287c1",
+    "dedup_key": "new grad|elevance health|software engineer",
+    "company": "Elevance Health",
+    "title": "Software Engineer",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "url": "https://elevancehealth.wd1.myworkdayjobs.com/en-US/ant/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Software-Engineer_JR213466",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797387650,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "0847fb4804f56b4f",
+    "dedup_key": "new grad|experian|software engineer net",
+    "company": "Experian",
+    "title": "Software Engineer - .NET",
+    "locations": [
+      "Schaumburg, IL"
+    ],
+    "url": "https://jobs.smartrecruiters.com/Experian/744000166327819-software-engineer-net?oga=true",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796955650,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "b941d65cb270b3f4",
+    "dedup_key": "new grad|pwc|tax innovation software engineering experienced associate",
+    "company": "PwC",
+    "title": "Tax Innovation - Software Engineering - Experienced Associate",
+    "locations": [
+      "New York City, NY +3"
+    ],
+    "url": "https://pwc.wd3.myworkdayjobs.com/en-US/us_experienced_careers/job/NY-New-York/Tax-Innovation---Software-Engineering---Experienced-Associate_774467WD",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1794882050,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "05b9eaaa4ce8979e",
+    "dedup_key": "new grad|pwc|forward deployed software engineer palantir foundry experienced associate",
+    "company": "PwC",
+    "title": "Forward Deployed Software Engineer-Palantir Foundry-Experienced Associate",
+    "locations": [
+      "Chicago, IL +58"
+    ],
+    "url": "https://pwc.wd3.myworkdayjobs.com/en-US/us_experienced_careers/job/IL-Chicago/Forward-Deployed-Software-Engineer-Palantir-Foundry-Experienced-Associate_763755WD",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1792722050,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "d7282706e5fd299c",
+    "dedup_key": "new grad|technology service corporation|software engineer c c java",
+    "company": "Technology Service Corporation",
+    "title": "Software Engineer - C/C++/Java",
+    "locations": [
+      "Stafford, VA"
+    ],
+    "url": "https://tsc.wd12.myworkdayjobs.com/en-US/tsc-careers/job/Stafford-VA---Midway-Research-Center/Software-Engineer--C-C---Java-_JR2797",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1789611650,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "29573913bcfb2336",
+    "dedup_key": "new grad|technology service corporation|software engineer",
+    "company": "Technology Service Corporation",
+    "title": "Software Engineer",
+    "locations": [
+      "Stafford, VA"
+    ],
+    "url": "https://tsc.wd12.myworkdayjobs.com/en-US/tsc-careers/job/Stafford-VA---Midway-Research-Center/Software-Engineer_JR2798-1",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1789611650,
+    "date_found": 1798510900,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
   },
   {
     "id": "a5ff4f8f454b2c60",

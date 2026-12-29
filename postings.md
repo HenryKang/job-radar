@@ -1,9 +1,15 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-29 09:59 UTC · 7223 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-29 17:56 UTC · 7229 live & eligible postings (showing 400); 184 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-29 | 2026-12-29 | Magma Space | Embedded Software Engineering Intern | Washington, DC | Summer | swe | unknown | [apply](https://go.vansh.nyc/2co) |
+| 2026-12-29 | 2026-12-29 | Jack Henry | AI Platform Support Engineer Intern | Allen, TX, Springfield, MO | Summer | swe | unknown | [apply](https://go.vansh.nyc/2cp) |
+| 2026-12-29 | 2026-12-29 | Woven by Toyota | Software Engineer Intern, Tooling | Ann Arbor, MI | Summer | swe | ok | [apply](https://go.vansh.nyc/2cq) |
+| 2026-12-29 | 2026-12-29 | Woven by Toyota | Software Engineer Intern, Embedded | Palo Alto, CA, Ann Arbor, MI | Summer | swe | ok | [apply](https://go.vansh.nyc/2cr) |
+| 2026-12-29 | 2026-12-29 | GlobalFoundries | Design Engineer Intern, CPU IP Engineering | Santa Clara, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/2cv) |
+| 2026-12-29 | 2026-12-29 | State of North Carolina | Cloud System Engineer | Wake County, NC | — | swe | unknown | [apply](https://go.vansh.nyc/2cu) |
 | 2026-12-29 | 2026-12-29 | Treatspace | Associate Full-Stack Product Engineer | Pittsburgh, PA | — | swe | unknown | [apply](https://go.vansh.nyc/2cl) |
 | 2026-12-29 | 2026-12-28 | RWE | AI Engineer Intern | Austin, TX, Chicago, IL | Summer | swe | ok | [apply](https://go.vansh.nyc/2bw) |
 | 2026-12-29 | 2026-12-28 | MTSI | Software Development Intern | St. Louis, MO | Summer | swe | ok | [apply](https://go.vansh.nyc/2by) |
@@ -398,9 +404,3 @@ _Last updated: 2026-12-29 09:59 UTC · 7223 live & eligible postings (showing 40
 | 2026-12-18 | 2026-12-17 | GE Vernova | GE Vernova Nuclear Instrumentation & Controls Embedded Software Engineer | Wilmington, NC | — | swe | unknown | [apply](https://gevernova.wd5.myworkdayjobs.com/en-US/only_confidential_executive_recruiting/job/Wilmington-NC-USA/GE-Vernova-Nuclear-Instrumentation---Controls-Embedded-Software-Engineer_R5060989-1) |
 | 2026-12-18 | 2026-12-17 | GE Vernova | GE Vernova Nuclear Instrumentation & Controls Embedded Software Engineer | Wilmington, NC | — | swe | unknown | [apply](https://gevernova.wd5.myworkdayjobs.com/en-US/vernova_externalsite/job/Wilmington-NC-USA/GE-Vernova-Nuclear-Instrumentation---Controls-Embedded-Software-Engineer_R5060989-2) |
 | 2026-12-18 | 2026-12-17 | Hewlett Packard Enterprise | Software Engineer 2 | Sunnyvale, CA | — | swe | unknown | [apply](https://hpe.wd5.myworkdayjobs.com/en-US/wfmathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-2_1220070-1) |
-| 2026-12-18 | 2026-12-17 | Hewlett Packard Enterprise | Software Engineer 2 | Sunnyvale, CA | — | swe | unknown | [apply](https://hpe.wd5.myworkdayjobs.com/en-US/acjobsite/job/Sunnyvale-California-United-States-of-America/Software-Engineer-2_1220070) |
-| 2026-12-18 | 2026-12-17 | Hewlett Packard Enterprise | Software Engineer 2 | Sunnyvale, CA | — | swe | unknown | [apply](https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-2_1220070-2) |
-| 2026-12-18 | 2026-12-17 | Lockheed Martin | Software Engineer Associate- Early Career | Owego, NY | — | swe | unknown | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478597866) |
-| 2026-12-18 | 2026-12-17 | Morningstar | AI Associate Software Engineer - Central Tech AI - Partner Link | Chicago, IL | — | swe | unknown | [apply](https://morningstar.wd5.myworkdayjobs.com/en-US/confidential/job/Chicago/Associate-Software-Engineer--Central-Tech-AI----Partner-Link_REQ-059109) |
-| 2026-12-18 | 2026-12-17 | Morningstar | Morningstar Development Program - MDP: Associate Software Engineer - Central Tech AI | Chicago, IL | — | swe | unknown | [apply](https://morningstar.wd5.myworkdayjobs.com/en-US/morningstar/job/Chicago/Associate-Software-Engineer--Central-Tech-AI-_REQ-059108) |
-| 2026-12-18 | 2026-12-17 | Thomson Reuters | Software Engineer I | Eagan, MN | — | swe | unknown | [apply](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/private_external_career_site/job/United-States-of-America-Eagan-Minnesota/Software-Engineer-I_JREQ206679) |

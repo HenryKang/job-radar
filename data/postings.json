@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1798538390,
+    "date_found": 1798566977,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1798538390,
+    "date_found": 1798566977,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1798538390,
+    "date_found": 1798566977,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -74,10 +74,152 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1794245027,
-    "date_found": 1798538390,
+    "date_found": 1798566977,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "f2f2d50ca49e2949",
+    "dedup_key": "intern|magma space|embedded software engineering intern",
+    "company": "Magma Space",
+    "title": "Embedded Software Engineering Intern",
+    "locations": [
+      "Washington, DC"
+    ],
+    "url": "https://go.vansh.nyc/2co",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798549647,
+    "date_found": 1798566977,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "354a7791a3ab91a9",
+    "dedup_key": "intern|jack henry|ai platform support engineer intern",
+    "company": "Jack Henry",
+    "title": "AI Platform Support Engineer Intern",
+    "locations": [
+      "Allen, TX",
+      "Springfield, MO"
+    ],
+    "url": "https://go.vansh.nyc/2cp",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798559165,
+    "date_found": 1798566977,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "2aeaeb46a43aca8b",
+    "dedup_key": "intern|woven by toyota|software engineer intern tooling",
+    "company": "Woven by Toyota",
+    "title": "Software Engineer Intern, Tooling",
+    "locations": [
+      "Ann Arbor, MI"
+    ],
+    "url": "https://go.vansh.nyc/2cq",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798559608,
+    "date_found": 1798566977,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "97684f10027d0dc8",
+    "dedup_key": "intern|woven by toyota|software engineer intern embedded",
+    "company": "Woven by Toyota",
+    "title": "Software Engineer Intern, Embedded",
+    "locations": [
+      "Palo Alto, CA",
+      "Ann Arbor, MI"
+    ],
+    "url": "https://go.vansh.nyc/2cr",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798559609,
+    "date_found": 1798566977,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "ea2231415eb4f2cd",
+    "dedup_key": "intern|globalfoundries|design engineer intern cpu ip engineering",
+    "company": "GlobalFoundries",
+    "title": "Design Engineer Intern, CPU IP Engineering",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "url": "https://go.vansh.nyc/2cv",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798502400,
+    "date_found": 1798566977,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "440c982e06537b11",
+    "dedup_key": "new grad|state of north carolina|cloud system engineer",
+    "company": "State of North Carolina",
+    "title": "Cloud System Engineer",
+    "locations": [
+      "Wake County, NC"
+    ],
+    "url": "https://go.vansh.nyc/2cu",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798564383,
+    "date_found": 1798566977,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "cb83830108aecf31",
+    "dedup_key": "intern|engineers gate|quantitative researcher intern",
+    "company": "Engineers Gate",
+    "title": "Quantitative Researcher Intern",
+    "locations": [
+      "New York"
+    ],
+    "url": "https://job-boards.greenhouse.io/engineersgate/jobs/8521152",
+    "season": "",
+    "source": "ats:greenhouse:engineersgate",
+    "role_type": "intern",
+    "category": "quant",
+    "sponsorship": "",
+    "date_posted": 1798564285,
+    "date_found": 1798566977,
+    "alive": true,
+    "eligibility": "phd_only",
+    "elig_reason": "greenhouse api: phd signal (ph.d. in )"
   },
   {
     "id": "73686b168a490faf",

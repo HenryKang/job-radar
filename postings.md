@@ -1,9 +1,14 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-29 23:30 UTC · 7269 live & eligible postings (showing 400); 184 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-30 03:44 UTC · 7274 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-30 | 2026-11-09 | National Grid | Data, Analytics & Technology Intern | Waltham, MA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Qu) |
+| 2026-12-30 | 2026-12-29 | Precision Strip | Software Developer Intern | Minster, OH | Summer | swe | unknown | [apply](https://go.vansh.nyc/2cP) |
+| 2026-12-30 | 2026-12-29 | Glydways | Autonomy Software Engineering Intern | Remote, United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/2cQ) |
+| 2026-12-30 | 2026-12-29 | Ventura Foods | Associate AI Engineer | Irvine, CA | — | swe | ok | [apply](https://go.vansh.nyc/2cR) |
+| 2026-12-30 | 2026-12-30 | Together AI | New Grad 2027: Software Engineer | San Francisco, CA | — | swe | unknown | [apply](https://go.vansh.nyc/2cS) |
 | 2026-12-29 | 2026-12-29 | Altis | Software Engineering Intern | New York, NY | Summer | swe | unknown | [apply](https://go.vansh.nyc/2cy) |
 | 2026-12-29 | 2026-12-29 | Redwire | Simulation Software Engineer Intern | Denver, CO | Summer | swe | ok | [apply](https://go.vansh.nyc/2cz) |
 | 2026-12-29 | 2025-11-21 | Tenex | Software Engineer Intern | San Jose, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/2cA) |
@@ -399,8 +404,3 @@ _Last updated: 2026-12-29 23:30 UTC · 7269 live & eligible postings (showing 40
 | 2026-12-19 | 2026-12-18 | Tokio Marine North America Services | Software Engineer Intern, Application Development | Bala Cynwyd, PA | Summer | swe | unknown | [apply](https://go.vansh.nyc/25i) |
 | 2026-12-19 | 2026-12-17 | Lockheed Martin | Software Engineer Intern, Cyber | Hanover, MD | Summer | swe | unknown | [apply](https://go.vansh.nyc/25k) |
 | 2026-12-19 | 2026-12-18 | Element Biosciences | Software Automation Test Intern | San Diego, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/25l) |
-| 2026-12-19 | 2026-12-18 | Evolv Technologies | Front-End Software Engineering Intern | Waltham, MA | Summer | swe | unknown | [apply](https://go.vansh.nyc/25n) |
-| 2026-12-19 | 2026-12-18 | Apex Technology, Inc. | Software Engineering Intern, FPGA | Los Angeles, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/25o) |
-| 2026-12-19 | 2026-12-18 | Virtu Financial | Site Reliability Engineer Intern | New York, NY | Summer | swe | unknown | [apply](https://go.vansh.nyc/25r) |
-| 2026-12-19 | 2026-12-18 | Apex Clean Energy | Performance Engineering Associate Intern | Charlottesville, VA | Summer | swe | ok | [apply](https://go.vansh.nyc/25s) |
-| 2026-12-19 | 2026-12-18 | Amazon | Junior Software Development Engineer Intern | San Diego, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/25v) |

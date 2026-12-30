@@ -1,9 +1,10 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-30 03:44 UTC · 7274 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-30 11:17 UTC · 7275 live & eligible postings (showing 400); 183 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-30 | 2026-12-30 | DC Water | Engineering and Technical Services Planning Intern | Washington, DC | Summer | swe | unknown | [apply](https://go.vansh.nyc/2cZ) |
 | 2026-12-30 | 2026-11-09 | National Grid | Data, Analytics & Technology Intern | Waltham, MA | Summer | swe | unknown | [apply](https://go.vansh.nyc/1Qu) |
 | 2026-12-30 | 2026-12-29 | Precision Strip | Software Developer Intern | Minster, OH | Summer | swe | unknown | [apply](https://go.vansh.nyc/2cP) |
 | 2026-12-30 | 2026-12-29 | Glydways | Autonomy Software Engineering Intern | Remote, United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/2cQ) |
@@ -403,4 +404,3 @@ _Last updated: 2026-12-30 03:44 UTC · 7274 live & eligible postings (showing 40
 | 2026-12-19 | 2026-12-18 | Moog | Design Engineer Intern, Embedded Systems | Blacksburg, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/25h) |
 | 2026-12-19 | 2026-12-18 | Tokio Marine North America Services | Software Engineer Intern, Application Development | Bala Cynwyd, PA | Summer | swe | unknown | [apply](https://go.vansh.nyc/25i) |
 | 2026-12-19 | 2026-12-17 | Lockheed Martin | Software Engineer Intern, Cyber | Hanover, MD | Summer | swe | unknown | [apply](https://go.vansh.nyc/25k) |
-| 2026-12-19 | 2026-12-18 | Element Biosciences | Software Automation Test Intern | San Diego, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/25l) |

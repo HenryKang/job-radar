@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1798629433,
+    "date_found": 1798656159,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1798629433,
+    "date_found": 1798656159,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,10 +54,30 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1798629433,
+    "date_found": 1798656159,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "7c498e01caa00c5a",
+    "dedup_key": "new grad|mujin|robotics software engineer i integration master s",
+    "company": "Mujin",
+    "title": "Robotics Software Engineer I, Integration (Master's)",
+    "locations": [
+      "Suwanee, GA"
+    ],
+    "url": "https://go.vansh.nyc/2d8",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798643599,
+    "date_found": 1798656159,
+    "alive": true,
+    "eligibility": "grad_only",
+    "elig_reason": "grad-level title"
   },
   {
     "id": "470b25e54cbd4444",

@@ -1,9 +1,10 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-31 06:07 UTC · 7310 live & eligible postings (showing 400); 188 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-31 14:22 UTC · 7311 live & eligible postings (showing 400); 188 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-31 | 2026-12-31 | Neon | New Grad 2027: AI FDE (Forward Deployed Engineer) | San Francisco, CA, New York, NY | — | swe | unknown | [apply](https://go.vansh.nyc/2dN) |
 | 2026-12-31 | 2026-12-30 | U.S. Venture | Data Analytics Engineer Intern | Green Bay, WI | Summer | swe | unknown | [apply](https://go.vansh.nyc/2dw) |
 | 2026-12-31 | 2026-12-30 | Qualitest | Software Development Intern | Remote, United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/2dy) |
 | 2026-12-31 | 2026-12-31 | Brown & Brown Insurance | Technology Solutions Intern | Plano, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/2dE) |
@@ -403,4 +404,3 @@ _Last updated: 2026-12-31 06:07 UTC · 7310 live & eligible postings (showing 40
 | 2026-12-19 | 2026-09-18 | Qualcomm | Automotive Engineer Intern | San Diego, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/265) |
 | 2026-12-19 | 2026-10-20 | Propio | AI Engineering Intern | Overland Park, KS | Summer | swe | unknown | [apply](https://go.vansh.nyc/268) |
 | 2026-12-19 | 2026-12-19 | Setpoint Medical Corporation | Software/Firmware Engineering Co-op | Valencia, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/26b) |
-| 2026-12-19 | 2026-12-18 | Applied Visions & Software Design Solutions | Embedded Systems Engineering Intern | Pittsburgh, PA | Summer | swe | ok | [apply](https://go.vansh.nyc/25U) |

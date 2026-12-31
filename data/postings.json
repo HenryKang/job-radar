@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1798656159,
+    "date_found": 1798675422,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1798656159,
+    "date_found": 1798675422,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,10 +54,651 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1798656159,
+    "date_found": 1798675422,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "d723b27616703c79",
+    "dedup_key": "intern|haemonetics|software development intern r d",
+    "company": "Haemonetics",
+    "title": "Software Development Intern, R&D",
+    "locations": [
+      "Boston, MA"
+    ],
+    "url": "https://go.vansh.nyc/2df",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798588800,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "86232fc272c2b6e2",
+    "dedup_key": "intern|terac|engineering intern",
+    "company": "Terac",
+    "title": "Engineering Intern",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "url": "https://go.vansh.nyc/2dg",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798588800,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "4bbe77de912f59c4",
+    "dedup_key": "intern|united airlines|digital technology intern",
+    "company": "United Airlines",
+    "title": "Digital Technology Intern",
+    "locations": [
+      "Houston, TX",
+      "Chicago, IL"
+    ],
+    "url": "https://go.vansh.nyc/2dh",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798588800,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "931a4113a7884c1c",
+    "dedup_key": "intern|genmab|us market data technology intern",
+    "company": "Genmab",
+    "title": "US Market Data & Technology Intern",
+    "locations": [
+      "Princeton, NJ"
+    ],
+    "url": "https://go.vansh.nyc/2dl",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798672445,
+    "date_found": 1798675422,
+    "alive": false,
+    "eligibility": "na",
+    "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "7d1293b66204d5cf",
+    "dedup_key": "intern|genmab|data engineer and analyst intern databricks",
+    "company": "Genmab",
+    "title": "Data Engineer and Analyst Intern, Databricks",
+    "locations": [
+      "Princeton, NJ"
+    ],
+    "url": "https://go.vansh.nyc/2dm",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798672449,
+    "date_found": 1798675422,
+    "alive": false,
+    "eligibility": "na",
+    "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "2a35eb359c5d9afa",
+    "dedup_key": "intern|brooks running|run research data science intern",
+    "company": "Brooks Running",
+    "title": "Run Research Data Science Intern",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://go.vansh.nyc/2do",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "ml_data",
+    "sponsorship": "Other",
+    "date_posted": 1798672978,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "8caf4db94f397dd3",
+    "dedup_key": "intern|woven by toyota|software engineer full stack intern",
+    "company": "Woven by Toyota",
+    "title": "Software Engineer, Full Stack Intern",
+    "locations": [
+      "Ann Arbor, MI"
+    ],
+    "url": "https://go.vansh.nyc/2ds",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798665246,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "3ddfc898a3163fcb",
+    "dedup_key": "new grad|mitre|modeling and simulation engineer associate",
+    "company": "MITRE",
+    "title": "Modeling and Simulation Engineer - Associate",
+    "locations": [
+      "McLean, VA"
+    ],
+    "url": "https://go.vansh.nyc/2dt",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "U.S. Citizenship is Required",
+    "date_posted": 1798672720,
+    "date_found": 1798675422,
+    "alive": false,
+    "eligibility": "na",
+    "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "d9e87a251c5337f3",
+    "dedup_key": "new grad|swivel|junior software engineer",
+    "company": "Swivel",
+    "title": "Junior Software Engineer",
+    "locations": [
+      "San Antonio, TX"
+    ],
+    "url": "https://swbc.wd1.myworkdayjobs.com/en-US/swivel/job/San-Antonio-TX/Junior-Software-Engineer_R0015796",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798588985,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "b4641eda7aec93f3",
+    "dedup_key": "new grad|vivsoft technologies|junior salesforce developer",
+    "company": "VivSoft Technologies",
+    "title": "Junior Salesforce Developer",
+    "locations": [
+      "Herndon, VA"
+    ],
+    "url": "https://vivsofttechnologiesfa.applytojob.com/apply/IgB6hQwXsr/Junior-Salesforce-Developer",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798502585,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "d151e241dbf81a65",
+    "dedup_key": "new grad|exl service|junior developer",
+    "company": "EXL Service",
+    "title": "Junior Developer",
+    "locations": [
+      "USA"
+    ],
+    "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23855",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797552185,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "9149d86ccf518036",
+    "dedup_key": "new grad|quest diagnostics|full stack software workflow engineer php",
+    "company": "Quest Diagnostics",
+    "title": "Full Stack Software Workflow Engineer - PHP",
+    "locations": [
+      "Marlborough, MA"
+    ],
+    "url": "https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/69247",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797465785,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "d2ba78776c2d02db",
+    "dedup_key": "new grad|xperteez technology|backend engineer remote",
+    "company": "Xperteez Technology",
+    "title": "Backend Engineer - Remote",
+    "locations": [
+      "USA"
+    ],
+    "url": "https://app.dover.io/apply/job/0b4b6c21-7ee2-417b-8468-410c9523782d/",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797120185,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "4b3baba28e28fbcc",
+    "dedup_key": "new grad|xperteez technology|full stack developer remote",
+    "company": "Xperteez Technology",
+    "title": "Full Stack Developer - Remote",
+    "locations": [
+      "USA"
+    ],
+    "url": "https://app.dover.io/apply/job/f9736cb3-ddfc-4af9-bfa5-a7bc85920afa/",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797120185,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "849662a5b6551d97",
+    "dedup_key": "new grad|a t still university|atsu ai support developer remote",
+    "company": "A.T. Still University",
+    "title": "ATSU- AI Support Developer - Remote",
+    "locations": [
+      "Remote - USA"
+    ],
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4719758",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796860985,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "c28e988e625e78c5",
+    "dedup_key": "new grad|paypal|software engineer ios",
+    "company": "PayPal",
+    "title": "Software Engineer - iOS",
+    "locations": [
+      "New York City, NY +1"
+    ],
+    "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/New-York-City-New-York-United-States-of-America/Software-Engineer--Backend-Python_R0139265",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796774585,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "a14269637cf96faa",
+    "dedup_key": "new grad|penn state|student developer college of ist teaching grant",
+    "company": "Penn State",
+    "title": "Student Developer - College of IST Teaching Grant",
+    "locations": [
+      "USA"
+    ],
+    "url": "https://psu.wd1.myworkdayjobs.com/en-US/psu_staff/job/Penn-State-University-Park/Student-Developer---College-of-IST-Teaching-Grant_REQ_0000084820",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796774585,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "c62ac1ac8b8faca8",
+    "dedup_key": "new grad|quest diagnostics|lims lis software engineer",
+    "company": "Quest Diagnostics",
+    "title": "LIMS/LIS Software Engineer",
+    "locations": [
+      "Marlborough, MA"
+    ],
+    "url": "https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76137",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796774585,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "1c3f7bcc21d9c735",
+    "dedup_key": "new grad|bectran|devops engineer",
+    "company": "Bectran",
+    "title": "DevOps Engineer",
+    "locations": [
+      "Schaumburg, IL"
+    ],
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709431",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796428985,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "bb3c799df76b5f50",
+    "dedup_key": "new grad|niagara bottling|it developer i sharepoint power platform",
+    "company": "Niagara Bottling",
+    "title": "IT Developer I - SharePoint/Power Platform",
+    "locations": [
+      "Diamond Bar, CA"
+    ],
+    "url": "https://niagarawater.wd5.myworkdayjobs.com/en-US/niagara/job/Corp-Main---Diamond-Bar-CA/IT-Developer-I---SharePoint-Office-365_R57476",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796256185,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "3c70e01ecb238a2c",
+    "dedup_key": "new grad|sub zero group|application developer analyst i",
+    "company": "Sub-Zero Group",
+    "title": "Application Developer/Analyst I",
+    "locations": [
+      "Madison, WI"
+    ],
+    "url": "https://recruiting2.ultipro.com/sub1000subz/JobBoard/ffaa667e-61b4-4b38-b427-2cb6982a41a3/OpportunityDetail?opportunityId=a99b6368-5c61-4af8-af84-4b84b2551628",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796169785,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "f19d85a9e62b1974",
+    "dedup_key": "new grad|carina health network|business intelligence developer",
+    "company": "Carina Health Network",
+    "title": "Business Intelligence Developer",
+    "locations": [
+      "Remote - USA"
+    ],
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4685640",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1795564985,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "0afdc2b3a3b9f6ac",
+    "dedup_key": "new grad|qualcomm|embedded firmware engineer",
+    "company": "Qualcomm",
+    "title": "#Embedded Firmware Engineer",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "url": "https://careers.qualcomm.com/careers/job/446722449905",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1795219385,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "28e82a6a3f275b6c",
+    "dedup_key": "new grad|bitdeer|software engineer sre monitoring platform",
+    "company": "Bitdeer",
+    "title": "Software Engineer - SRE & Monitoring Platform",
+    "locations": [
+      "San Jose, CA +1"
+    ],
+    "url": "https://bitdeer.breezy.hr/p/ed6314823d0c-software-engineer-sre-monitoring-platform",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1795046585,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "6425928d7629f470",
+    "dedup_key": "new grad|ideatek|ai software developer",
+    "company": "IdeaTek",
+    "title": "AI Software Developer",
+    "locations": [
+      "Kansas, USA"
+    ],
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4595817",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1795046585,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "5af1a0e2aaafe974",
+    "dedup_key": "new grad|xperteez technology|junior software engineer remote contract",
+    "company": "Xperteez Technology",
+    "title": "Junior Software Engineer - Remote - Contract",
+    "locations": [
+      "USA"
+    ],
+    "url": "https://app.dover.io/apply/job/b9401f42-3528-40b6-8427-20d812c23590/",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1795046585,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "190616b0fe0feb47",
+    "dedup_key": "new grad|booz allen|cno developer",
+    "company": "Booz Allen",
+    "title": "CNO Developer",
+    "locations": [
+      "Annapolis Junction, MD +3"
+    ],
+    "url": "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Annapolis-Junction-MD/CNO-Developer_R0253624-1",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1794960185,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "63ce8572ba3d2fc8",
+    "dedup_key": "new grad|trexquant|c software engineer usa",
+    "company": "Trexquant",
+    "title": "C++ Software Engineer - USA",
+    "locations": [
+      "Stamford, CT +1"
+    ],
+    "url": "https://apply.workable.com/trexquant/j/AADE688F5F/",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1793664185,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "eca7a809162ca1da",
+    "dedup_key": "new grad|sierra space|configuration management analyst i software systems",
+    "company": "Sierra Space",
+    "title": "Configuration Management Analyst I - Software Systems",
+    "locations": [
+      "Louisville, CO +1"
+    ],
+    "url": "https://sierraspace.wd1.myworkdayjobs.com/en-US/sierra_space_external_career_site/job/Louisville-CO/Configuration-Management--Software-Systems--Level-I_R26377-1",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1791590585,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "b0c1b0474d567b3c",
+    "dedup_key": "new grad|mastercard|software engineer ii",
+    "company": "Mastercard",
+    "title": "Software Engineer II",
+    "locations": [
+      "O'Fallon, MO"
+    ],
+    "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/corporatecareers/job/OFallon-Missouri/Software-Engineer-II_R-290657",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1790640185,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "276ff1b94b4784e0",
+    "dedup_key": "new grad|datavisor|software engineer ai solutions",
+    "company": "DataVisor",
+    "title": "Software Engineer - AI Solutions",
+    "locations": [
+      "Mountain View, CA"
+    ],
+    "url": "https://apply.workable.com/datavisor-jobs/j/5F7109B03C/",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1788998585,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "e1aeeba9aebf0cac",
+    "dedup_key": "intern|databricks|ai fde forward deployed engineer new grad 2027",
+    "company": "Databricks",
+    "title": "AI FDE (Forward Deployed Engineer) - New Grad (2027)",
+    "locations": [
+      "New York City, New York; San Francisco, California"
+    ],
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
+    "season": "",
+    "source": "ats:greenhouse:databricks",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798659556,
+    "date_found": 1798675422,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
   },
   {
     "id": "7c498e01caa00c5a",

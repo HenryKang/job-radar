@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1798726968,
+    "date_found": 1798750941,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1798726968,
+    "date_found": 1798750941,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1798726968,
+    "date_found": 1798750941,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -74,7 +74,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1798672445,
-    "date_found": 1798726968,
+    "date_found": 1798750941,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -94,7 +94,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1798672449,
-    "date_found": 1798726968,
+    "date_found": 1798750941,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -114,10 +114,1510 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1798672720,
-    "date_found": 1798726968,
+    "date_found": 1798750941,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "706bc2ac593f00ba",
+    "dedup_key": "intern|cnh industrial|firmware software intern",
+    "company": "CNH Industrial",
+    "title": "Firmware Software Intern",
+    "locations": [
+      "Oak Brook, IL"
+    ],
+    "url": "https://go.vansh.nyc/2dQ",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798733867,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "2280ad3e6b3e7696",
+    "dedup_key": "intern|panagora|data scientist intern",
+    "company": "PanAgora",
+    "title": "Data Scientist Intern",
+    "locations": [
+      "Greenwood Village, CO"
+    ],
+    "url": "https://go.vansh.nyc/2dR",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "ml_data",
+    "sponsorship": "Does Not Offer Sponsorship",
+    "date_posted": 1798738631,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "5f73782942559933",
+    "dedup_key": "intern|tryp hotels|information technology intern",
+    "company": "TRYP Hotels",
+    "title": "Information Technology Intern",
+    "locations": [
+      "Orlando, FL"
+    ],
+    "url": "https://go.vansh.nyc/2dT",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798005735,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "d61eed56958dd8bb",
+    "dedup_key": "intern|iccu|software development intern",
+    "company": "ICCU",
+    "title": "Software Development Intern",
+    "locations": [
+      "Meridian, ID"
+    ],
+    "url": "https://go.vansh.nyc/2dU",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798747669,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "eaf3df2777ba0dcc",
+    "dedup_key": "intern|iccu|software development intern",
+    "company": "ICCU",
+    "title": "Software Development Intern",
+    "locations": [
+      "Chubbuck, ID"
+    ],
+    "url": "https://go.vansh.nyc/2dV",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798747669,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "7c38415074e9f2db",
+    "dedup_key": "new grad|egourmet solutions|junior software developer",
+    "company": "eGourmet Solutions",
+    "title": "Junior Software Developer",
+    "locations": [
+      "Kansas City, KS"
+    ],
+    "url": "https://go.vansh.nyc/2dS",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798609494,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "af5640de9b443ae4",
+    "dedup_key": "new grad|amazon|software dev engineer ii amz10593797",
+    "company": "Amazon",
+    "title": "Software Dev Engineer II - AMZ10593797",
+    "locations": [
+      "East Palo Alto, CA"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10639355/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798491700,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "8ec40f6448a5a91c",
+    "dedup_key": "new grad|amazon|software dev engineer ii amz10618425",
+    "company": "Amazon",
+    "title": "Software Dev Engineer II - AMZ10618425",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10639347/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798318900,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "933c2447ff3537a7",
+    "dedup_key": "new grad|amazon|software dev engineer iii amz10455896",
+    "company": "Amazon",
+    "title": "Software Dev Engineer III - AMZ10455896",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "url": "https://www.amazon.jobs/jobs/10639337/apply",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797886900,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "90599ae4b6f6882d",
+    "dedup_key": "new grad|amentum|journeyman software developer",
+    "company": "Amentum",
+    "title": "Journeyman Software Developer",
+    "locations": [
+      "Springfield, VA"
+    ],
+    "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Springfield/Journeyman-Software-Developer_R0179393",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798750900,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "753dfa0d33c64ec8",
+    "dedup_key": "new grad|iccu|marketing web developer",
+    "company": "ICCU",
+    "title": "Marketing Web Developer",
+    "locations": [
+      "Boise, ID +1"
+    ],
+    "url": "https://recruiting.ultipro.com/ida1000/JobBoard/26bbbd4e-7790-a471-7482-a40a1f3f8f25/OpportunityDetail?opportunityId=389d151c-9399-41ab-ab00-1615b71c6b9c",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798750900,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "810a685aed976f34",
+    "dedup_key": "new grad|agiliti|associate software engineer",
+    "company": "Agiliti",
+    "title": "Associate Software Engineer",
+    "locations": [
+      "Minneapolis, MN"
+    ],
+    "url": "https://agiliti.wd5.myworkdayjobs.com/en-US/careers/job/Minneapolis---Corporate/Associate-Software-Engineer_JR45226-1",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798664500,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "10064010f8cc21c7",
+    "dedup_key": "new grad|city of new york|computer associate software level i",
+    "company": "City of New York",
+    "title": "Computer Associate - Software - Level I",
+    "locations": [
+      "New York City, NY"
+    ],
+    "url": "https://jobs.smartrecruiters.com/CityOfNewYork/3743990017662126-computer-associate-software-level-i?oga=true",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798664500,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "e021f4a1e234525c",
+    "dedup_key": "new grad|datavail|power bi developer",
+    "company": "Datavail",
+    "title": "Power BI Developer",
+    "locations": [
+      "Remote - Concord, NC"
+    ],
+    "url": "https://eifn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/2059",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798664500,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "c0d3d4a7c7a6e242",
+    "dedup_key": "new grad|healthpartners|application analyst and developer epic radiant",
+    "company": "HealthPartners",
+    "title": "Application Analyst and Developer - Epic Radiant",
+    "locations": [
+      "Bloomington, MN"
+    ],
+    "url": "https://fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4003/job/126285",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798664500,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "7ee027f819b4af77",
+    "dedup_key": "new grad|syncreon consulting|linux devops engineer debugging experience is required",
+    "company": "Syncreon Consulting",
+    "title": "Linux DevOps Engineer - Debugging experience is required",
+    "locations": [
+      "Dallas, TX"
+    ],
+    "url": "https://jobs.smartrecruiters.com/SyncreonConsulting/744000169413759-linux-devops-engineer-debugging-experience-is-required?oga=true",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798664500,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "f1ecf803bec7be13",
+    "dedup_key": "new grad|the jackson laboratory|associate scientific software engineer",
+    "company": "The Jackson Laboratory",
+    "title": "Associate Scientific Software Engineer",
+    "locations": [
+      "Remote - Bar Harbor, ME +1"
+    ],
+    "url": "https://thejacksonlaboratory.wd503.myworkdayjobs.com/en-US/external_jax/job/Bar-Harbor-Maine/Associate-Scientific-Software-Engineer_JR006495",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798664500,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "c0fb761715c3267f",
+    "dedup_key": "new grad|emerson|software developer c net",
+    "company": "Emerson",
+    "title": "Software Developer - C#/.Net",
+    "locations": [
+      "Round Rock, TX"
+    ],
+    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798146100,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "63cb904978d495d7",
+    "dedup_key": "new grad|gci|cloud network engineer i",
+    "company": "GCI",
+    "title": "Cloud Network Engineer I",
+    "locations": [
+      "Anchorage, AK"
+    ],
+    "url": "https://edqv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21003676",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798146100,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "f6af1b3501b0f9ad",
+    "dedup_key": "new grad|emerson|analog embedded hardware design engineer",
+    "company": "Emerson",
+    "title": "Analog & Embedded Hardware Design Engineer",
+    "locations": [
+      "Shakopee, MN"
+    ],
+    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016119",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798059700,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "bc50e53450eed972",
+    "dedup_key": "new grad|osu ohio state university|associate applications developer",
+    "company": "OSU - Ohio State University",
+    "title": "Associate Applications Developer",
+    "locations": [
+      "USA"
+    ],
+    "url": "https://osu.wd1.myworkdayjobs.com/en-US/osucareers/job/Columbus-Campus/Associate-Applications-Developer_R164928-2",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798059700,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "3e67ea33e4e62746",
+    "dedup_key": "new grad|shield ai|engineer i software test and automation new grad 6218",
+    "company": "Shield AI",
+    "title": "Engineer I - Software Test and Automation - New Grad - 6218",
+    "locations": [
+      "San Diego, CA +1"
+    ],
+    "url": "https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798059700,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "47865f6d67684b58",
+    "dedup_key": "new grad|cybermedia technologies|junior software developer cobol developer",
+    "company": "CyberMedia Technologies",
+    "title": "Junior Software Developer/Cobol Developer",
+    "locations": [
+      "Cleveland, OH"
+    ],
+    "url": "https://job-boards.greenhouse.io/cybermediatechnologies/jobs/5517676008",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797973300,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "greenhouse api: no clear disqualifier"
+  },
+  {
+    "id": "86fe63cc8db5e551",
+    "dedup_key": "new grad|nova biomedical|software engineer i",
+    "company": "Nova Biomedical",
+    "title": "Software Engineer I",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "url": "https://job-boards.greenhouse.io/novabiomedical/jobs/4562784009",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797973300,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "greenhouse api: undergrad markers"
+  },
+  {
+    "id": "7b2987cfbdc964d2",
+    "dedup_key": "new grad|a i solutions|avionics flight software engineer",
+    "company": "a.i. solutions",
+    "title": "Avionics - Flight Software Engineer",
+    "locations": [
+      "Kennedy Space Center, FL"
+    ],
+    "url": "https://recruiting.ultipro.com/ais1000aisi/JobBoard/b22b728d-47a6-4550-9005-01c83b9a527f/OpportunityDetail?opportunityId=3ed13abc-d6ae-41c3-ac82-08b2707c1e79",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797886900,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "31f4bbd061d48383",
+    "dedup_key": "new grad|littelfuse|firmware engineer",
+    "company": "Littelfuse",
+    "title": "Firmware Engineer",
+    "locations": [
+      "USA"
+    ],
+    "url": "https://littelfuse.wd1.myworkdayjobs.com/en-US/littelfuse-careers/job/Highland/Firmware-Engineer_JR-113169-1",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797886900,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "6196626d34f33dad",
+    "dedup_key": "new grad|city of new york|software engineer",
+    "company": "City of New York",
+    "title": "Software Engineer",
+    "locations": [
+      "New York City, NY"
+    ],
+    "url": "https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550471-software-engineer?oga=true",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797714100,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "367bbd7d352f7cf8",
+    "dedup_key": "new grad|general motors financial company|software development engineer i ii iii c net azure",
+    "company": "General Motors Financial Company",
+    "title": "Software Development Engineer I - II & III - C# - .NET - Azure",
+    "locations": [
+      "Irving, TX"
+    ],
+    "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261498",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797627700,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "34da7a3c34a6ee05",
+    "dedup_key": "new grad|general motors financial company|software development engineer i",
+    "company": "General Motors Financial Company",
+    "title": "Software Development Engineer I",
+    "locations": [
+      "Arlington, TX"
+    ],
+    "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261431",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797541300,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "0ffbe1afce75dbfb",
+    "dedup_key": "new grad|sagecor solutions|cloud software engineer 2 fst 159",
+    "company": "SageCor Solutions",
+    "title": "Cloud Software Engineer 2 - FST - 159",
+    "locations": [
+      "Hanover, MD"
+    ],
+    "url": "https://jobs.jobvite.com/sagecor/job/ocJeBfwu",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797541300,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
+  },
+  {
+    "id": "c3852b04a385f1ee",
+    "dedup_key": "new grad|shield ai|junior 3d graphics software engineer ks",
+    "company": "Shield AI",
+    "title": "Junior 3D Graphics Software Engineer - KS",
+    "locations": [
+      "Overland Park, KS"
+    ],
+    "url": "https://jobs.ashbyhq.com/shield/bc09cfab-c16d-4996-9a75-f61a509f077a",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797454900,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "a384dfc985fbc678",
+    "dedup_key": "new grad|the fedcap group|job developer",
+    "company": "The Fedcap Group",
+    "title": "Job Developer",
+    "locations": [
+      "Staten Island, NY"
+    ],
+    "url": "https://eckb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1020/job/103872",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797454900,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "4075495919693b89",
+    "dedup_key": "new grad|the fedcap group|job developer",
+    "company": "The Fedcap Group",
+    "title": "Job Developer",
+    "locations": [
+      "Staten Island, NY"
+    ],
+    "url": "https://eckb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/103872",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797454900,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "02add669e9df233c",
+    "dedup_key": "new grad|charta health|software engineer",
+    "company": "Charta Health",
+    "title": "Software Engineer",
+    "locations": [
+      "San Francisco, CA +1"
+    ],
+    "url": "https://jobs.ashbyhq.com/chartahealth/bf18af86-1742-4c1a-93f8-4edbf3b15bd7",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797368500,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "250afad01e2a593f",
+    "dedup_key": "new grad|fellers|software support specialist",
+    "company": "Fellers",
+    "title": "Software Support Specialist",
+    "locations": [
+      "Remote - Tulsa, OK"
+    ],
+    "url": "https://ats.rippling.com/fellers/jobs/32f5dfbf-85fb-4eb2-872c-97d33afc142f",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797368500,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "130f56aa5fce9557",
+    "dedup_key": "new grad|saic|software solutions engineer",
+    "company": "SAIC",
+    "title": "Software Solutions Engineer",
+    "locations": [
+      "El Segundo, CA"
+    ],
+    "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620071",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797368500,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "552f1c1f80ec36f7",
+    "dedup_key": "new grad|xperteez technology|software developer remote",
+    "company": "Xperteez Technology",
+    "title": "Software Developer - Remote",
+    "locations": [
+      "USA"
+    ],
+    "url": "https://app.dover.io/apply/job/b76abb0b-c85d-4880-ac97-9f48396e5f96/",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797109300,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "6f04daae7de2a28d",
+    "dedup_key": "new grad|city of new york|financial database developer",
+    "company": "City of New York",
+    "title": "Financial Database Developer",
+    "locations": [
+      "Queens, NY"
+    ],
+    "url": "https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389856-financial-database-developer?oga=true",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797022900,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "943ab4f8ca878dd8",
+    "dedup_key": "new grad|verndale|sigma developer",
+    "company": "Verndale",
+    "title": "Sigma Developer",
+    "locations": [
+      "Remote - USA"
+    ],
+    "url": "https://ats.rippling.com/verndale-llc/jobs/862b2514-78cf-4388-8467-ae45b1ac5f06",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1797022900,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "586aed7ec5201320",
+    "dedup_key": "new grad|old mission capital|software engineer trading applications",
+    "company": "Old Mission Capital",
+    "title": "Software Engineer - Trading Applications",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "url": "https://jobs.ashbyhq.com/old-mission-capital/cf9d4753-5dfd-4fb4-9f1c-54df3acc7203",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796850100,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "6577566347f628b8",
+    "dedup_key": "new grad|sinclair broadcast group|associate engineer software development",
+    "company": "Sinclair Broadcast Group",
+    "title": "Associate Engineer - Software Development",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796850100,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "89e1b665f519c2b2",
+    "dedup_key": "new grad|ds2|junior software engineer special operations mission systems",
+    "company": "DS2",
+    "title": "Junior Software Engineer - Special Operations Mission Systems",
+    "locations": [
+      "Niceville, FL"
+    ],
+    "url": "https://www.ds2.com/jobs/?gh_jid=4535099009",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796763700,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "5f059ebdbdcb2baa",
+    "dedup_key": "new grad|mayo clinic|associate software engineer is mod limited tenure",
+    "company": "Mayo Clinic",
+    "title": "Associate Software Engineer - IS Mod - Limited Tenure",
+    "locations": [
+      "Rochester, MN"
+    ],
+    "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/397292",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796677300,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "5731f6452faa9866",
+    "dedup_key": "new grad|rushdown|associate backend engineer",
+    "company": "Rushdown",
+    "title": "Associate Backend Engineer",
+    "locations": [
+      "Saratoga Springs, NY"
+    ],
+    "url": "https://job-boards.greenhouse.io/rushdownstudios/jobs/4537483009",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796677300,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "greenhouse api: no clear disqualifier"
+  },
+  {
+    "id": "9afc05f42f97f485",
+    "dedup_key": "new grad|scout ai|software engineer agent harnessing new grad 2027",
+    "company": "Scout AI",
+    "title": "Software Engineer - Agent Harnessing - New Grad - 2027",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "url": "https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796245300,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "14c7069c3ee51249",
+    "dedup_key": "new grad|healthpartners|application analyst and developer epic cadence and referrals",
+    "company": "HealthPartners",
+    "title": "Application Analyst and Developer - Epic Cadence and Referrals",
+    "locations": [
+      "Bloomington, MN"
+    ],
+    "url": "https://fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4003/job/125555",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1796072500,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "e4732be46bf11139",
+    "dedup_key": "new grad|rivet industries|software engineer xr team new grads",
+    "company": "Rivet Industries",
+    "title": "Software Engineer - XR Team - New Grads",
+    "locations": [
+      "Bellevue, WA"
+    ],
+    "url": "https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1795986100,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "6255adad0d066326",
+    "dedup_key": "new grad|scout ai|software engineer core systems new grad 2027",
+    "company": "Scout AI",
+    "title": "Software Engineer - Core Systems - New Grad - 2027",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "url": "https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1795726900,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "8120b3ac74bd8481",
+    "dedup_key": "new grad|ghd|graduate developer",
+    "company": "GHD",
+    "title": "Graduate Developer",
+    "locations": [
+      "Farmington Hills, MI +5"
+    ],
+    "url": "https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29509",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1795467700,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "bdeb08af5587baf6",
+    "dedup_key": "new grad|secureframe|software engineer new grad",
+    "company": "Secureframe",
+    "title": "Software Engineer - New Grad",
+    "locations": [
+      "New York City, NY"
+    ],
+    "url": "https://jobs.ashbyhq.com/secureframe/ab69f040-9b87-4420-9150-edc6e4f54cfb",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1795294900,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "afbbce443774f785",
+    "dedup_key": "new grad|zero homes|android engineer",
+    "company": "Zero Homes",
+    "title": "Android Engineer",
+    "locations": [
+      "Denver, CO"
+    ],
+    "url": "https://jobs.ashbyhq.com/zerohomes/3d98e999-a446-4872-ab22-95d830f4a4e7",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1795208500,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "6cdfae5ea29d54dc",
+    "dedup_key": "new grad|zero homes|ios engineer",
+    "company": "Zero Homes",
+    "title": "iOS Engineer",
+    "locations": [
+      "Denver, CO"
+    ],
+    "url": "https://jobs.ashbyhq.com/zerohomes/0ec74d62-7896-40ae-9156-8e6c1adf7065",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1795208500,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "717e243d42e51255",
+    "dedup_key": "new grad|hexaware|java full stack engineer associate",
+    "company": "Hexaware",
+    "title": "Java Full Stack Engineer - Associate",
+    "locations": [
+      "USA"
+    ],
+    "url": "https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/705352",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1795122100,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "6c2b08d51d7fd6b0",
+    "dedup_key": "new grad|zenlayer|developer advocate lune",
+    "company": "Zenlayer",
+    "title": "Developer Advocate - Lune",
+    "locations": [
+      "Diamond Bar, CA"
+    ],
+    "url": "https://zenlayer.bamboohr.com/careers/440",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1794949300,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "7305db9dcb0b29dd",
+    "dedup_key": "new grad|emerson|software engineer applied ai",
+    "company": "Emerson",
+    "title": "Software Engineer - Applied AI",
+    "locations": [
+      "Austin, TX"
+    ],
+    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013909",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1794603700,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "d4fc5aaed6d94884",
+    "dedup_key": "new grad|shield ai|engineer i software new grad 6531",
+    "company": "Shield AI",
+    "title": "Engineer I - Software - New Grad - 6531",
+    "locations": [
+      "Arlington, VA"
+    ],
+    "url": "https://jobs.ashbyhq.com/shield/7e0ae8a3-4872-431c-a04a-2f2b8988b527",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1794603700,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "9627b5c2f83d41c1",
+    "dedup_key": "new grad|kaeser compressors|learning content developer",
+    "company": "Kaeser Compressors",
+    "title": "Learning Content Developer",
+    "locations": [
+      "Fredericksburg, VA"
+    ],
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c4da4d30-6e6e-4dd4-9141-60a5db3b3321&jobId=572901",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1794430900,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "85a52407872f6224",
+    "dedup_key": "new grad|nokia|applied software r d engineer",
+    "company": "Nokia",
+    "title": "Applied Software R&D Engineer",
+    "locations": [
+      "USA"
+    ],
+    "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41577",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1794430900,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "5ab46a812d0a79dc",
+    "dedup_key": "new grad|the university of texas at austin|system software engineering scientist associate",
+    "company": "The University of Texas at Austin",
+    "title": "System Software Engineering Scientist Associate",
+    "locations": [
+      "USA"
+    ],
+    "url": "https://utaustin.wd1.myworkdayjobs.com/en-US/utstaff/job/PICKLE-RESEARCH-CAMPUS/System-Software-Engineering-Scientist-Associate_R_00049933",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1794430900,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "33976a7d89904437",
+    "dedup_key": "new grad|overland ai|software engineer behaviors planning",
+    "company": "Overland AI",
+    "title": "Software Engineer - Behaviors & Planning",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "url": "https://ats.rippling.com/overland-ai/jobs/3dc84190-da5b-46ba-822f-61a52a34c09c",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1793912500,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "b110de823b7f0ef2",
+    "dedup_key": "new grad|digital ai|associate software engineer",
+    "company": "Digital.ai",
+    "title": "Associate Software Engineer",
+    "locations": [
+      "Lafayette, IN"
+    ],
+    "url": "https://digitalai.bamboohr.com/careers/75",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1793739700,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "4ce4d2fd5527c7d9",
+    "dedup_key": "new grad|resideo|firmware engineer i",
+    "company": "Resideo",
+    "title": "Firmware Engineer I",
+    "locations": [
+      "Golden Valley, MN"
+    ],
+    "url": "https://ehtl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/19646",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1793739700,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "751145bd6bddc8ed",
+    "dedup_key": "new grad|the fedcap group|job developer",
+    "company": "The Fedcap Group",
+    "title": "Job Developer",
+    "locations": [
+      "New York City, NY"
+    ],
+    "url": "https://eckb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1020/job/103731",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1793739700,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "119accecaca6c2d8",
+    "dedup_key": "new grad|the fedcap group|job developer",
+    "company": "The Fedcap Group",
+    "title": "Job Developer",
+    "locations": [
+      "New York City, NY"
+    ],
+    "url": "https://eckb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/103731",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1793739700,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "44e8d065a1ad84f2",
+    "dedup_key": "new grad|blue origin|test engineer ii or iii launch and test operations ground software",
+    "company": "Blue Origin",
+    "title": "Test Engineer II or III - Launch and Test Operations - Ground Software",
+    "locations": [
+      "Florida, USA"
+    ],
+    "url": "https://blueorigin.wd5.myworkdayjobs.com/en-US/blueorigin/job/Space-Coast-FL/Test-Engineer-III---Launch-and-Test-Operations--Ground-Software-_R74912",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1793394100,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "46077ce6d794b114",
+    "dedup_key": "new grad|encore global|associate application developer",
+    "company": "Encore Global",
+    "title": "Associate Application Developer",
+    "locations": [
+      "Schiller Park, IL"
+    ],
+    "url": "https://recruiting2.ultipro.com/aud1001audv/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail?opportunityId=bf6ce5bb-f991-46de-a0cb-50f4f9577ee9",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1793134900,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "92692df18edeaa99",
+    "dedup_key": "new grad|settlor|jr web application developer",
+    "company": "Settlor",
+    "title": "Jr Web Application Developer",
+    "locations": [
+      "Denver, CO"
+    ],
+    "url": "https://recruiting2.ultipro.com/lan1022ldtg/JobBoard/db537d2c-0865-44c5-8b39-90d0bdb6e34f/OpportunityDetail?opportunityId=5e5e68a4-88c5-4e9a-8961-c3167481f5a3",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1792530100,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "144781821505d8a6",
+    "dedup_key": "new grad|yum brands|software engineer ii mobile and web",
+    "company": "Yum! Brands",
+    "title": "Software Engineer II - Mobile and Web",
+    "locations": [
+      "Plano, TX"
+    ],
+    "url": "https://eczd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5671",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1792184500,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "70c6e1b40276716f",
+    "dedup_key": "new grad|ascend analytics|junior software engineer",
+    "company": "Ascend Analytics",
+    "title": "Junior Software Engineer",
+    "locations": [
+      "Boulder, CO"
+    ],
+    "url": "https://ascendanalytics.bamboohr.com/careers/42",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1792098100,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "eb7d79dea1932b8f",
+    "dedup_key": "new grad|oceaneering|software engineer i",
+    "company": "Oceaneering",
+    "title": "Software Engineer I",
+    "locations": [
+      "Hanover, MD"
+    ],
+    "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/11710",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1791838900,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "b2f1e2fcfaa24fc1",
+    "dedup_key": "new grad|therabody|associate product developer",
+    "company": "Therabody",
+    "title": "Associate Product Developer",
+    "locations": [
+      "Los Angeles, CA"
+    ],
+    "url": "https://ats.rippling.com/therabody/jobs/8a22f233-6c46-41f8-8dea-c0d5184c4544",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1791493300,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "90e400a397f011a3",
+    "dedup_key": "new grad|general motors financial company|software development engineer i mobile",
+    "company": "General Motors Financial Company",
+    "title": "Software Development Engineer I - Mobile",
+    "locations": [
+      "Irving, TX"
+    ],
+    "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260957",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1790283700,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "7f5b3f6c1a5ffdc5",
+    "dedup_key": "new grad|cerebras systems|software engineer host and network io",
+    "company": "Cerebras Systems",
+    "title": "Software Engineer - Host and Network IO",
+    "locations": [
+      "Sunnyvale, CA +1"
+    ],
+    "url": "https://jobs.ashbyhq.com/cerebras/e62f91e4-3079-45aa-87ff-b848b56c54e6",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1789074100,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "b5150c0d1e78c513",
+    "dedup_key": "new grad|mach industries|may 2027 new graduate engineer software",
+    "company": "Mach Industries",
+    "title": "May 2027 New Graduate Engineer - Software",
+    "locations": [
+      "Huntington Beach, CA +1"
+    ],
+    "url": "https://job-boards.greenhouse.io/machindustries/jobs/4401995009",
+    "season": "",
+    "source": "agg:speedyapply-newgrad2027-usa",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1789074100,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "greenhouse api: undergrad markers"
+  },
+  {
+    "id": "ac49ecb49227afdf",
+    "dedup_key": "intern|amazon|cloud hardware development engineer intern summer 2027",
+    "company": "Amazon",
+    "title": "Cloud Hardware Development Engineer intern, Summer 2027",
+    "locations": [
+      "US, WA, Seattle"
+    ],
+    "url": "https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027",
+    "season": "Summer 2027",
+    "source": "ats:amazon:intern",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "",
+    "date_posted": 1798675200,
+    "date_found": 1798750941,
+    "alive": true,
+    "eligibility": "ok",
+    "elig_reason": "undergrad markers"
   },
   {
     "id": "8bc9869fc45239bc",

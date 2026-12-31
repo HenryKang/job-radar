@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1798675422,
+    "date_found": 1798697230,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1798675422,
+    "date_found": 1798697230,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,10 +54,218 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1798675422,
+    "date_found": 1798697230,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "931a4113a7884c1c",
+    "dedup_key": "intern|genmab|us market data technology intern",
+    "company": "Genmab",
+    "title": "US Market Data & Technology Intern",
+    "locations": [
+      "Princeton, NJ"
+    ],
+    "url": "https://go.vansh.nyc/2dl",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798672445,
+    "date_found": 1798697230,
+    "alive": false,
+    "eligibility": "na",
+    "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "7d1293b66204d5cf",
+    "dedup_key": "intern|genmab|data engineer and analyst intern databricks",
+    "company": "Genmab",
+    "title": "Data Engineer and Analyst Intern, Databricks",
+    "locations": [
+      "Princeton, NJ"
+    ],
+    "url": "https://go.vansh.nyc/2dm",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798672449,
+    "date_found": 1798697230,
+    "alive": false,
+    "eligibility": "na",
+    "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "3ddfc898a3163fcb",
+    "dedup_key": "new grad|mitre|modeling and simulation engineer associate",
+    "company": "MITRE",
+    "title": "Modeling and Simulation Engineer - Associate",
+    "locations": [
+      "McLean, VA"
+    ],
+    "url": "https://go.vansh.nyc/2dt",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "U.S. Citizenship is Required",
+    "date_posted": 1798672720,
+    "date_found": 1798697230,
+    "alive": false,
+    "eligibility": "na",
+    "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "b38d0f74a0345ddd",
+    "dedup_key": "intern|u s venture|data analytics engineer intern",
+    "company": "U.S. Venture",
+    "title": "Data Analytics Engineer Intern",
+    "locations": [
+      "Green Bay, WI"
+    ],
+    "url": "https://go.vansh.nyc/2dw",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798673877,
+    "date_found": 1798697230,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "54ddfb01685e6f1f",
+    "dedup_key": "intern|qualitest|software development intern",
+    "company": "Qualitest",
+    "title": "Software Development Intern",
+    "locations": [
+      "Remote",
+      "United States"
+    ],
+    "url": "https://go.vansh.nyc/2dy",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798674548,
+    "date_found": 1798697230,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "0f9cb7310d0ae1f5",
+    "dedup_key": "intern|brown brown insurance|technology solutions intern",
+    "company": "Brown & Brown Insurance",
+    "title": "Technology Solutions Intern",
+    "locations": [
+      "Plano, TX"
+    ],
+    "url": "https://go.vansh.nyc/2dE",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798675200,
+    "date_found": 1798697230,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "8e1f3a4d68a7c6e4",
+    "dedup_key": "intern|rtx|engineer intern agile software development",
+    "company": "RTX",
+    "title": "Engineer Intern, Agile Software Development",
+    "locations": [
+      "East Hartford, CT"
+    ],
+    "url": "https://go.vansh.nyc/2dG",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796169600,
+    "date_found": 1798697230,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "7bd26b7cb1abe6e1",
+    "dedup_key": "intern|bloomberg industry group|engineer intern ai enablement",
+    "company": "Bloomberg Industry Group",
+    "title": "Engineer Intern, AI Enablement",
+    "locations": [
+      "Arlington, VA"
+    ],
+    "url": "https://go.vansh.nyc/2dI",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796169600,
+    "date_found": 1798697230,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "4e40fbe23458a64e",
+    "dedup_key": "intern|nuro|embedded software engineer intern",
+    "company": "Nuro",
+    "title": "Embedded Software Engineer Intern",
+    "locations": [
+      "Mountain View, CA"
+    ],
+    "url": "https://go.vansh.nyc/2dL",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798678899,
+    "date_found": 1798697230,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "ec727b44f4a1a408",
+    "dedup_key": "new grad|keybank|quantitative analytics associate capital master s",
+    "company": "KeyBank",
+    "title": "Quantitative Analytics Associate, Capital (Master's)",
+    "locations": [
+      "Brooklyn, OH",
+      "Chicago, IL",
+      "Cleveland, OH",
+      "Remote",
+      "Pittsburgh, PA",
+      "Charlotte, NC",
+      "Columbus, OH",
+      "Amherst, NY"
+    ],
+    "url": "https://go.vansh.nyc/2dC",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "quant",
+    "sponsorship": "Other",
+    "date_posted": 1798487407,
+    "date_found": 1798697230,
+    "alive": true,
+    "eligibility": "grad_only",
+    "elig_reason": "grad-level title"
   },
   {
     "id": "d723b27616703c79",
@@ -121,46 +329,6 @@
     "elig_reason": "no clear disqualifier"
   },
   {
-    "id": "931a4113a7884c1c",
-    "dedup_key": "intern|genmab|us market data technology intern",
-    "company": "Genmab",
-    "title": "US Market Data & Technology Intern",
-    "locations": [
-      "Princeton, NJ"
-    ],
-    "url": "https://go.vansh.nyc/2dl",
-    "season": "Summer",
-    "source": "agg:vanshb03-summer2027",
-    "role_type": "intern",
-    "category": "swe",
-    "sponsorship": "Other",
-    "date_posted": 1798672445,
-    "date_found": 1798675422,
-    "alive": false,
-    "eligibility": "na",
-    "elig_reason": "closed: 'no longer available'"
-  },
-  {
-    "id": "7d1293b66204d5cf",
-    "dedup_key": "intern|genmab|data engineer and analyst intern databricks",
-    "company": "Genmab",
-    "title": "Data Engineer and Analyst Intern, Databricks",
-    "locations": [
-      "Princeton, NJ"
-    ],
-    "url": "https://go.vansh.nyc/2dm",
-    "season": "Summer",
-    "source": "agg:vanshb03-summer2027",
-    "role_type": "intern",
-    "category": "swe",
-    "sponsorship": "Other",
-    "date_posted": 1798672449,
-    "date_found": 1798675422,
-    "alive": false,
-    "eligibility": "na",
-    "elig_reason": "closed: 'no longer available'"
-  },
-  {
     "id": "2a35eb359c5d9afa",
     "dedup_key": "intern|brooks running|run research data science intern",
     "company": "Brooks Running",
@@ -199,26 +367,6 @@
     "alive": true,
     "eligibility": "ok",
     "elig_reason": "undergrad markers"
-  },
-  {
-    "id": "3ddfc898a3163fcb",
-    "dedup_key": "new grad|mitre|modeling and simulation engineer associate",
-    "company": "MITRE",
-    "title": "Modeling and Simulation Engineer - Associate",
-    "locations": [
-      "McLean, VA"
-    ],
-    "url": "https://go.vansh.nyc/2dt",
-    "season": "",
-    "source": "agg:vanshb03-newgrad2027",
-    "role_type": "new_grad",
-    "category": "swe",
-    "sponsorship": "U.S. Citizenship is Required",
-    "date_posted": 1798672720,
-    "date_found": 1798675422,
-    "alive": false,
-    "eligibility": "na",
-    "elig_reason": "closed: 'no longer available'"
   },
   {
     "id": "d9e87a251c5337f3",

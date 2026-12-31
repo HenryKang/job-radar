@@ -1,9 +1,15 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-31 00:03 UTC · 7304 live & eligible postings (showing 400); 187 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2026-12-31 06:07 UTC · 7310 live & eligible postings (showing 400); 188 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-31 | 2026-12-30 | U.S. Venture | Data Analytics Engineer Intern | Green Bay, WI | Summer | swe | unknown | [apply](https://go.vansh.nyc/2dw) |
+| 2026-12-31 | 2026-12-30 | Qualitest | Software Development Intern | Remote, United States | Summer | swe | unknown | [apply](https://go.vansh.nyc/2dy) |
+| 2026-12-31 | 2026-12-31 | Brown & Brown Insurance | Technology Solutions Intern | Plano, TX | Summer | swe | unknown | [apply](https://go.vansh.nyc/2dE) |
+| 2026-12-31 | 2026-12-02 | RTX | Engineer Intern, Agile Software Development | East Hartford, CT | Summer | swe | unknown | [apply](https://go.vansh.nyc/2dG) |
+| 2026-12-31 | 2026-12-02 | Bloomberg Industry Group | Engineer Intern, AI Enablement | Arlington, VA | Summer | swe | unknown | [apply](https://go.vansh.nyc/2dI) |
+| 2026-12-31 | 2026-12-31 | Nuro | Embedded Software Engineer Intern | Mountain View, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/2dL) |
 | 2026-12-31 | 2026-12-30 | Haemonetics | Software Development Intern, R&D | Boston, MA | Summer | swe | unknown | [apply](https://go.vansh.nyc/2df) |
 | 2026-12-31 | 2026-12-30 | Terac | Engineering Intern | San Francisco, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/2dg) |
 | 2026-12-31 | 2026-12-30 | United Airlines | Digital Technology Intern | Houston, TX, Chicago, IL | Summer | swe | unknown | [apply](https://go.vansh.nyc/2dh) |
@@ -398,9 +404,3 @@ _Last updated: 2026-12-31 00:03 UTC · 7304 live & eligible postings (showing 40
 | 2026-12-19 | 2026-10-20 | Propio | AI Engineering Intern | Overland Park, KS | Summer | swe | unknown | [apply](https://go.vansh.nyc/268) |
 | 2026-12-19 | 2026-12-19 | Setpoint Medical Corporation | Software/Firmware Engineering Co-op | Valencia, CA | Summer | swe | ok | [apply](https://go.vansh.nyc/26b) |
 | 2026-12-19 | 2026-12-18 | Applied Visions & Software Design Solutions | Embedded Systems Engineering Intern | Pittsburgh, PA | Summer | swe | ok | [apply](https://go.vansh.nyc/25U) |
-| 2026-12-19 | 2026-12-18 | Teleflex | Software Engineering Intern | Morrisville, NC | Summer | swe | ok | [apply](https://go.vansh.nyc/25V) |
-| 2026-12-19 | 2026-12-19 | Amazon | Jr. Software Development Engineer - San Diego - CA - Jr. Developer Program | San Diego, CA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10633694/apply) |
-| 2026-12-19 | 2026-12-19 | Amazon | Software Engineer I - Product Engineering - Discovery & Recommendations | San Francisco, CA | — | swe | unknown | [apply](https://www.amazon.jobs/jobs/10633738/apply) |
-| 2026-12-19 | 2026-12-19 | Roblox | Software Engineer - Continuous Integration | San Mateo, CA | — | swe | unknown | [apply](https://careers.roblox.com/jobs/8448356?gh_jid=8448356) |
-| 2026-12-19 | 2026-12-19 | Twitch | Software Engineer I - Product Engineering - Discovery & Recommendations | San Francisco, CA | — | swe | unknown | [apply](https://job-boards.greenhouse.io/twitch/jobs/8993679002) |
-| 2026-12-19 | 2026-12-16 | Amazon | Front-End Engineer II - AMZ26802.2 | New York City, NY | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10630337/apply) |

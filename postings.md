@@ -1,9 +1,10 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2027-01-01 09:41 UTC · 7391 live & eligible postings (showing 400); 188 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2027-01-01 17:43 UTC · 7392 live & eligible postings (showing 400); 188 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2027-01-01 | 2027-01-01 | Adidas | AI & Automation Engineering Intern, Software Engineering | Portland, OR | Summer | swe | ok | [apply](https://go.vansh.nyc/2e3) |
 | 2027-01-01 | 2026-12-10 | Micron Technology | Design Engineer Intern | San Jose, CA | Summer | swe | unknown | [apply](https://go.vansh.nyc/2e2) |
 | 2027-01-01 | 2026-12-03 | Life Time | Machine Learning Intern | United States | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/2dY) |
 | 2027-01-01 | 2026-12-03 | Jabil | Software Engineer Intern, Power Electronics | St. Petersburg, FL | Summer | swe | unknown | [apply](https://go.vansh.nyc/2dZ) |
@@ -403,4 +404,3 @@ _Last updated: 2027-01-01 09:41 UTC · 7391 live & eligible postings (showing 40
 | 2026-12-23 | 2026-12-22 | MWResource | EMS Application Developer - Gridgeo & RTOC | USA | — | swe | unknown | [apply](https://apply.workable.com/mwresource-inc/j/B6DC8524F0/) |
 | 2026-12-23 | 2026-12-22 | Oklahoma State Government | Applications Developer | Oklahoma City, OK | — | swe | unknown | [apply](https://okgov.wd1.myworkdayjobs.com/en-US/okgovjobs/job/Oklahoma-County/Applications-Developer_JR69417) |
 | 2026-12-23 | 2026-12-22 | PNC | Software Engineer Associate - Python - APIs - OCP/Kubernetes - Nvidia GPUs | Pittsburgh, PA | — | swe | unknown | [apply](https://pnc.wd5.myworkdayjobs.com/en-US/external/job/PA---Pittsburgh-15222/Software-Engineer-Associate--Python--APIs--OCP-Kubernetes--Nvidia-GPUs-_R244868) |
-| 2026-12-23 | 2026-12-22 | PTC | Associate Cloud Operations and Quality Engineer | Remote - Shoreview, MN +1 | — | swe | unknown | [apply](https://ptc.wd1.myworkdayjobs.com/en-US/ptc/job/Remote-USA/Associate-Quality-Assurance-Engineer_JR113380) |

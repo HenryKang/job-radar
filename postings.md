@@ -1,9 +1,13 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2026-12-31 21:02 UTC · 7386 live & eligible postings (showing 400); 188 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2027-01-01 01:53 UTC · 7390 live & eligible postings (showing 400); 188 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2027-01-01 | 2026-12-03 | Life Time | Machine Learning Intern | United States | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/2dY) |
+| 2027-01-01 | 2026-12-03 | Jabil | Software Engineer Intern, Power Electronics | St. Petersburg, FL | Summer | swe | unknown | [apply](https://go.vansh.nyc/2dZ) |
+| 2027-01-01 | 2026-12-10 | AeroVironment | Software Quality Assurance Engineering Intern | Melbourne, FL | Summer | swe | unknown | [apply](https://go.vansh.nyc/2e1) |
+| 2027-01-01 | 2027-01-01 | Medical Mutual of Ohio | New Grad 2027: Software Developer 1 | Brooklyn, OH | — | swe | unknown | [apply](https://go.vansh.nyc/2dX) |
 | 2026-12-31 | 2026-12-31 | CNH Industrial | Firmware Software Intern | Oak Brook, IL | Summer | swe | ok | [apply](https://go.vansh.nyc/2dQ) |
 | 2026-12-31 | 2026-12-31 | PanAgora | Data Scientist Intern | Greenwood Village, CO | Summer | ml_data | unknown | [apply](https://go.vansh.nyc/2dR) |
 | 2026-12-31 | 2026-12-23 | TRYP Hotels | Information Technology Intern | Orlando, FL | Summer | swe | unknown | [apply](https://go.vansh.nyc/2dT) |
@@ -400,7 +404,3 @@ _Last updated: 2026-12-31 21:02 UTC · 7386 live & eligible postings (showing 40
 | 2026-12-23 | 2026-12-22 | PNC | Software Engineer Associate - Python - APIs - OCP/Kubernetes - Nvidia GPUs | Pittsburgh, PA | — | swe | unknown | [apply](https://pnc.wd5.myworkdayjobs.com/en-US/external/job/PA---Pittsburgh-15222/Software-Engineer-Associate--Python--APIs--OCP-Kubernetes--Nvidia-GPUs-_R244868) |
 | 2026-12-23 | 2026-12-22 | PTC | Associate Cloud Operations and Quality Engineer | Remote - Shoreview, MN +1 | — | swe | unknown | [apply](https://ptc.wd1.myworkdayjobs.com/en-US/ptc/job/Remote-USA/Associate-Quality-Assurance-Engineer_JR113380) |
 | 2026-12-23 | 2026-12-22 | Unisys | Monitoring and observability - US region - Software Engineer | Remote - Pennsylvania, USA | — | swe | unknown | [apply](https://unisys.wd5.myworkdayjobs.com/en-US/external/job/Remote-PA-United-States-of-America/Monitoring-and-observability---US-region---Software-Engineer_REQ577688-1) |
-| 2026-12-23 | 2026-12-18 | Lockheed Martin | RF Cyber Software Eng - E2 | Hanover, MD | — | swe | unknown | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478627294) |
-| 2026-12-23 | 2026-12-18 | Lockheed Martin | RF Cyber Software Eng - E2 | Hanover, MD | — | swe | unknown | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478627419) |
-| 2026-12-23 | 2026-12-18 | Lockheed Martin | RF Cyber Software Eng - E2 | Hanover, MD | — | swe | unknown | [apply](https://lockheedmartin.eightfold.ai/careers/job/996478627084) |
-| 2026-12-23 | 2026-12-23 | Qube Research | 2027 - Internship, Quantitative Research | Houston | — | quant | unknown | [apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002) |

@@ -14,7 +14,7 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1793322383,
-    "date_found": 1798750941,
+    "date_found": 1798768412,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -34,7 +34,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1793934463,
-    "date_found": 1798750941,
+    "date_found": 1798768412,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -54,7 +54,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1795410616,
-    "date_found": 1798750941,
+    "date_found": 1798768412,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -74,7 +74,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1798672445,
-    "date_found": 1798750941,
+    "date_found": 1798768412,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -94,7 +94,7 @@
     "category": "swe",
     "sponsorship": "Other",
     "date_posted": 1798672449,
-    "date_found": 1798750941,
+    "date_found": 1798768412,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
@@ -114,10 +114,90 @@
     "category": "swe",
     "sponsorship": "U.S. Citizenship is Required",
     "date_posted": 1798672720,
-    "date_found": 1798750941,
+    "date_found": 1798768412,
     "alive": false,
     "eligibility": "na",
     "elig_reason": "closed: 'no longer available'"
+  },
+  {
+    "id": "86d7d274bbc41503",
+    "dedup_key": "intern|life time|machine learning intern",
+    "company": "Life Time",
+    "title": "Machine Learning Intern",
+    "locations": [
+      "United States"
+    ],
+    "url": "https://go.vansh.nyc/2dY",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "ml_data",
+    "sponsorship": "Other",
+    "date_posted": 1796256000,
+    "date_found": 1798768412,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "7fb1c0d92a522c1a",
+    "dedup_key": "intern|jabil|software engineer intern power electronics",
+    "company": "Jabil",
+    "title": "Software Engineer Intern, Power Electronics",
+    "locations": [
+      "St. Petersburg, FL"
+    ],
+    "url": "https://go.vansh.nyc/2dZ",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796256000,
+    "date_found": 1798768412,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "4d159c3e4f6b85ad",
+    "dedup_key": "intern|aerovironment|software quality assurance engineering intern",
+    "company": "AeroVironment",
+    "title": "Software Quality Assurance Engineering Intern",
+    "locations": [
+      "Melbourne, FL"
+    ],
+    "url": "https://go.vansh.nyc/2e1",
+    "season": "Summer",
+    "source": "agg:vanshb03-summer2027",
+    "role_type": "intern",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1796860800,
+    "date_found": 1798768412,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
+  },
+  {
+    "id": "240b6482046d7b5b",
+    "dedup_key": "new grad|medical mutual of ohio|new grad 2027 software developer 1",
+    "company": "Medical Mutual of Ohio",
+    "title": "New Grad 2027: Software Developer 1",
+    "locations": [
+      "Brooklyn, OH"
+    ],
+    "url": "https://go.vansh.nyc/2dX",
+    "season": "",
+    "source": "agg:vanshb03-newgrad2027",
+    "role_type": "new_grad",
+    "category": "swe",
+    "sponsorship": "Other",
+    "date_posted": 1798762355,
+    "date_found": 1798768412,
+    "alive": true,
+    "eligibility": "unknown",
+    "elig_reason": "no clear disqualifier"
   },
   {
     "id": "706bc2ac593f00ba",

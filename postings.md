@@ -1,9 +1,12 @@
 # 📡 job-radar — tracked postings
 
-_Last updated: 2027-01-02 10:49 UTC · 7436 live & eligible postings (showing 400); 189 hidden (dead links / PhD / grad / underclassmen)._
+_Last updated: 2027-01-02 17:23 UTC · 7439 live & eligible postings (showing 400); 189 hidden (dead links / PhD / grad / underclassmen)._
 
 | Found | Posted | Company | Role | Location | Season | Category | Fit | Apply |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2027-01-02 | 2027-01-02 | Loop | New Grad 2027: AI Software Engineer | Chicago, IL | — | swe | unknown | [apply](https://go.vansh.nyc/2ee) |
+| 2027-01-02 | 2027-01-02 | Loop | New Grad 2027: AI Software Engineer | San Francisco, CA | — | swe | unknown | [apply](https://go.vansh.nyc/2ef) |
+| 2027-01-02 | 2027-01-02 | Loop | New Grad 2027: AI Software Engineer | New York, NY | — | swe | unknown | [apply](https://go.vansh.nyc/2eg) |
 | 2027-01-01 | 2026-12-31 | Advantive | Software Engineer, AI Applications | Pittsburgh, PA | — | swe | ok | [apply](https://go.vansh.nyc/2e7) |
 | 2027-01-01 | 2026-12-31 | Amazon | Software Dev Engineer II - AMZ10593785 | Seattle, WA | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10640257/apply) |
 | 2027-01-01 | 2026-12-30 | Amazon | Software Dev Engineer II - AMZ10593743 | Portland, OR | — | swe | ok | [apply](https://www.amazon.jobs/jobs/10639359/apply) |
@@ -401,6 +404,3 @@ _Last updated: 2027-01-02 10:49 UTC · 7436 live & eligible postings (showing 40
 | 2026-12-24 | 2026-12-23 | Frost Bank | Software Engineer I - Financial Crimes | San Antonio, TX | — | swe | unknown | [apply](https://frostbank.wd5.myworkdayjobs.com/en-US/external/job/San-Antonio-TX---One-Frost/Software-Engineer-I---Financial-Crimes_R262568) |
 | 2026-12-24 | 2026-12-23 | GreatAmerica Financial Services | Software Engineer I | Cedar Rapids, IA | — | swe | unknown | [apply](https://greatamerica.wd12.myworkdayjobs.com/en-US/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1) |
 | 2026-12-24 | 2026-12-23 | Northwestern Mutual | Software Engineer II | Milwaukee, WI | — | swe | unknown | [apply](https://northwesternmutual.wd5.myworkdayjobs.com/en-US/corporate-careers/job/Milwaukee-WI-Corporate/Software-Engineer-II_JR-46382) |
-| 2026-12-24 | 2026-12-23 | PlanetiQ | Entry-Level Full-Stack Software Engineer | Golden, CO | — | swe | unknown | [apply](https://planetiq.breezy.hr/p/5df2cc644ea5-entry-level-full-stack-software-engineer) |
-| 2026-12-24 | 2026-12-22 | Oracle | Software Developer 3 | Austin, TX | — | swe | unknown | [apply](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/355173) |
-| 2026-12-24 | 2026-12-21 | FBS | Developer Support Analyst | Fargo, ND | — | swe | unknown | [apply](https://fbs-financial-business-systems.breezy.hr/p/2e4722ae6bd5-developer-support-analyst) |
